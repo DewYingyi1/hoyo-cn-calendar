@@ -1054,5 +1054,31 @@
     "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
     "modified": "2026-11-23T07:52:45.338Z",
     "sequence": 0
+  },
+  {
+    "id": "zzz:website:167524",
+    "game": "zzz",
+    "category": "banner",
+    "title": "3.4版本限时频段",
+    "start": null,
+    "end": "2027-01-12T14:59:00+08:00",
+    "startText": "为：3.4版本更新后",
+    "url": "https://zzz.mihoyo.com/news/167524",
+    "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+    "modified": "2026-11-30T08:42:14.293Z",
+    "sequence": 0
+  },
+  {
+    "id": "zzz:website:167525",
+    "game": "zzz",
+    "category": "event",
+    "title": "「点映返礼」活动说明",
+    "start": null,
+    "end": "2027-01-13T05:59:00+08:00",
+    "startText": "3.4版本更新后",
+    "url": "https://zzz.mihoyo.com/news/167525",
+    "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+    "modified": "2026-11-30T08:42:14.293Z",
+    "sequence": 0
   }
 ]
