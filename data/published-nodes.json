@@ -12021,6 +12021,168 @@
       "modified": "2026-12-01T02:35:00.608Z",
       "publishedAt": "2026-12-01T02:35:57.972Z",
       "state": "active"
+    },
+    {
+      "uid": "e03f81e975193af7271b34601b0bb8d9316a79c036390b7821c7b64428afda68@hoyo-cn-calendar",
+      "eventId": "zzz:website:167550",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167550",
+        "game": "zzz",
+        "category": "event",
+        "title": "「特别访客」活动说明",
+        "start": null,
+        "end": "2027-02-24T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167550",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-02T03:02:19.643Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-24T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-02T03:02:19.643Z",
+      "publishedAt": "2026-12-02T03:04:40.259Z",
+      "state": "active"
+    },
+    {
+      "uid": "f38521908f84f5e48976e338106a23977a72a8870517ace0494068041b63578b@hoyo-cn-calendar",
+      "eventId": "zzz:website:167550",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167550",
+        "game": "zzz",
+        "category": "event",
+        "title": "「特别访客」活动说明",
+        "start": null,
+        "end": "2027-02-24T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167550",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-02T03:02:19.643Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-24T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-02T03:02:19.643Z",
+      "publishedAt": "2026-12-02T03:04:40.259Z",
+      "state": "active"
+    },
+    {
+      "uid": "99d16179819c5d40f3f8db1df2ea4a35ea7f7b316173d35186c173f4505e3aee@hoyo-cn-calendar",
+      "eventId": "zzz:website:167555",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167555",
+        "game": "zzz",
+        "category": "event",
+        "title": "「全新放送」活动说明",
+        "start": null,
+        "end": "2027-01-12T03:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167555",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-02T03:02:19.643Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-02T03:02:19.643Z",
+      "publishedAt": "2026-12-02T03:04:40.259Z",
+      "state": "active"
+    },
+    {
+      "uid": "49d3af20d351c22c7bf98b140f29dad963e8110164760908ec76b6dae3ebc68a@hoyo-cn-calendar",
+      "eventId": "zzz:website:167555",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167555",
+        "game": "zzz",
+        "category": "event",
+        "title": "「全新放送」活动说明",
+        "start": null,
+        "end": "2027-01-12T03:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167555",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-02T03:02:19.643Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-02T03:02:19.643Z",
+      "publishedAt": "2026-12-02T03:04:40.259Z",
+      "state": "active"
+    },
+    {
+      "uid": "030c7a6e597443e2e574cb74e0bf3400e9274e835113e49f1aea64a8df02503a@hoyo-cn-calendar",
+      "eventId": "zzz:website:167558",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167558",
+        "game": "zzz",
+        "category": "event",
+        "title": "「潜能预演·惊雷飞羽」活动说明",
+        "start": null,
+        "end": "2027-01-13T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167558",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-02T03:02:19.643Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-02T03:02:19.643Z",
+      "publishedAt": "2026-12-02T03:04:40.259Z",
+      "state": "active"
+    },
+    {
+      "uid": "92c12288dcec88f2777c5c22f3ff84729bca86a2a1390c50c39e2801d30acc21@hoyo-cn-calendar",
+      "eventId": "zzz:website:167558",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167558",
+        "game": "zzz",
+        "category": "event",
+        "title": "「潜能预演·惊雷飞羽」活动说明",
+        "start": null,
+        "end": "2027-01-13T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167558",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-02T03:02:19.643Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-02T03:02:19.643Z",
+      "publishedAt": "2026-12-02T03:04:40.259Z",
+      "state": "active"
     }
   ]
 }

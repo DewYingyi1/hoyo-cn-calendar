@@ -1093,5 +1093,44 @@
     "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
     "modified": "2026-12-01T02:35:00.608Z",
     "sequence": 0
+  },
+  {
+    "id": "zzz:website:167550",
+    "game": "zzz",
+    "category": "event",
+    "title": "「特别访客」活动说明",
+    "start": null,
+    "end": "2027-02-24T05:59:00+08:00",
+    "startText": "3.4版本更新后",
+    "url": "https://zzz.mihoyo.com/news/167550",
+    "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+    "modified": "2026-12-02T03:02:19.643Z",
+    "sequence": 0
+  },
+  {
+    "id": "zzz:website:167555",
+    "game": "zzz",
+    "category": "event",
+    "title": "「全新放送」活动说明",
+    "start": null,
+    "end": "2027-01-12T03:59:00+08:00",
+    "startText": "3.4版本更新后",
+    "url": "https://zzz.mihoyo.com/news/167555",
+    "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+    "modified": "2026-12-02T03:02:19.643Z",
+    "sequence": 0
+  },
+  {
+    "id": "zzz:website:167558",
+    "game": "zzz",
+    "category": "event",
+    "title": "「潜能预演·惊雷飞羽」活动说明",
+    "start": null,
+    "end": "2027-01-13T05:59:00+08:00",
+    "startText": "3.4版本更新后",
+    "url": "https://zzz.mihoyo.com/news/167558",
+    "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+    "modified": "2026-12-02T03:02:19.643Z",
+    "sequence": 0
   }
 ]
