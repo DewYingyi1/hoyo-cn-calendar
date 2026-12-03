@@ -195,6 +195,18 @@
     "sequence": 0
   },
   {
+    "id": "genshin:website:167571",
+    "game": "genshin",
+    "category": "livestream",
+    "title": "《原神》7.3版本「她所眷爱的世界」前瞻特别节目预告",
+    "start": "2026-12-04T20:00:00+08:00",
+    "end": null,
+    "url": "https://ys.mihoyo.com/main/news/detail/167571",
+    "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+    "modified": "2026-12-03T07:48:44.853Z",
+    "sequence": 0
+  },
+  {
     "id": "starrail:miyoushe:77328417",
     "game": "starrail",
     "category": "livestream",

@@ -12183,6 +12183,60 @@
       "modified": "2026-12-02T03:02:19.643Z",
       "publishedAt": "2026-12-02T03:04:40.259Z",
       "state": "active"
+    },
+    {
+      "uid": "2ac5f2e669303f58d9e9fdd6b6714546fb2f3668e0d92e2ae152fa93cabfb188@hoyo-cn-calendar",
+      "eventId": "genshin:website:167571",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:167571",
+        "game": "genshin",
+        "category": "livestream",
+        "title": "《原神》7.3版本「她所眷爱的世界」前瞻特别节目预告",
+        "start": "2026-12-04T20:00:00+08:00",
+        "end": null,
+        "url": "https://ys.mihoyo.com/main/news/detail/167571",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-03T07:48:44.853Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "前瞻开始",
+        "start": "2026-12-04T20:00:00+08:00",
+        "end": null
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T07:48:44.853Z",
+      "publishedAt": "2026-12-03T07:49:42.122Z",
+      "state": "active"
+    },
+    {
+      "uid": "7c1cfc7dbc9fd806a8cac31e8f1c4b2b6ad052b9197a981f036bb5b7d977700d@hoyo-cn-calendar",
+      "eventId": "genshin:website:167571",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:167571",
+        "game": "genshin",
+        "category": "livestream",
+        "title": "《原神》7.3版本「她所眷爱的世界」前瞻特别节目预告",
+        "start": "2026-12-04T20:00:00+08:00",
+        "end": null,
+        "url": "https://ys.mihoyo.com/main/news/detail/167571",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-03T07:48:44.853Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "前瞻开始",
+        "start": "2026-12-04T20:00:00+08:00",
+        "end": null
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T07:48:44.853Z",
+      "publishedAt": "2026-12-03T07:49:42.122Z",
+      "state": "active"
     }
   ]
 }
