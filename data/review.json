@@ -46,44 +46,5 @@
     "firstSeenAt": "2026-10-03T01:54:39.161Z",
     "resolved": true,
     "changedConfirmation": false
-  },
-  {
-    "game": "starrail",
-    "postId": "167547",
-    "title": "4.7版本活动跃迁（其二）",
-    "url": "https://sr.mihoyo.com/news/167547",
-    "reason": "汇总或存在多个截止语义，需要拆分审核",
-    "digest": "cb620e8ef5828c000d2d1eb453cc71add78673c8e45c6b4550fdd64585a1244e",
-    "source": "website",
-    "firstSeenAt": "2026-12-02T03:02:19.643Z",
-    "lastSeenAt": "2026-12-03T07:48:44.853Z",
-    "resolved": false,
-    "changedConfirmation": false
-  },
-  {
-    "game": "zzz",
-    "postId": "167568",
-    "title": "3.4版本「长日终尽」更新公告",
-    "url": "https://zzz.mihoyo.com/news/167568",
-    "reason": "未取得唯一带标签的明确时间段",
-    "digest": "59964f3b5b4c75f011e3b8d63fb9f6a9c7dcbabd6fc86cef9fa0b85e0d1735f2",
-    "source": "website",
-    "firstSeenAt": "2026-12-02T03:02:19.643Z",
-    "lastSeenAt": "2026-12-03T07:48:44.853Z",
-    "resolved": false,
-    "changedConfirmation": false
-  },
-  {
-    "game": "zzz",
-    "postId": "167557",
-    "title": "3.4版本「丽都城募」说明",
-    "url": "https://zzz.mihoyo.com/news/167557",
-    "reason": "活动截止与购买截止不同，需要拆分审核",
-    "digest": "b98a924f0bd83d1e62b06b27e1636eaa23b641cfcaf11343dba939c3baf95509",
-    "source": "website",
-    "firstSeenAt": "2026-12-02T03:02:19.643Z",
-    "lastSeenAt": "2026-12-03T07:48:44.853Z",
-    "resolved": false,
-    "changedConfirmation": false
   }
 ]

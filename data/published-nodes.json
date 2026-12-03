@@ -12237,6 +12237,1764 @@
       "modified": "2026-12-03T07:48:44.853Z",
       "publishedAt": "2026-12-03T07:49:42.122Z",
       "state": "active"
+    },
+    {
+      "uid": "1f75ab51ce0b120fae67203edfc4b9aed33f0c00b7f2c78e6cec054d60a0c218@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:acheron",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:acheron",
+        "game": "starrail",
+        "category": "banner",
+        "title": "铭心之萃：黄泉返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-02T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "6d1e9d4b593c2ae3a2395b384d8ac993015d129f7936ee0ae7402bcbf0b34c9f@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:acheron",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:acheron",
+        "game": "starrail",
+        "category": "banner",
+        "title": "铭心之萃：黄泉返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "502b3dc2d5f57a27312b98f247f7aaa4929050009061e2bd405a313505a10cb5@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:acheron",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:167547:acheron",
+        "game": "starrail",
+        "category": "banner",
+        "title": "铭心之萃：黄泉返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "f9e3554f2aedcd9188420c0d2f79daf232ff918560b1496e1cb51b2d576c6b5e@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:acheron-lightcone",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:acheron-lightcone",
+        "game": "starrail",
+        "category": "banner",
+        "title": "真意之汇：行于流逝的岸返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-02T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "ba48468c4594177aac1a14e20ba9744bc7b87b3744205c9aacce5aacd277d6b6@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:acheron-lightcone",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:acheron-lightcone",
+        "game": "starrail",
+        "category": "banner",
+        "title": "真意之汇：行于流逝的岸返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "da94420394fc7460ab95e0b9df694a799165b788ee41ecd4691df22ec8e46321@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:acheron-lightcone",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:167547:acheron-lightcone",
+        "game": "starrail",
+        "category": "banner",
+        "title": "真意之汇：行于流逝的岸返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "fde0c39a0532d898adb8baa6c7938667ddb46d0eb63bccb1cbe8d40f0bd77d69@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:imbibitor-lunae",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:imbibitor-lunae",
+        "game": "starrail",
+        "category": "banner",
+        "title": "铭心之萃：丹恒·饮月返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-02T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "73139863bd5bbd2e3f8f3e1e3e9beae2f2474c737efcaad3f62ba5f7c4ebf7f8@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:imbibitor-lunae",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:imbibitor-lunae",
+        "game": "starrail",
+        "category": "banner",
+        "title": "铭心之萃：丹恒·饮月返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "3f2285739a81c2e3509f6f542a586e51a43bfb2088e3af9cf88fbc9c688d03a4@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:imbibitor-lunae",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:167547:imbibitor-lunae",
+        "game": "starrail",
+        "category": "banner",
+        "title": "铭心之萃：丹恒·饮月返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "e3f94a1dec8e90ca02692336228648236fe74e341d9b619c7393208f5a4e9a55@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:imbibitor-lunae-lightcone",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:imbibitor-lunae-lightcone",
+        "game": "starrail",
+        "category": "banner",
+        "title": "真意之汇：比阳光更明亮的返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-02T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "aeda84c24b5b86e208cc82ff517e8da106297bb425ad1ad4fe8868e893b9272c@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:imbibitor-lunae-lightcone",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:imbibitor-lunae-lightcone",
+        "game": "starrail",
+        "category": "banner",
+        "title": "真意之汇：比阳光更明亮的返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "c3d49f275564f909d03087c41449d62e1aeeb8da1f972ebcf0e8945056d4e899@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:imbibitor-lunae-lightcone",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:167547:imbibitor-lunae-lightcone",
+        "game": "starrail",
+        "category": "banner",
+        "title": "真意之汇：比阳光更明亮的返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "7843ed09083c4d01c703cc9e67faec72904168976621f49ace76d98482f95eda@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:jing-yuan",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:jing-yuan",
+        "game": "starrail",
+        "category": "banner",
+        "title": "铭心之萃：景元返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-02T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "0e76bd8c8bec0c44f4e2bfb1888903cafe6f92c530dd265242e1e2931737dc10@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:jing-yuan",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:jing-yuan",
+        "game": "starrail",
+        "category": "banner",
+        "title": "铭心之萃：景元返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "e70d69e8f7d1b368d30592850ba7dd3a33edd94b6f76087002db54315ea0ee7a@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:jing-yuan",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:167547:jing-yuan",
+        "game": "starrail",
+        "category": "banner",
+        "title": "铭心之萃：景元返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "7ed8d007eb6a53d9451968a901cd8447b5a6f9e594910ff3cd74ddcdcfa577eb@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:jing-yuan-lightcone",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:jing-yuan-lightcone",
+        "game": "starrail",
+        "category": "banner",
+        "title": "真意之汇：拂晓之前返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-02T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "02a799b3d9dfe9a233615ad3a3a54554ec6c1c7ff4ba14e8cb78980b83945f60@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:jing-yuan-lightcone",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:jing-yuan-lightcone",
+        "game": "starrail",
+        "category": "banner",
+        "title": "真意之汇：拂晓之前返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "87311c9f235566c2154e8375b8bf488b7748b4b80a6022a8bfe7d2800c482f40@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:jing-yuan-lightcone",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:167547:jing-yuan-lightcone",
+        "game": "starrail",
+        "category": "banner",
+        "title": "真意之汇：拂晓之前返场概率UP",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "完整正文及第6/7、9/10、12/13张时间表交叉核对：三返场角色与其光锥均为2026/12/02 12:00至2026/12/22 15:00。",
+        "displayNotes": "角色与对应光锥分别记录；本期返场跃迁使用官方明确窗口。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "231e7466170ea04df048f2ee80fb73d18d3e241cd379c376d37b4f3b8da4d1f0@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:trial-reruns",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:trial-reruns",
+        "game": "starrail",
+        "category": "event",
+        "title": "锋芒崭露：黄泉、丹恒·饮月、景元角色试用",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "正文角色试用段明确三位返场角色共同窗口；只合并这三位，不重复167299的阿哈及四星试用。",
+        "displayNotes": "开启旅情事记后可参与；完成三位返场角色试用挑战可领取奖励。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-02T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "8ef7bb847d41822937e1af017da7323bf03af0328ce1dc7c6a4d0fa8bdecf24c@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:trial-reruns",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:167547:trial-reruns",
+        "game": "starrail",
+        "category": "event",
+        "title": "锋芒崭露：黄泉、丹恒·饮月、景元角色试用",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "正文角色试用段明确三位返场角色共同窗口；只合并这三位，不重复167299的阿哈及四星试用。",
+        "displayNotes": "开启旅情事记后可参与；完成三位返场角色试用挑战可领取奖励。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "6a2ff36af6249e1a6e2f4fe11f28be626c5e079fafcdb629ffc477f3e4563cd5@hoyo-cn-calendar",
+      "eventId": "starrail:website:167547:trial-reruns",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:167547:trial-reruns",
+        "game": "starrail",
+        "category": "event",
+        "title": "锋芒崭露：黄泉、丹恒·饮月、景元角色试用",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "url": "https://sr.mihoyo.com/news/167547",
+        "notes": "正文角色试用段明确三位返场角色共同窗口；只合并这三位，不重复167299的阿哈及四星试用。",
+        "displayNotes": "开启旅情事记后可参与；完成三位返场角色试用挑战可领取奖励。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "3848a5b007ce0f7024179e966539934b673fa6c27ffee469c7d25de519beca03@hoyo-cn-calendar",
+      "eventId": "zzz:website:167557:main",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167557:main",
+        "game": "zzz",
+        "category": "event",
+        "title": "3.4版本丽都城募：任务与奖励领取",
+        "start": null,
+        "end": "2027-01-11T03:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167557",
+        "notes": "正文活动时间及第2张长图一致；购买提前1小时关闭，不改变活动截止。",
+        "displayNotes": "完成成长任务提升城募等级并领取奖励；付费计划购买于当日02:59提前关闭。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-11T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "23c17cd1f86c0c1368186472053ebd9eb577a4311816afee67c89c578c15c00b@hoyo-cn-calendar",
+      "eventId": "zzz:website:167557:main",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167557:main",
+        "game": "zzz",
+        "category": "event",
+        "title": "3.4版本丽都城募：任务与奖励领取",
+        "start": null,
+        "end": "2027-01-11T03:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167557",
+        "notes": "正文活动时间及第2张长图一致；购买提前1小时关闭，不改变活动截止。",
+        "displayNotes": "完成成长任务提升城募等级并领取奖励；付费计划购买于当日02:59提前关闭。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-11T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "e857041b9c96516c63df892d8ddb7468e864aa3b640c9e9c436ecc9cb6ad2d6a@hoyo-cn-calendar",
+      "eventId": "zzz:website:167557:purchase",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167557:purchase",
+        "game": "zzz",
+        "category": "event",
+        "title": "3.4版本丽都城募：付费计划购买截止",
+        "start": null,
+        "end": "2027-01-11T02:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167557",
+        "notes": "正文明确成长计划、典藏计划、计划升级于2027/01/11 02:59关闭购买。",
+        "displayNotes": "仅成长计划、典藏计划、计划升级停止购买；任务及奖励仍可继续至03:59。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-11T02:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "2cfe74007a9d162a2c5291bbe021a125d63a173780b40036d31e38d33a6d16c1@hoyo-cn-calendar",
+      "eventId": "zzz:website:167557:purchase",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167557:purchase",
+        "game": "zzz",
+        "category": "event",
+        "title": "3.4版本丽都城募：付费计划购买截止",
+        "start": null,
+        "end": "2027-01-11T02:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167557",
+        "notes": "正文明确成长计划、典藏计划、计划升级于2027/01/11 02:59关闭购买。",
+        "displayNotes": "仅成长计划、典藏计划、计划升级停止购买；任务及奖励仍可继续至03:59。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-11T02:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "fa33a7524216e791732cf9be491755a0e67f1acf7f94e5394391337682e2275e@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-surprise",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-surprise",
+        "game": "zzz",
+        "category": "event",
+        "title": "惊喜派送中",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。累计登录7天可获菲林1600。",
+        "displayNotes": "累计登录7天可获菲林1600。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-01T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "fab66a013aa7eafb189f6b0f53d5c6c0f8d4c47c123ae6fc7353efaab58056a8@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-surprise",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-surprise",
+        "game": "zzz",
+        "category": "event",
+        "title": "惊喜派送中",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。累计登录7天可获菲林1600。",
+        "displayNotes": "累计登录7天可获菲林1600。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "d83eb6d2a272065f6401c02a3a31fae44b20d90337b93166a2366ccee42d5cb7@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-surprise",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:event-surprise",
+        "game": "zzz",
+        "category": "event",
+        "title": "惊喜派送中",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。累计登录7天可获菲林1600。",
+        "displayNotes": "累计登录7天可获菲林1600。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "e6807ccd493bb2066bf363cd01bd8dda39e5e5074c97d5ef47ecd121efd0de91@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-star",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-star",
+        "game": "zzz",
+        "category": "event",
+        "title": "星途赴约",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。累计登录7天可获菲林240、绳匠配饰等奖励。",
+        "displayNotes": "累计登录7天可获菲林240、绳匠配饰等奖励。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-23T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "e7a84ceaa25859ea3f9a316fc6c9a27e741c0e70d5a03962243e0089661ad62c@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-star",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-star",
+        "game": "zzz",
+        "category": "event",
+        "title": "星途赴约",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。累计登录7天可获菲林240、绳匠配饰等奖励。",
+        "displayNotes": "累计登录7天可获菲林240、绳匠配饰等奖励。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "aa9ac964285e4f7a3663e082a724831475a157e90fd42e1dfdf2c6c82339fab1@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-star",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:event-star",
+        "game": "zzz",
+        "category": "event",
+        "title": "星途赴约",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。累计登录7天可获菲林240、绳匠配饰等奖励。",
+        "displayNotes": "累计登录7天可获菲林240、绳匠配饰等奖励。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "777a0753c151cb617be2a41bdb097e49f1d7d53de48344f5c5ee808474b96905@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-tea",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-tea",
+        "game": "zzz",
+        "category": "event",
+        "title": "畅所欲言茶话会！",
+        "start": "2026-12-09T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。完成活动委托可获专属名片、菲林及养成材料。",
+        "displayNotes": "完成活动委托可获专属名片、菲林及养成材料。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-09T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "6ff6f290aff2d01acd36c1aec4bce8fccc4f5bfa7d6936ff500ac5a1934c2af4@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-tea",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-tea",
+        "game": "zzz",
+        "category": "event",
+        "title": "畅所欲言茶话会！",
+        "start": "2026-12-09T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。完成活动委托可获专属名片、菲林及养成材料。",
+        "displayNotes": "完成活动委托可获专属名片、菲林及养成材料。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-04T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "81ef384a6abb3e115ea15c962b1849e3b9800a7f14fdb2a38e9d8ba62c572fca@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-tea",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:event-tea",
+        "game": "zzz",
+        "category": "event",
+        "title": "畅所欲言茶话会！",
+        "start": "2026-12-09T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。完成活动委托可获专属名片、菲林及养成材料。",
+        "displayNotes": "完成活动委托可获专属名片、菲林及养成材料。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-09T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "1e38aeb4de0b771b3b722273e92e701a751a74222646cf5ac3b4cda5ea9737af@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-bounty",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-bounty",
+        "game": "zzz",
+        "category": "event",
+        "title": "先遣赏金-区域巡防",
+        "start": "2026-12-14T04:00:00+08:00",
+        "end": "2026-12-19T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。本期区域巡防挑战奖励翻倍。",
+        "displayNotes": "本期区域巡防挑战奖励翻倍。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-14T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "145b398cc8d5d393ca16376be546b2aa3cdcdda55fa732075a15687c9f44ad0a@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-bounty",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-bounty",
+        "game": "zzz",
+        "category": "event",
+        "title": "先遣赏金-区域巡防",
+        "start": "2026-12-14T04:00:00+08:00",
+        "end": "2026-12-19T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。本期区域巡防挑战奖励翻倍。",
+        "displayNotes": "本期区域巡防挑战奖励翻倍。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-19T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "bb7fd7bb19f43d62eb65fa046018edb77c6c8b1d751138848b4946b783700d6f@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-bounty",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:event-bounty",
+        "game": "zzz",
+        "category": "event",
+        "title": "先遣赏金-区域巡防",
+        "start": "2026-12-14T04:00:00+08:00",
+        "end": "2026-12-19T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。本期区域巡防挑战奖励翻倍。",
+        "displayNotes": "本期区域巡防挑战奖励翻倍。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-14T04:00:00+08:00",
+        "end": "2026-12-19T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "0ac726e88ed611e54d03109bcfde0bbb75b75f509b952d20709ea728f0193332@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-heart",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-heart",
+        "game": "zzz",
+        "category": "event",
+        "title": "心意不可思议！",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。查看心笺留言可获菲林、邦布券及养成材料。",
+        "displayNotes": "查看心笺留言可获菲林、邦布券及养成材料。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-16T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "8d1aae9023a4377a9b308c51ce9dcaa0ec19453f6495aa920b26d7a4c1b44899@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-heart",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-heart",
+        "game": "zzz",
+        "category": "event",
+        "title": "心意不可思议！",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。查看心笺留言可获菲林、邦布券及养成材料。",
+        "displayNotes": "查看心笺留言可获菲林、邦布券及养成材料。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-04T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "7d6ed5130b57393a5c68ef79bbf41f2c9eea5c7c0880f5ad3288fc4676141777@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-heart",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:event-heart",
+        "game": "zzz",
+        "category": "event",
+        "title": "心意不可思议！",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。查看心笺留言可获菲林、邦布券及养成材料。",
+        "displayNotes": "查看心笺留言可获菲林、邦布券及养成材料。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "b1e614391443d543c0ea245cb0579e932a67730d2929ff7eca481654bf6a2eb7@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-bangboo",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-bangboo",
+        "game": "zzz",
+        "category": "event",
+        "title": "「嗯呢」从天降",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。本期累计登录7天可获邦布券10。",
+        "displayNotes": "本期累计登录7天可获邦布券10。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-23T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "af7216586f4d8272c78d59ea5f97e71965bd57815cb85f1c893b47a7b42a1f0a@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-bangboo",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-bangboo",
+        "game": "zzz",
+        "category": "event",
+        "title": "「嗯呢」从天降",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。本期累计登录7天可获邦布券10。",
+        "displayNotes": "本期累计登录7天可获邦布券10。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "5caa2e7e100db61b666dd0d7c6c95d14d40107f98e13e4c849e8a8864e46102a@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-bangboo",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:event-bangboo",
+        "game": "zzz",
+        "category": "event",
+        "title": "「嗯呢」从天降",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。本期累计登录7天可获邦布券10。",
+        "displayNotes": "本期累计登录7天可获邦布券10。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "4ce1769b9f60dae6eeabc48a51c12b6bf4b7e18ca11ded3e6c463550af2b6268@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-sound",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-sound",
+        "game": "zzz",
+        "category": "event",
+        "title": "满格音浪大作战",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。完成活动可获菲林、邦布券及养成材料。",
+        "displayNotes": "完成活动可获菲林、邦布券及养成材料。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-23T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "d6ef1f1678f047b89e124dca2de92ae9b25b626fc735a7e4dea79716df99fff8@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-sound",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-sound",
+        "game": "zzz",
+        "category": "event",
+        "title": "满格音浪大作战",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。完成活动可获菲林、邦布券及养成材料。",
+        "displayNotes": "完成活动可获菲林、邦布券及养成材料。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "eb993f1c1fe37d4fc74014f562d135f478fb41fa226195f06c438a906ed95377@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-sound",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:event-sound",
+        "game": "zzz",
+        "category": "event",
+        "title": "满格音浪大作战",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。完成活动可获菲林、邦布券及养成材料。",
+        "displayNotes": "完成活动可获菲林、邦布券及养成材料。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "a929e06bb09dd72bc3cdf6c1d0775ce1fb24f6db5986d76786b139aade5e7a6a@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-photo",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-photo",
+        "game": "zzz",
+        "category": "event",
+        "title": "咔嚓！热点追踪！",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。完成系列活动可获调律校音器、菲林、邦布券等奖励。",
+        "displayNotes": "完成系列活动可获调律校音器、菲林、邦布券等奖励。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-01T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "d4e756ca32889b49b1740ec29008dbcf8db3dd8daae503a713bc59cefc090f20@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-photo",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-photo",
+        "game": "zzz",
+        "category": "event",
+        "title": "咔嚓！热点追踪！",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。完成系列活动可获调律校音器、菲林、邦布券等奖励。",
+        "displayNotes": "完成系列活动可获调律校音器、菲林、邦布券等奖励。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "fdc8984d6d6f787e36341875a51a764d46f424831ed59a4781c47e69217b14ab@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-photo",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:event-photo",
+        "game": "zzz",
+        "category": "event",
+        "title": "咔嚓！热点追踪！",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。完成系列活动可获调律校音器、菲林、邦布券等奖励。",
+        "displayNotes": "完成系列活动可获调律校音器、菲林、邦布券等奖励。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "31e27bcdc8880b4793ca8417f501445e40329fb48111d160af7ae5f640e982c2@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-data",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-data",
+        "game": "zzz",
+        "category": "event",
+        "title": "数据悬赏-实战模拟",
+        "start": "2027-01-07T04:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。本期实战模拟室挑战奖励翻倍。",
+        "displayNotes": "本期实战模拟室挑战奖励翻倍。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-07T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "6862bb7dd4702f0e63e312f5449af8bce2e8de4e89b0a2c13385396a2379435a@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-data",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:event-data",
+        "game": "zzz",
+        "category": "event",
+        "title": "数据悬赏-实战模拟",
+        "start": "2027-01-07T04:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。本期实战模拟室挑战奖励翻倍。",
+        "displayNotes": "本期实战模拟室挑战奖励翻倍。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "7c21c1bc2f64196ae7906634453e6961088ab5f437d2f922b961111c1dce91dc@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:event-data",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:event-data",
+        "game": "zzz",
+        "category": "event",
+        "title": "数据悬赏-实战模拟",
+        "start": "2027-01-07T04:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。本期实战模拟室挑战奖励翻倍。",
+        "displayNotes": "本期实战模拟室挑战奖励翻倍。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-07T04:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "c34c0725bb499ff5f1e52a0c2351d204f435c9bc67dbaec81a2c8b1e451bbf3a@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:auction",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:auction",
+        "game": "zzz",
+        "category": "event",
+        "title": "迷宫诡域：拍卖大亨限时玩法及奖励",
+        "start": null,
+        "end": "2027-01-13T05:59:59+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。正文特别说明拍卖大亨于05:59:59关闭，届时无法参与该限时玩法或领取其限时奖励；不代表整个迷宫诡域关闭。",
+        "displayNotes": "正文特别说明拍卖大亨于05:59:59关闭，届时无法参与该限时玩法或领取其限时奖励；不代表整个迷宫诡域关闭。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "6095876addcd9201083f5a30abc94f6e181bb4a9d35e3669f46f9d5fda720f5e@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:auction",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:auction",
+        "game": "zzz",
+        "category": "event",
+        "title": "迷宫诡域：拍卖大亨限时玩法及奖励",
+        "start": null,
+        "end": "2027-01-13T05:59:59+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。正文特别说明拍卖大亨于05:59:59关闭，届时无法参与该限时玩法或领取其限时奖励；不代表整个迷宫诡域关闭。",
+        "displayNotes": "正文特别说明拍卖大亨于05:59:59关闭，届时无法参与该限时玩法或领取其限时奖励；不代表整个迷宫诡域关闭。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "27742bdc8618df70b7951ba9555fbc15d1481ccc3577e6734efdb9cbceca0090@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:knight",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:knight",
+        "game": "zzz",
+        "category": "event",
+        "title": "启幕编演：骑士初临",
+        "start": null,
+        "end": "2027-01-13T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。完成编演任务可获菲林、高保真母盘等奖励。",
+        "displayNotes": "完成编演任务可获菲林、高保真母盘等奖励。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "6845951082df7b63bbef95f67458f54326d6c92f4788ef74ff9bac7ceb9965ca@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:knight",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:knight",
+        "game": "zzz",
+        "category": "event",
+        "title": "启幕编演：骑士初临",
+        "start": null,
+        "end": "2027-01-13T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。完成编演任务可获菲林、高保真母盘等奖励。",
+        "displayNotes": "完成编演任务可获菲林、高保真母盘等奖励。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "c4ca1baa84162b3f7232c946c77f324d67b803ce3defe4e84c94c446ba398297@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:outfit-day",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:outfit-day",
+        "game": "zzz",
+        "category": "event",
+        "title": "挽昼「晴夜闲游」时装限时折扣",
+        "start": null,
+        "end": "2027-01-13T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。单品折扣期2680菲林底片，折扣结束后恢复3280；本条不表示单品下架。",
+        "displayNotes": "单品折扣期2680菲林底片，折扣结束后恢复3280；本条不表示单品下架。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "24e2749a7046c0d1b1c33acd19bb3851b6a6b5f3bdd809669cdcdd9c25c1ddf0@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:outfit-day",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:outfit-day",
+        "game": "zzz",
+        "category": "event",
+        "title": "挽昼「晴夜闲游」时装限时折扣",
+        "start": null,
+        "end": "2027-01-13T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。单品折扣期2680菲林底片，折扣结束后恢复3280；本条不表示单品下架。",
+        "displayNotes": "单品折扣期2680菲林底片，折扣结束后恢复3280；本条不表示单品下架。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "bd6851409d5cb3b08a942eb6d4a00913615ecfb4e1a4d3dd2e5c6449a29103d7@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:outfit-bundle",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:outfit-bundle",
+        "game": "zzz",
+        "category": "event",
+        "title": "星月漫步：挽昼时装限定礼盒",
+        "start": null,
+        "end": "2027-01-13T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。礼盒上架窗口内售价2980菲林底片，包含多形象时装、偕行体验、悠游动作等；与单品折扣分别记录。",
+        "displayNotes": "礼盒上架窗口内售价2980菲林底片，包含多形象时装、偕行体验、悠游动作等；与单品折扣分别记录。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "57353434817f4dbbb95ceb9cc51e1ccf6c3c0a50257bd33ced3609635e3eb531@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:outfit-bundle",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:outfit-bundle",
+        "game": "zzz",
+        "category": "event",
+        "title": "星月漫步：挽昼时装限定礼盒",
+        "start": null,
+        "end": "2027-01-13T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。礼盒上架窗口内售价2980菲林底片，包含多形象时装、偕行体验、悠游动作等；与单品折扣分别记录。",
+        "displayNotes": "礼盒上架窗口内售价2980菲林底片，包含多形象时装、偕行体验、悠游动作等；与单品折扣分别记录。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "b7fc1963f82c2d518d1f40ac3f2c0f380ea41cc7b9852682adfc763c412988ac@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:outfit-robin",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:outfit-robin",
+        "game": "zzz",
+        "category": "event",
+        "title": "知更鸟「银河律动」时装限时折扣",
+        "start": null,
+        "end": "2027-01-13T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。单品折扣期1350菲林底片，折扣结束后恢复1680；本条不表示单品下架。",
+        "displayNotes": "单品折扣期1350菲林底片，折扣结束后恢复1680；本条不表示单品下架。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "a061d8b5f6dbbb351881d0f028d4ae0324448f46f0e970fdb9e40aa35ef0d69d@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:outfit-robin",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:outfit-robin",
+        "game": "zzz",
+        "category": "event",
+        "title": "知更鸟「银河律动」时装限时折扣",
+        "start": null,
+        "end": "2027-01-13T05:59:00+08:00",
+        "startText": "3.4版本更新后",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。单品折扣期1350菲林底片，折扣结束后恢复1680；本条不表示单品下架。",
+        "displayNotes": "单品折扣期1350菲林底片，折扣结束后恢复1680；本条不表示单品下架。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "3ea9c334896a35abed84c05ea23978e1ab9ac9b8e309e86f6f01788784695424@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:fix-compensation",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:167568:fix-compensation",
+        "game": "zzz",
+        "category": "event",
+        "title": "3.4问题修复补偿：上线收取邮件截止",
+        "start": null,
+        "end": "2027-01-01T23:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。菲林300；对象为2026/12/02 06:00前绳网等级≥4级的绳匠。须在截止前上线收取邮件；邮件有效期30天，不反推实际发信或过期时刻。",
+        "displayNotes": "菲林300；对象为2026/12/02 06:00前绳网等级≥4级的绳匠。须在截止前上线收取邮件；邮件有效期30天，不反推实际发信或过期时刻。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-01T23:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
+    },
+    {
+      "uid": "a065239d2da59e9fb96e6458a8293daf40de121733909f36e8d71982bc73d029@hoyo-cn-calendar",
+      "eventId": "zzz:website:167568:fix-compensation",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:167568:fix-compensation",
+        "game": "zzz",
+        "category": "event",
+        "title": "3.4问题修复补偿：上线收取邮件截止",
+        "start": null,
+        "end": "2027-01-01T23:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/167568",
+        "notes": "完整更新公告对应独立段落人工核对；北京时间，不推算未明确阶段或邮件有效期。菲林300；对象为2026/12/02 06:00前绳网等级≥4级的绳匠。须在截止前上线收取邮件；邮件有效期30天，不反推实际发信或过期时刻。",
+        "displayNotes": "菲林300；对象为2026/12/02 06:00前绳网等级≥4级的绳匠。须在截止前上线收取邮件；邮件有效期30天，不反推实际发信或过期时刻。",
+        "modified": "2026-12-03T19:04:51.104Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-01T23:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-03T19:04:51.104Z",
+      "publishedAt": "2026-12-03T19:13:47.492Z",
+      "state": "active"
     }
   ]
 }

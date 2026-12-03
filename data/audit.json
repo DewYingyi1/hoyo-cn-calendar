@@ -2086,5 +2086,130 @@
       "imageBytesUnchanged": true
     },
     "notes": "重新核对当前官方完整正文及全部2张原图。与11月20日已审版本比较，仅官方标题改为现已开启、发布时间更新；正文、图片列表和逐图SHA256完全一致。第2张图的窗口仍为2026/11/24 18:00至2026/12/15 14:59，保留原有日程、精确时刻、稳定身份、modified、sequence和UID。两组角色的且试身手仍合并于167384:trial；集录中的角色和武器仍为同一祈愿。无额外独有日程，不新增事件、别名或永久抑制。仅把当前标题/正文digest与这次完整图片列表/字节重新绑定；未来正文/列表/字节变化仍须重新送审。"
+  },
+  {
+    "game": "starrail",
+    "source": "website",
+    "postId": "167547",
+    "digest": "cb620e8ef5828c000d2d1eb453cc71add78673c8e45c6b4550fdd64585a1244e",
+    "decision": "confirmed-official-body-and-all-images",
+    "checkedAt": "2026-12-03T19:04:51.104Z",
+    "imagesHash": "c501989c46037a739f670801473a8bb313458d735ad621a757da9568f53ac743",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/55754d9644eed59eb96753181b7b9947_7472659169525106145.png": "04fd36c6739b7f38bf01a23b5b48c7b8c26a1970c5f0ec18e6a5c84b7610642b",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/97eca6d6dfd761b47599cc6bea806d14_821774250186795783.jpg": "58675caab7437e2f8edb000ef86fe6ce1d3e7fb4b67066bc2a8100581a627d47",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/ba708c6d1b119e2cfdde0d7064beac33_6565256942120369800.png": "2f91dc9bf51fd4f5f79742639fa60b10811fff49c3e79e3b979147ba195c730b",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/d5e1a4ff3a2976e44f5f733f05e8d1ad_1818617632798533176.png": "80cce713444d9bf90cf907fc39c0745eb302c99d629e40dfe3d608fbe5b881a8",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/798adc685ea43adb1765be7b358c9de1_6984366193920083275.png": "9bcf75c6fce8cf57c3e3824c1aa8ef6588e5830e453da63c85ae52b3e071e9f5",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/e3d5f68ee64b8ba7372daffed66543dd_1605449021541587443.png": "5ee436a01e7d363a91c87c8c68d4507f5c554c369c2040381c84c902df1dd118",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/1e2435a7de427056a1b4618d526de82f_1762106482869588853.png": "3004c1e1ac3f886b07214570bf1695841dd632057ff20635de332e6e1d94c3ad",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/8e1a65dcfef4ecfc14f7a32981690788_5816655828761911196.png": "5418776ecdc8b4da660230f2699df7ab97bfc4736c3dd3ec28ceb47e62c54459",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/a15142840a7354926d6856c3e095bd23_87159838331431171.png": "930ac2cf2aac12557525f80c39cc58f9da2896131ad06fc05a3a751c128ca431",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/2ca522ae8427b6dba25affeada41d5a6_7738475516725728169.png": "cc00f1e0b88c679f622ace559ddb5d921f324847d54f839a95242b8208bfe7bf",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/e5d8d8e69395ca6266ef6a2ea3d6374b_7769486013033940910.png": "3ad609463f96a3debbef23a749b7d3537f9dfd9611c1dbcb92d04316bcf81169",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/aa6a99886c02c9199073f034fb0fca92_289836910801749331.png": "a5056f2fc868b1bdeb54a927f7c6914aac7e55e68b3021978211d962d5a594d1",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/5eade8f04951eb360ac2a6fafec37d6f_8793611883957574013.png": "85ddbba26322a37c02f433dab6906344efd2de64312adc4f056b0d1084319c38",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/e5759184438c17e68b8ec041c389b487_4797579759534774240.png": "f2b0dd123cd036e058e6aa7c0be7dab6592125c3d2b952e0324b72a13b9a02eb"
+    },
+    "evidenceUrls": [
+      "https://sr.mihoyo.com/news/167547",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/55754d9644eed59eb96753181b7b9947_7472659169525106145.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/97eca6d6dfd761b47599cc6bea806d14_821774250186795783.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/ba708c6d1b119e2cfdde0d7064beac33_6565256942120369800.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/d5e1a4ff3a2976e44f5f733f05e8d1ad_1818617632798533176.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/798adc685ea43adb1765be7b358c9de1_6984366193920083275.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/e3d5f68ee64b8ba7372daffed66543dd_1605449021541587443.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/1e2435a7de427056a1b4618d526de82f_1762106482869588853.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/8e1a65dcfef4ecfc14f7a32981690788_5816655828761911196.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/a15142840a7354926d6856c3e095bd23_87159838331431171.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/2ca522ae8427b6dba25affeada41d5a6_7738475516725728169.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/e5d8d8e69395ca6266ef6a2ea3d6374b_7769486013033940910.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/aa6a99886c02c9199073f034fb0fca92_289836910801749331.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/5eade8f04951eb360ac2a6fafec37d6f_8793611883957574013.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/167547/e5759184438c17e68b8ec041c389b487_4797579759534774240.png"
+    ],
+    "calendarEventIds": [
+      "starrail:website:167547:acheron",
+      "starrail:website:167547:acheron-lightcone",
+      "starrail:website:167547:imbibitor-lunae",
+      "starrail:website:167547:imbibitor-lunae-lightcone",
+      "starrail:website:167547:jing-yuan",
+      "starrail:website:167547:jing-yuan-lightcone",
+      "starrail:website:167547:trial-reruns"
+    ],
+    "coveredByEventIds": [
+      "starrail:website:167299:aha",
+      "starrail:website:167299:aha-lightcone",
+      "starrail:website:167299:trial-aha"
+    ],
+    "notes": "完整正文及全部14张原图目视并逐图SHA256核对。六返场跃迁分别建项，三位返场角色试用合并1条，窗口均12/02 12:00至12/22 15:00。阿哈角色/光锥及阿哈/四星试用仍由167299既有三项覆盖，保留原身份、截止、modified、sequence及UID；自定义角色表没有额外窗口。"
+  },
+  {
+    "game": "zzz",
+    "source": "website",
+    "postId": "167568",
+    "digest": "59964f3b5b4c75f011e3b8d63fb9f6a9c7dcbabd6fc86cef9fa0b85e0d1735f2",
+    "decision": "confirmed-official-body-and-all-images",
+    "checkedAt": "2026-12-03T19:04:51.104Z",
+    "imagesHash": "69991302d0b6aaf7f1d7357ece8f321eeda9a1415ac04a13534adcba3d1f28db",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/nap/167568/3b98f59b6f0887f173eddf8338cdc266_4533324796711963405.jpg": "32d3f167a1117519e0eebbf0e3b2fda5fe7a51e010090e063b5dd034b511f6a6"
+    },
+    "evidenceUrls": [
+      "https://zzz.mihoyo.com/news/167568",
+      "https://fastcdn.mihoyo.com/content-v2/nap/167568/3b98f59b6f0887f173eddf8338cdc266_4533324796711963405.jpg"
+    ],
+    "calendarEventIds": [
+      "zzz:website:167568:event-surprise",
+      "zzz:website:167568:event-star",
+      "zzz:website:167568:event-tea",
+      "zzz:website:167568:event-bounty",
+      "zzz:website:167568:event-heart",
+      "zzz:website:167568:event-bangboo",
+      "zzz:website:167568:event-sound",
+      "zzz:website:167568:event-photo",
+      "zzz:website:167568:event-data",
+      "zzz:website:167568:auction",
+      "zzz:website:167568:knight",
+      "zzz:website:167568:outfit-day",
+      "zzz:website:167568:outfit-bundle",
+      "zzz:website:167568:outfit-robin",
+      "zzz:website:167568:maintenance",
+      "zzz:website:167568:fix-compensation",
+      "zzz:website:167568:assault-phase-1"
+    ],
+    "coveredByEventIds": [
+      "zzz:website:167524",
+      "zzz:website:167525",
+      "zzz:website:167543",
+      "zzz:website:167550",
+      "zzz:website:167555",
+      "zzz:website:167558"
+    ],
+    "notes": "完整343行正文及唯一封面目视并核对全部字节。补九项独有游戏活动、拍卖大亨和骑士初临、三项时装单品优惠/礼盒、预计维护、问题修复补偿上线截止、危局第一期明确更新。已有六独立帖保留，不重复。拍卖大亨专门条款为05:59:59，精确到秒，只指该限时玩法及奖励。网页回归邀请抽奖不在游戏活动收录范围。永久剧情、无具体日期的式舆/危局后两期不造节点。停服补偿受版本结束前和邮件30天有效期共同限制；不把版本结束当实际统一邮件到期，不反推维护完成或发信时间。未来正文、图片列表或字节变更仍须重审。"
+  },
+  {
+    "game": "zzz",
+    "source": "website",
+    "postId": "167557",
+    "digest": "b98a924f0bd83d1e62b06b27e1636eaa23b641cfcaf11343dba939c3baf95509",
+    "decision": "confirmed-official-body-and-all-images",
+    "checkedAt": "2026-12-03T19:04:51.104Z",
+    "imagesHash": "cc62c47932dc9df54b3233263e5cba121bf1712cf63419ca4a6b45e1fb8ed899",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/nap/167557/492a9348919d20413ae814ae40cb2e6c_3935123796466937490.png": "a97e660a9c1a9bccf80315619c901c91a0201a6c2518a2136065e1c0de65c710",
+      "https://fastcdn.mihoyo.com/content-v2/nap/167557/78891d073898ef8ad242875de5be560f_2626044233635884056.jpg": "bbc33da5d0d35530dc67b71475eb50134b5c9fc9a89bc576c05ab43a81d9a544"
+    },
+    "evidenceUrls": [
+      "https://zzz.mihoyo.com/news/167557",
+      "https://fastcdn.mihoyo.com/content-v2/nap/167557/492a9348919d20413ae814ae40cb2e6c_3935123796466937490.png",
+      "https://fastcdn.mihoyo.com/content-v2/nap/167557/78891d073898ef8ad242875de5be560f_2626044233635884056.jpg"
+    ],
+    "calendarEventIds": [
+      "zzz:website:167557:main",
+      "zzz:website:167557:purchase"
+    ],
+    "coveredByEventIds": [],
+    "notes": "完整正文、封面及长图全部目视；活动至2027/01/11 03:59，购买至02:59，拆分两条，均只保留3.4版本更新后作为非精确开始。"
   }
 ]
