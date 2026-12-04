@@ -46,5 +46,18 @@
     "firstSeenAt": "2026-10-03T01:54:39.161Z",
     "resolved": true,
     "changedConfirmation": false
+  },
+  {
+    "game": "genshin",
+    "postId": "167641",
+    "title": "原神·提瓦特纪念站现已上线！",
+    "url": "https://ys.mihoyo.com/main/news/detail/167641",
+    "reason": "未取得唯一带标签的明确时间段",
+    "digest": "3545d75bc1bdde1afd138a9ef6ed6a17e664bf7f9a78c0bbe7011c25efaf9593",
+    "source": "website",
+    "firstSeenAt": "2026-12-04T20:59:30.538Z",
+    "lastSeenAt": "2026-12-04T20:59:30.538Z",
+    "resolved": false,
+    "changedConfirmation": false
   }
 ]
