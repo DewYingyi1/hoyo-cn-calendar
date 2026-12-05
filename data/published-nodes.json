@@ -13995,6 +13995,85 @@
       "modified": "2026-12-03T19:04:51.104Z",
       "publishedAt": "2026-12-03T19:13:47.492Z",
       "state": "active"
+    },
+    {
+      "uid": "2edd605a228424075defef148d685cdb1aa4747b941ec3a9ca233cd1740c1dcf@hoyo-cn-calendar",
+      "eventId": "genshin:website:167667",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:167667",
+        "game": "genshin",
+        "category": "event",
+        "title": "「地脉移涌」活动：「藏金之花」「启示之花」双倍掉落",
+        "start": "2026-12-07T04:00:00+08:00",
+        "end": "2026-12-14T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/167667",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-05T08:03:45.686Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-07T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-05T08:03:45.686Z",
+      "publishedAt": "2026-12-05T08:04:54.693Z",
+      "state": "active"
+    },
+    {
+      "uid": "a9523b068bc6d4234f188328d14a1480ae0df036decd019f074736f345fb7590@hoyo-cn-calendar",
+      "eventId": "genshin:website:167667",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:167667",
+        "game": "genshin",
+        "category": "event",
+        "title": "「地脉移涌」活动：「藏金之花」「启示之花」双倍掉落",
+        "start": "2026-12-07T04:00:00+08:00",
+        "end": "2026-12-14T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/167667",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-05T08:03:45.686Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-14T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-05T08:03:45.686Z",
+      "publishedAt": "2026-12-05T08:04:54.693Z",
+      "state": "active"
+    },
+    {
+      "uid": "d93b33cbb15b8032e0899e253618af54598e131526351fd762cc88990421160e@hoyo-cn-calendar",
+      "eventId": "genshin:website:167667",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:167667",
+        "game": "genshin",
+        "category": "event",
+        "title": "「地脉移涌」活动：「藏金之花」「启示之花」双倍掉落",
+        "start": "2026-12-07T04:00:00+08:00",
+        "end": "2026-12-14T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/167667",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-05T08:03:45.686Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-07T04:00:00+08:00",
+        "end": "2026-12-14T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-05T08:03:45.686Z",
+      "publishedAt": "2026-12-05T08:04:54.693Z",
+      "state": "active"
     }
   ]
 }
