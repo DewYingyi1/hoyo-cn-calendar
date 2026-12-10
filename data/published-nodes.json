@@ -14153,6 +14153,85 @@
       "modified": "2026-12-07T08:33:41.827Z",
       "publishedAt": "2026-12-07T08:43:40.844Z",
       "state": "active"
+    },
+    {
+      "uid": "a7af4036b41c3bd8b451c5434317267c16b0556ff4d9f1ea806bfcdf2564eef1@hoyo-cn-calendar",
+      "eventId": "starrail:website:168257",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168257",
+        "game": "starrail",
+        "category": "event",
+        "title": "「异器盈界」活动：隧洞遗器限时双倍掉落",
+        "start": "2026-12-11T04:00:00+08:00",
+        "end": "2026-12-23T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168257",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-10T17:06:21.168Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-11T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-10T17:06:21.168Z",
+      "publishedAt": "2026-12-10T17:09:26.241Z",
+      "state": "active"
+    },
+    {
+      "uid": "130601979a1656d04adfc8b5631610944624a7511ee7f057090b22b59ff29d70@hoyo-cn-calendar",
+      "eventId": "starrail:website:168257",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168257",
+        "game": "starrail",
+        "category": "event",
+        "title": "「异器盈界」活动：隧洞遗器限时双倍掉落",
+        "start": "2026-12-11T04:00:00+08:00",
+        "end": "2026-12-23T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168257",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-10T17:06:21.168Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-23T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-10T17:06:21.168Z",
+      "publishedAt": "2026-12-10T17:09:26.241Z",
+      "state": "active"
+    },
+    {
+      "uid": "04374be6263c4f8a8091f30cd9eb81a0b6d1b4cf4ef655cb4d4ec13525f49713@hoyo-cn-calendar",
+      "eventId": "starrail:website:168257",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:168257",
+        "game": "starrail",
+        "category": "event",
+        "title": "「异器盈界」活动：隧洞遗器限时双倍掉落",
+        "start": "2026-12-11T04:00:00+08:00",
+        "end": "2026-12-23T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168257",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-10T17:06:21.168Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-11T04:00:00+08:00",
+        "end": "2026-12-23T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-10T17:06:21.168Z",
+      "publishedAt": "2026-12-10T17:09:26.241Z",
+      "state": "active"
     }
   ]
 }

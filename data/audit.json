@@ -2211,5 +2211,24 @@
     ],
     "coveredByEventIds": [],
     "notes": "完整正文、封面及长图全部目视；活动至2027/01/11 03:59，购买至02:59，拆分两条，均只保留3.4版本更新后作为非精确开始。"
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "167641",
+    "digest": "3545d75bc1bdde1afd138a9ef6ed6a17e664bf7f9a78c0bbe7011c25efaf9593",
+    "decision": "confirmed-official-body-and-all-images",
+    "checkedAt": "2026-12-10T17:06:19.761Z",
+    "imagesHash": "aa3de418bff623fb7a296d8afae21db00f146ae9cb7ee38dbe3ed4ae9ac11513",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/167641/0dc45d6d36dde0e3f438385195e18978_8026971275213992481.jpg": "a03dd513db20c560349b4e8f1766983e1bfbbf281ab97e919b65c9c62a5042fa"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/167641",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/167641/0dc45d6d36dde0e3f438385195e18978_8026971275213992481.jpg"
+    ],
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "notes": "已核对完整官网正文和唯一720×320原图。本文介绍提瓦特纪念站及纪念书廊上线，活动时间仅为“2026年12月04日起”，没有明确钟点或截止；后续篇章仅称陆续免费开放。标题原图仅含站点宣传，无额外日程。不把公告发布时间或日期零点当开放时刻，不推算后续篇章时间，不新增日历事件、永久抑制、替换或别名。仅批准本次源专属正文digest、完整图片列表及逐图SHA256；后续正文、列表或图片字节变化仍须重新送审。"
   }
 ]
