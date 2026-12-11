@@ -14232,6 +14232,85 @@
       "modified": "2026-12-10T17:06:21.168Z",
       "publishedAt": "2026-12-10T17:09:26.241Z",
       "state": "active"
+    },
+    {
+      "uid": "2c9bee4ed6083fc75c7210d123acfbe7454eb33ba1a96e915d39bce4a17ba34f@hoyo-cn-calendar",
+      "eventId": "zzz:website:168305",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168305",
+        "game": "zzz",
+        "category": "event",
+        "title": "「先遣赏金-区域巡防」活动说明",
+        "start": "2026-12-14T04:00:00+08:00",
+        "end": "2026-12-19T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168305",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-11T15:23:41.389Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-14T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-11T15:23:41.389Z",
+      "publishedAt": "2026-12-11T15:28:57.980Z",
+      "state": "active"
+    },
+    {
+      "uid": "4d26e9a33d4dcb4ae7f2b353c2d7381555098d76aeb0950629e2ab0f9f30d217@hoyo-cn-calendar",
+      "eventId": "zzz:website:168305",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168305",
+        "game": "zzz",
+        "category": "event",
+        "title": "「先遣赏金-区域巡防」活动说明",
+        "start": "2026-12-14T04:00:00+08:00",
+        "end": "2026-12-19T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168305",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-11T15:23:41.389Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-19T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-11T15:23:41.389Z",
+      "publishedAt": "2026-12-11T15:28:57.980Z",
+      "state": "active"
+    },
+    {
+      "uid": "9dc7b492a6279b32403e7b833520f42ee7bbe485f544ee74cc836ef45b4fb9df@hoyo-cn-calendar",
+      "eventId": "zzz:website:168305",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168305",
+        "game": "zzz",
+        "category": "event",
+        "title": "「先遣赏金-区域巡防」活动说明",
+        "start": "2026-12-14T04:00:00+08:00",
+        "end": "2026-12-19T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168305",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-11T15:23:41.389Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-14T04:00:00+08:00",
+        "end": "2026-12-19T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-11T15:23:41.389Z",
+      "publishedAt": "2026-12-11T15:28:57.980Z",
+      "state": "active"
     }
   ]
 }
