@@ -14311,6 +14311,85 @@
       "modified": "2026-12-11T15:23:41.389Z",
       "publishedAt": "2026-12-11T15:28:57.980Z",
       "state": "active"
+    },
+    {
+      "uid": "7e74eac829d85e3a873be02fa9d97173a4208f7a4896d7364db79f370d40366a@hoyo-cn-calendar",
+      "eventId": "zzz:website:168330",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168330",
+        "game": "zzz",
+        "category": "event",
+        "title": "「心意不可思议！」活动说明",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168330",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-14T14:30:21.138Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-16T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-14T14:30:21.138Z",
+      "publishedAt": "2026-12-14T14:31:20.336Z",
+      "state": "active"
+    },
+    {
+      "uid": "b9c55976c68ab0043034d7ecd4636c19466552ce09cc795ee550a56402181183@hoyo-cn-calendar",
+      "eventId": "zzz:website:168330",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168330",
+        "game": "zzz",
+        "category": "event",
+        "title": "「心意不可思议！」活动说明",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168330",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-14T14:30:21.138Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-04T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-14T14:30:21.138Z",
+      "publishedAt": "2026-12-14T14:31:20.336Z",
+      "state": "active"
+    },
+    {
+      "uid": "e6107dc02a864ab08934c4142e55e5d193ade2dc0939d7d02fe348860700eae4@hoyo-cn-calendar",
+      "eventId": "zzz:website:168330",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168330",
+        "game": "zzz",
+        "category": "event",
+        "title": "「心意不可思议！」活动说明",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168330",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-14T14:30:21.138Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-14T14:30:21.138Z",
+      "publishedAt": "2026-12-14T14:31:20.336Z",
+      "state": "active"
     }
   ]
 }
