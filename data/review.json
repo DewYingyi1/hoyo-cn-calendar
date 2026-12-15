@@ -56,7 +56,7 @@
     "digest": "c146518e3c6f5eec134b800dbbeddf1086dcdc5013a332ac7b26ff6b1fe1bf47",
     "source": "website",
     "firstSeenAt": "2026-12-14T14:30:21.138Z",
-    "lastSeenAt": "2026-12-14T14:30:21.138Z",
+    "lastSeenAt": "2026-12-15T14:09:39.787Z",
     "resolved": false,
     "changedConfirmation": false
   },
@@ -69,7 +69,7 @@
     "digest": "e8811ef8a3a0860ae90c9248c4ec9a4ca6752650519379b3c33952045614346e",
     "source": "website",
     "firstSeenAt": "2026-12-14T14:30:21.138Z",
-    "lastSeenAt": "2026-12-14T14:30:21.138Z",
+    "lastSeenAt": "2026-12-15T14:09:39.787Z",
     "resolved": false,
     "changedConfirmation": false
   },
@@ -82,7 +82,7 @@
     "digest": "f86c1dbadc1c159dc8b3fa9c7c093c36b93aaae37ab1a4a964ceb8fe08f476e3",
     "source": "website",
     "firstSeenAt": "2026-12-14T14:30:21.138Z",
-    "lastSeenAt": "2026-12-14T14:30:21.138Z",
+    "lastSeenAt": "2026-12-15T14:09:39.787Z",
     "resolved": false,
     "changedConfirmation": false
   },
@@ -95,7 +95,7 @@
     "digest": "e6247848924a89b410551d0239fd274c0c876d6ab2e7c28fddf13a3abf82151d",
     "source": "website",
     "firstSeenAt": "2026-12-14T14:30:21.138Z",
-    "lastSeenAt": "2026-12-14T14:30:21.138Z",
+    "lastSeenAt": "2026-12-15T14:09:39.787Z",
     "resolved": false,
     "changedConfirmation": false
   },
@@ -108,7 +108,7 @@
     "digest": "5bfe3d140efc565b4bef515c11d4b709a494841ae924718a4eb9bd336face6e8",
     "source": "website",
     "firstSeenAt": "2026-12-14T14:30:21.138Z",
-    "lastSeenAt": "2026-12-14T14:30:21.138Z",
+    "lastSeenAt": "2026-12-15T14:09:39.787Z",
     "resolved": false,
     "changedConfirmation": false
   },
@@ -121,7 +121,7 @@
     "digest": "b714a78e8256422f934e95f90205b69498cc5e8c035e67d0769883f2c414d5cf",
     "source": "website",
     "firstSeenAt": "2026-12-14T14:30:21.138Z",
-    "lastSeenAt": "2026-12-14T14:30:21.138Z",
+    "lastSeenAt": "2026-12-15T14:09:39.787Z",
     "resolved": false,
     "changedConfirmation": false
   },
@@ -134,7 +134,20 @@
     "digest": "5682f9d57d670f5b066c9a1114318b9e3b7e0a22e10088105a607150ab1d9591",
     "source": "website",
     "firstSeenAt": "2026-12-14T14:30:21.138Z",
-    "lastSeenAt": "2026-12-14T14:30:21.138Z",
+    "lastSeenAt": "2026-12-15T14:09:39.787Z",
+    "resolved": false,
+    "changedConfirmation": false
+  },
+  {
+    "game": "genshin",
+    "postId": "168365",
+    "title": "7.3版本活动祈愿预告第一期",
+    "url": "https://ys.mihoyo.com/main/news/detail/168365",
+    "reason": "汇总或存在多个截止语义，需要拆分审核",
+    "digest": "586594a0f39f6854502731002c7d1b6c7c38a1a247b9c9eb564dfc2f8ac99e4a",
+    "source": "website",
+    "firstSeenAt": "2026-12-15T14:09:39.787Z",
+    "lastSeenAt": "2026-12-15T14:09:39.787Z",
     "resolved": false,
     "changedConfirmation": false
   }
