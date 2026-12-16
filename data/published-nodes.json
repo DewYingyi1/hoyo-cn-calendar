@@ -14390,6 +14390,164 @@
       "modified": "2026-12-14T14:30:21.138Z",
       "publishedAt": "2026-12-14T14:31:20.336Z",
       "state": "active"
+    },
+    {
+      "uid": "da434757dc176a9e9aba275fb0b2a9811feda78d2f8b4d242d173ef81b24dae8@hoyo-cn-calendar",
+      "eventId": "genshin:website:168376",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168376",
+        "game": "genshin",
+        "category": "event",
+        "title": "原神超话「7.3」版本签到互动活动现已开启",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-26T23:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168376",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-16T08:42:08.562Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-16T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-16T08:42:08.562Z",
+      "publishedAt": "2026-12-16T08:43:11.712Z",
+      "state": "active"
+    },
+    {
+      "uid": "b0c020cccba66eb82cec9ce8e1051368a4f9c39c6e3fbb25a953bab7e209c6d0@hoyo-cn-calendar",
+      "eventId": "genshin:website:168376",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168376",
+        "game": "genshin",
+        "category": "event",
+        "title": "原神超话「7.3」版本签到互动活动现已开启",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-26T23:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168376",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-16T08:42:08.562Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-26T23:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-16T08:42:08.562Z",
+      "publishedAt": "2026-12-16T08:43:11.712Z",
+      "state": "active"
+    },
+    {
+      "uid": "875c4b3bbb1e4a806ef2f7dd276a8ac790867a2b922b18df3aa1fc4dd815d285@hoyo-cn-calendar",
+      "eventId": "genshin:website:168376",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168376",
+        "game": "genshin",
+        "category": "event",
+        "title": "原神超话「7.3」版本签到互动活动现已开启",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-26T23:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168376",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-16T08:42:08.562Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-26T23:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-16T08:42:08.562Z",
+      "publishedAt": "2026-12-16T08:43:11.712Z",
+      "state": "active"
+    },
+    {
+      "uid": "ccd3b768cc41bc367a01c6f7f61a2af2f5359f746e76a5cbe5195bcb021259ee@hoyo-cn-calendar",
+      "eventId": "genshin:website:168377",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168377",
+        "game": "genshin",
+        "category": "event",
+        "title": "「详寻殊异之理」活动：差异校对挑战",
+        "start": "2026-12-18T10:00:00+08:00",
+        "end": "2026-12-28T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168377",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-16T08:42:08.562Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-18T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-16T08:42:08.562Z",
+      "publishedAt": "2026-12-16T08:43:11.712Z",
+      "state": "active"
+    },
+    {
+      "uid": "ae910923e1b9e1774b035f8868930120c9b087adcfd39a9c9aa91ebcd51a3f02@hoyo-cn-calendar",
+      "eventId": "genshin:website:168377",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168377",
+        "game": "genshin",
+        "category": "event",
+        "title": "「详寻殊异之理」活动：差异校对挑战",
+        "start": "2026-12-18T10:00:00+08:00",
+        "end": "2026-12-28T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168377",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-16T08:42:08.562Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2026-12-28T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-16T08:42:08.562Z",
+      "publishedAt": "2026-12-16T08:43:11.712Z",
+      "state": "active"
+    },
+    {
+      "uid": "73e812d6315e92739438713eadca64cc9a53d35918deee175ae7ad2902c10693@hoyo-cn-calendar",
+      "eventId": "genshin:website:168377",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168377",
+        "game": "genshin",
+        "category": "event",
+        "title": "「详寻殊异之理」活动：差异校对挑战",
+        "start": "2026-12-18T10:00:00+08:00",
+        "end": "2026-12-28T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168377",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-16T08:42:08.562Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-18T10:00:00+08:00",
+        "end": "2026-12-28T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-16T08:42:08.562Z",
+      "publishedAt": "2026-12-16T08:43:11.712Z",
+      "state": "active"
     }
   ]
 }

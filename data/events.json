@@ -219,6 +219,42 @@
     "sequence": 0
   },
   {
+    "id": "genshin:website:168367",
+    "game": "genshin",
+    "category": "maintenance",
+    "title": "「她所眷爱的世界」7.3版本更新说明",
+    "start": "2026-12-16T06:00:00+08:00",
+    "end": "2026-12-16T11:00:00+08:00",
+    "url": "https://ys.mihoyo.com/main/news/detail/168367",
+    "notes": "官方维护说明：2026/12/16 06:00开始，预计5个小时完成。。结束按官方预计5小时计算，仅为预计，不代表已开服。",
+    "modified": "2026-12-16T08:42:08.562Z",
+    "sequence": 0
+  },
+  {
+    "id": "genshin:website:168376",
+    "game": "genshin",
+    "category": "event",
+    "title": "原神超话「7.3」版本签到互动活动现已开启",
+    "start": "2026-12-16T10:00:00+08:00",
+    "end": "2027-01-26T23:59:00+08:00",
+    "url": "https://ys.mihoyo.com/main/news/detail/168376",
+    "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+    "modified": "2026-12-16T08:42:08.562Z",
+    "sequence": 0
+  },
+  {
+    "id": "genshin:website:168377",
+    "game": "genshin",
+    "category": "event",
+    "title": "「详寻殊异之理」活动：差异校对挑战",
+    "start": "2026-12-18T10:00:00+08:00",
+    "end": "2026-12-28T03:59:00+08:00",
+    "url": "https://ys.mihoyo.com/main/news/detail/168377",
+    "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+    "modified": "2026-12-16T08:42:08.562Z",
+    "sequence": 0
+  },
+  {
     "id": "starrail:miyoushe:77328417",
     "game": "starrail",
     "category": "livestream",
