@@ -2230,5 +2230,208 @@
     "scheduleDecision": "no-calendar-event",
     "calendarEventIds": [],
     "notes": "已核对完整官网正文和唯一720×320原图。本文介绍提瓦特纪念站及纪念书廊上线，活动时间仅为“2026年12月04日起”，没有明确钟点或截止；后续篇章仅称陆续免费开放。标题原图仅含站点宣传，无额外日程。不把公告发布时间或日期零点当开放时刻，不推算后续篇章时间，不新增日历事件、永久抑制、替换或别名。仅批准本次源专属正文digest、完整图片列表及逐图SHA256；后续正文、列表或图片字节变化仍须重新送审。"
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168340",
+    "digest": "c146518e3c6f5eec134b800dbbeddf1086dcdc5013a332ac7b26ff6b1fe1bf47",
+    "decision": "confirmed-image-summary-split-unique-schedules",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "genshin:website:168340:wind-song",
+      "genshin:website:168340:abyssal-war",
+      "genshin:website:168340:abyssal-war-outburst"
+    ],
+    "notes": "已核对官网完整正文及全部3张原图。只拆出风之歌与花之名、幽境危战整体及紊乱爆发期3条独有明确日程。祈愿及且试身手由168331/168332/168333覆盖，详寻殊异之理由168377覆盖，纪行由168337覆盖，魔神任务限时奖励由168334独立公告覆盖，不重复建项。幻想真境剧诗仅注明2027/01/01更新，没有精确时刻，不造00:00节点。尘歌壶新洞天与世界任务为永久内容，不当作限时活动。第54期冒险助力礼包虽注明7.3版本更新后至2026/12/30 23:59，但沿用166263第52期商城付费礼包排除政策：付费礼包上架不属于公开日历收录的游戏活动、卡池、维护或前瞻，不收录、不新增礼包事件。",
+    "checkedAt": "2026-12-18T05:37:34.272Z",
+    "imagesHash": "3916ebb84bc6fb0f8b3d29c6b7dc4bfd69123e08fcbd212492e0238b43ccc54b",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168340/dbd08879ec065bc79719eba2f35dc4ec_6822920147495913964.png": "2162de641b416f01f1bfea4a4f9e40df0b85ddb5ba962956ebabcdd5aa8078bf",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168340/e7e1d3846c4e808675e4ae1f6e3db3f1_1761231543050991852.jpg": "ae65ac4e2fc08662ee8de54f401ced32fce111172854b269b47149ab61361627",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168340/baf6f71694ae3178833beeb84be44332_1721897738700164304.jpg": "6ff202b0290945607366f66ab8ee262bdddb1f4f1c970d0f0a4e5de09b8b21ef"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168340",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168340/dbd08879ec065bc79719eba2f35dc4ec_6822920147495913964.png",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168340/e7e1d3846c4e808675e4ae1f6e3db3f1_1761231543050991852.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168340/baf6f71694ae3178833beeb84be44332_1721897738700164304.jpg"
+    ]
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168339",
+    "digest": "e8811ef8a3a0860ae90c9248c4ec9a4ca6752650519379b3c33952045614346e",
+    "decision": "confirmed-official-body-and-all-images",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "notes": "已核对官网完整正文及全部2张原图。七圣召唤铸境研炼：奕思巧战只写7.3版本期间持续开放；没有统一精确开始或截止时刻，不从维护结束推开服，不猜版本结束，不生成双null或00:00节点。不永久抑制，未来正文或图片变化仍重新待审。",
+    "checkedAt": "2026-12-18T05:37:34.274Z",
+    "imagesHash": "533c3ca99934497af611203bf6a0c579d3bef6f72878b9ff324a8e9c68268249",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168339/38ef7394026e2583db986c823cebf001_8432061748934879771.jpg": "8e830668156f24bb795cca6f5edc9bc1cc32c99c64cc8051e09b62e915088d99",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168339/39a9268800218f5eb53fb60f590382f1_5604935198841126305.png": "2f81f3eb17fe3cdc3cbc5906a968207b015c0ec5aeead3381d54a9a44d331563"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168339",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168339/38ef7394026e2583db986c823cebf001_8432061748934879771.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168339/39a9268800218f5eb53fb60f590382f1_5604935198841126305.png"
+    ]
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168337",
+    "digest": "f86c1dbadc1c159dc8b3fa9c7c093c36b93aaae37ab1a4a964ceb8fe08f476e3",
+    "decision": "confirmed-image-schedule",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "genshin:website:168337:battle-pass",
+      "genshin:website:168337:battle-pass-purchase"
+    ],
+    "notes": "已核对官网完整正文及唯一官方题图。留馈纪行开放从7.3版本更新后至2027/01/25 03:59；2027/01/25 02:59为绝对购买关闭时刻，购买项仅发布截止，不标相对开始。分为真实存在的开放/购买两条子事件。不存在父事件，无需加入replaceParentIds，也不推断开服时刻。",
+    "checkedAt": "2026-12-18T05:37:34.274Z",
+    "imagesHash": "c23fc0c70faba8bc81cb72305179a76224943490ce0639460d97e3a2783835de",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168337/7462c0f9bc0993efb070dfd1708a7c97_473883230095422421.jpg": "356c422f6a0a1b05c9b3c7df1efc6c0ca7f5f4c7a69eb18bb39eeb9bd8212c7a"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168337",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168337/7462c0f9bc0993efb070dfd1708a7c97_473883230095422421.jpg"
+    ]
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168334",
+    "digest": "0b2cf74d27d4d052780f09327d1ae101d4b76a114888a6f210de4b999e54af09",
+    "decision": "confirmed-image-schedule",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "genshin:website:168334"
+    ],
+    "notes": "已核对官网完整正文及唯一官方题图。正文奖励时间明确为7.3版本更新后至2027/01/26 14:59，独立建立魔神任务额外限时奖励。任务本身为永久新增内容，不因同为7.3版本主题而与168340速递合并、抑制或猜测版本结束。",
+    "checkedAt": "2026-12-18T05:37:34.275Z",
+    "imagesHash": "10c617f0349f8d3a4bf7f07bfbb5eaddf413a404f90bd7895ca454a7b1d6d01e",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168334/deb3d9a2a199614f0a59f89e4566df94_524332729298992236.jpg": "6f4e6c47ee9462ce5ef6ce128ca922183c79997361cbc53508edbcd0868ee843"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168334",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168334/deb3d9a2a199614f0a59f89e4566df94_524332729298992236.jpg"
+    ]
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168333",
+    "digest": "a34faee1ab6cc62a9fb66b9608f38ca7e4bd48ab5630f8404b6f62abd50d30b3",
+    "decision": "confirmed-image-schedule",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "genshin:website:168333"
+    ],
+    "notes": "已核对官网完整正文及全部2张原图。神铸赋形武器祈愿为7.3版本更新后至2027/01/05 17:59，弓·银昼、双手剑·春潮概率UP；不推断开始时刻。",
+    "checkedAt": "2026-12-18T05:37:34.276Z",
+    "imagesHash": "e0a380c743b433d24eda9a584ec6503a1b29cd92c1a91e24334239368f4a5a02",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168333/7ec139fb0cd10651e5c87cdbb285ebad_6243253008512212.jpg": "75dfad120be335360f1eed0571ba91ad691c2509f6ab1be17a5f17043df7e66f",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168333/598cbb02d41a64bec394d91ef6bd5a75_5390987788643157728.png": "ba90bb438bbae1aa12f2515711c0c21003d8383f5df9ea132f64de8b216cb2eb"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168333",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168333/7ec139fb0cd10651e5c87cdbb285ebad_6243253008512212.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168333/598cbb02d41a64bec394d91ef6bd5a75_5390987788643157728.png"
+    ]
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168332",
+    "digest": "ccc1c9ff656b38d5300666fba298bd9c5b13e7b74f5041f6faf25a4e1c18b6be",
+    "decision": "confirmed-image-schedule",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "genshin:website:168332"
+    ],
+    "notes": "已核对官网完整正文及全部2张原图。奉星执仪角色活动祈愿-2为7.3版本更新后至2027/01/05 17:59，与168331为独立卡池。正文明确祈愿开启期间同步开启且试身手，试用合并挂168331:trial，避免重复；不推断开始时刻。",
+    "checkedAt": "2026-12-18T05:37:34.277Z",
+    "imagesHash": "3422df00a9f5e283a73eb352d2b168c0a839da9e1143cc09a0cd831276b2ee27",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168332/bb5484a8fd3c45476729fc4d6fcf9a8c_125839832601583572.jpg": "574d68e53128ab1300defb7d55284b0577124476997e2c23fb465f1de25c2c13",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168332/bfe4c3b5b69cce012d78a9d9eaeb51b9_8416861852291066318.png": "0ca9716e8d8683f3fbb159f6688e0594d0f2e74501eb9b6b185ccdba3c8ee5cc"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168332",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168332/bb5484a8fd3c45476729fc4d6fcf9a8c_125839832601583572.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168332/bfe4c3b5b69cce012d78a9d9eaeb51b9_8416861852291066318.png"
+    ]
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168331",
+    "digest": "31ba08fc9b2702359290670ab3ba75b0811832ee9a9af76551f8f0f398488231",
+    "decision": "confirmed-image-schedule",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "genshin:website:168331",
+      "genshin:website:168331:trial"
+    ],
+    "notes": "已核对官网完整正文及全部2张原图。极夜初晓时角色活动祈愿为7.3版本更新后至2027/01/05 17:59；正文明确祈愿开启期间同步开启且试身手，与168332对应试用合并为168331:trial，不推断开始时刻。",
+    "checkedAt": "2026-12-18T05:37:34.277Z",
+    "imagesHash": "88c9b68183d495acfbcb9ceb294c8f6ac6f6a714e90ac43d2fc9c96f9bc47f2f",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168331/a89fceebf76eefea16ab4f9646a030e9_6306089606793396881.jpg": "04eb8a441794f39676c3f1b4972a80740a640d34ab4739eb3e250e3937e09c82",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168331/6677b84a3360065e96255eb6d682a50e_5670594845516183039.png": "a708fcf00d6f8e80d826bb6bccc80a3e23ed6fbda9fdf5e2f4824a86142bf531"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168331",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168331/a89fceebf76eefea16ab4f9646a030e9_6306089606793396881.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168331/6677b84a3360065e96255eb6d682a50e_5670594845516183039.png"
+    ]
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168325",
+    "digest": "5682f9d57d670f5b066c9a1114318b9e3b7e0a22e10088105a607150ab1d9591",
+    "decision": "confirmed-duplicate-intro-suppressed",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "notes": "已核对官网完整正文及全部2张原图。此为7.3版本更新维护的预告介绍，与已保留168367更新说明中的2026/12/16 06:00开始、预计5小时维护重复；不新增第二个维护事件，仅抑制本篇重复介绍。11:00仅为预计维护结束，不用于推断其他事件开服时刻。",
+    "checkedAt": "2026-12-18T05:37:34.278Z",
+    "imagesHash": "e3b252da72162fecdf7073d2575e486c22edffdc6e3abcbd305f75d8a6106d11",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168325/22037f33a6781c818ff27518c5b63f50_1747343760528740039.jpg": "4cfee3122d41b79fab13e878bcc980776c794af18258787cf216cfb4a42b21c1",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168325/cf7fb56dd23a67095300c2f0ac5b2096_2046618761960480464.jpg": "7a349e1f8544b834ef30b8d6333f9d9e262726d7b30eec61fefaa05a2cf237a0"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168325",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168325/22037f33a6781c818ff27518c5b63f50_1747343760528740039.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168325/cf7fb56dd23a67095300c2f0ac5b2096_2046618761960480464.jpg"
+    ]
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168365",
+    "digest": "586594a0f39f6854502731002c7d1b6c7c38a1a247b9c9eb564dfc2f8ac99e4a",
+    "decision": "confirmed-official-body-and-all-images",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "notes": "已核对官网完整正文及全部2张原图。第一期祈愿汇总仅用作交叉佐证；三组祈愿及合并角色试用由168331/168332/168333独立公告覆盖，不新增事件、不永久抑制本汇总；未来正文、完整图片列表或图片字节变化仍重新待审。",
+    "checkedAt": "2026-12-18T05:37:34.280Z",
+    "imagesHash": "7f8dee5cf47635a82fb570d94c254c380dedf5d78674409f17bb25e1d040e4ef",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168365/277286e4015a4fc1b18ed2c9e0c88e0a_198027990410008410.png": "4c2d42eb8372e63d9893ed26a6200f460a79ba92a0e48298fefd80115de6c7b1",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168365/a4cc97ec58749a0af92ac826c6d2c2de_8474786757675919718.png": "1136572e6c284cbe350d18755da80f00778ffecc0cf8965cca289b1c6a20851b"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168365",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168365/277286e4015a4fc1b18ed2c9e0c88e0a_198027990410008410.png",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168365/a4cc97ec58749a0af92ac826c6d2c2de_8474786757675919718.png"
+    ]
   }
 ]

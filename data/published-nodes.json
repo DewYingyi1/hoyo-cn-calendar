@@ -14548,6 +14548,642 @@
       "modified": "2026-12-16T08:42:08.562Z",
       "publishedAt": "2026-12-16T08:43:11.712Z",
       "state": "active"
+    },
+    {
+      "uid": "c519bd5a57ef415a80f36c1d96c1ec367e209a3eec25a0b4079ddd95bcfe977a@hoyo-cn-calendar",
+      "eventId": "genshin:website:168331",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168331",
+        "category": "banner",
+        "title": "「极夜初晓时」祈愿：霜冕昭苏·安娜丝塔夏概率UP",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-05T17:59:00+08:00",
+        "notes": "官网168331正文及两张原图人工核对：祈愿时间为7.3版本更新后至2027/01/05 17:59；开始时刻未单独公布，不猜版本开服时间。",
+        "displayNotes": "角色祈愿：霜冕昭苏·安娜丝塔夏（冰）概率提升。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168331",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T17:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "6db5b1bce0a802d4f9f38cfc26243054bda33f5b36c71b4c525eb84b897755dc@hoyo-cn-calendar",
+      "eventId": "genshin:website:168331",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168331",
+        "category": "banner",
+        "title": "「极夜初晓时」祈愿：霜冕昭苏·安娜丝塔夏概率UP",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-05T17:59:00+08:00",
+        "notes": "官网168331正文及两张原图人工核对：祈愿时间为7.3版本更新后至2027/01/05 17:59；开始时刻未单独公布，不猜版本开服时间。",
+        "displayNotes": "角色祈愿：霜冕昭苏·安娜丝塔夏（冰）概率提升。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168331",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T17:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "44fc4b5c9c9eac279fbe5ed95575ca6e15d974d5fc913c1e809a0e09e1e5010a@hoyo-cn-calendar",
+      "eventId": "genshin:website:168332",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168332",
+        "category": "banner",
+        "title": "「奉星执仪」祈愿：冬宫侍影·达妮卡概率UP",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-05T17:59:00+08:00",
+        "notes": "官网168332正文及两张原图人工核对：角色活动祈愿-2时间为7.3版本更新后至2027/01/05 17:59；开始时刻未单独公布，不猜版本开服时间。",
+        "displayNotes": "角色祈愿-2：冬宫侍影·达妮卡（雷）概率提升。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168332",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T17:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "2a7cdf3b3d66296ad6c17526f2749b9a76221f0c717dcc5030a6a0a6eb75c977@hoyo-cn-calendar",
+      "eventId": "genshin:website:168332",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168332",
+        "category": "banner",
+        "title": "「奉星执仪」祈愿：冬宫侍影·达妮卡概率UP",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-05T17:59:00+08:00",
+        "notes": "官网168332正文及两张原图人工核对：角色活动祈愿-2时间为7.3版本更新后至2027/01/05 17:59；开始时刻未单独公布，不猜版本开服时间。",
+        "displayNotes": "角色祈愿-2：冬宫侍影·达妮卡（雷）概率提升。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168332",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T17:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "601d976da5ee902f637a42d7b018ae2a4dc36bb0da4519a43e7f66a34dc0cdf1@hoyo-cn-calendar",
+      "eventId": "genshin:website:168333",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168333",
+        "category": "banner",
+        "title": "「神铸赋形」祈愿：银昼、春潮概率UP",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-05T17:59:00+08:00",
+        "notes": "官网168333正文及两张原图人工核对：武器祈愿时间为7.3版本更新后至2027/01/05 17:59；开始时刻未单独公布，不猜版本开服时间。",
+        "displayNotes": "武器祈愿：弓·银昼、双手剑·春潮概率提升。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168333",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T17:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "abdcdf6b471e3233f9e6c876fc84c8883f616b34b4baae694d8c7394f7045a30@hoyo-cn-calendar",
+      "eventId": "genshin:website:168333",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168333",
+        "category": "banner",
+        "title": "「神铸赋形」祈愿：银昼、春潮概率UP",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-05T17:59:00+08:00",
+        "notes": "官网168333正文及两张原图人工核对：武器祈愿时间为7.3版本更新后至2027/01/05 17:59；开始时刻未单独公布，不猜版本开服时间。",
+        "displayNotes": "武器祈愿：弓·银昼、双手剑·春潮概率提升。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168333",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T17:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "2966268fce54f10606ff1cff86f5bdae5ccf4ab0069c1352fc7c6268711b115f@hoyo-cn-calendar",
+      "eventId": "genshin:website:168331:trial",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168331:trial",
+        "category": "event",
+        "title": "「且试身手」角色试用活动",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-05T17:59:00+08:00",
+        "notes": "官网168331及168332正文均明确在祈愿开启期间开启相应且试身手角色试用；两张各自的祈愿时间图均为7.3版本更新后至2027/01/05 17:59。合并为一条角色试用，不重复建项，不推断开始时刻。",
+        "displayNotes": "本期角色祈愿对应的「且试身手」角色试用截止。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168331",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T17:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "4523b5ff50b1036b7ec66d0809cbfa40ebe3a6c79bbc273fc9f946d3b5d513ff@hoyo-cn-calendar",
+      "eventId": "genshin:website:168331:trial",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168331:trial",
+        "category": "event",
+        "title": "「且试身手」角色试用活动",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-05T17:59:00+08:00",
+        "notes": "官网168331及168332正文均明确在祈愿开启期间开启相应且试身手角色试用；两张各自的祈愿时间图均为7.3版本更新后至2027/01/05 17:59。合并为一条角色试用，不重复建项，不推断开始时刻。",
+        "displayNotes": "本期角色祈愿对应的「且试身手」角色试用截止。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168331",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T17:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "f9a106ead4eade6ad2f44a02912da944a19bf53e73670bd9bb849296a60e2afc@hoyo-cn-calendar",
+      "eventId": "genshin:website:168334",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168334",
+        "category": "event",
+        "title": "「她所眷爱的世界」魔神任务限时奖励",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-26T14:59:00+08:00",
+        "notes": "官网168334正文及官方题图人工核对：奖励时间为7.3版本更新后至2027/01/26 14:59。仅指额外奖励时限，魔神任务永久开放；不与168340活动速递合并，不推断开服或版本结束时刻。",
+        "displayNotes": "时限内完成对应魔神任务可额外获得原石、角色突破素材等奖励；任务本身永久开放。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168334",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-26T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "b9c0e6ecaaa6f0f93484cba9633c209513560880e2d4c959687370c9a0326e48@hoyo-cn-calendar",
+      "eventId": "genshin:website:168334",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168334",
+        "category": "event",
+        "title": "「她所眷爱的世界」魔神任务限时奖励",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-26T14:59:00+08:00",
+        "notes": "官网168334正文及官方题图人工核对：奖励时间为7.3版本更新后至2027/01/26 14:59。仅指额外奖励时限，魔神任务永久开放；不与168340活动速递合并，不推断开服或版本结束时刻。",
+        "displayNotes": "时限内完成对应魔神任务可额外获得原石、角色突破素材等奖励；任务本身永久开放。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168334",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-26T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "b5ac06c1eef2bd9602af9358bf7c9ad9eeae50dc5f69672ba91496b4391e635f@hoyo-cn-calendar",
+      "eventId": "genshin:website:168337:battle-pass",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168337:battle-pass",
+        "category": "event",
+        "title": "留馈纪行开放",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-25T03:59:00+08:00",
+        "notes": "官网168337正文及官方题图人工核对：纪行开放时间为7.3版本更新后至2027/01/25 03:59；与购买关闭时间分别提醒，不猜版本开服时刻。",
+        "displayNotes": "留馈纪行开放截止；购买已于当日02:59关闭。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168337",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-25T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "044018ac422af1e6c4bbbb0dfc09ce02c363b3d64abe75da2e2509cb59dda348@hoyo-cn-calendar",
+      "eventId": "genshin:website:168337:battle-pass",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168337:battle-pass",
+        "category": "event",
+        "title": "留馈纪行开放",
+        "start": null,
+        "startText": "7.3版本更新后",
+        "end": "2027-01-25T03:59:00+08:00",
+        "notes": "官网168337正文及官方题图人工核对：纪行开放时间为7.3版本更新后至2027/01/25 03:59；与购买关闭时间分别提醒，不猜版本开服时刻。",
+        "displayNotes": "留馈纪行开放截止；购买已于当日02:59关闭。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168337",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-25T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "a4ac15b069a44f3628db7531ad0cd9b8a4d489ea15defbe79dbfe41e9f035271@hoyo-cn-calendar",
+      "eventId": "genshin:website:168337:battle-pass-purchase",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168337:battle-pass-purchase",
+        "category": "event",
+        "title": "留馈纪行购买",
+        "start": null,
+        "end": "2027-01-25T02:59:00+08:00",
+        "notes": "官网168337正文明确2027/01/25 02:59关闭购买；仅发布绝对购买截止节点，不给购买项标相对开始，也不推断开服。购买关闭比纪行开放结束早1小时，单独提醒。",
+        "displayNotes": "留馈纪行购买截止；纪行本身继续开放至当日03:59。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168337",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-25T02:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "e0b3409c34767a4e241ec96874ef79506ea09c6b69007fcc0be07a7f9e54e7b6@hoyo-cn-calendar",
+      "eventId": "genshin:website:168337:battle-pass-purchase",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168337:battle-pass-purchase",
+        "category": "event",
+        "title": "留馈纪行购买",
+        "start": null,
+        "end": "2027-01-25T02:59:00+08:00",
+        "notes": "官网168337正文明确2027/01/25 02:59关闭购买；仅发布绝对购买截止节点，不给购买项标相对开始，也不推断开服。购买关闭比纪行开放结束早1小时，单独提醒。",
+        "displayNotes": "留馈纪行购买截止；纪行本身继续开放至当日03:59。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168337",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-25T02:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "ddd38725de183347a43b02c17d387c928909e817ea0d66715f05c98373800ebc@hoyo-cn-calendar",
+      "eventId": "genshin:website:168340:wind-song",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168340:wind-song",
+        "category": "event",
+        "title": "「风之歌与花之名」活动",
+        "start": "2026-12-31T10:00:00+08:00",
+        "end": "2027-01-18T03:59:00+08:00",
+        "notes": "官网168340活动速递第2张原图明确：活动时间为2026/12/31 10:00至2027/01/18 03:59。仅拆出该速递中尚未被独立公告覆盖的明确日程。",
+        "displayNotes": "参与活动，可获得活动奖励。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168340",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-31T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "503a5d418e2849e15bdb781439de7d3889cda99fdaab0cf9b43c8d61eccd3810@hoyo-cn-calendar",
+      "eventId": "genshin:website:168340:wind-song",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168340:wind-song",
+        "category": "event",
+        "title": "「风之歌与花之名」活动",
+        "start": "2026-12-31T10:00:00+08:00",
+        "end": "2027-01-18T03:59:00+08:00",
+        "notes": "官网168340活动速递第2张原图明确：活动时间为2026/12/31 10:00至2027/01/18 03:59。仅拆出该速递中尚未被独立公告覆盖的明确日程。",
+        "displayNotes": "参与活动，可获得活动奖励。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168340",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-18T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "47a3c263854d0885a2ec10beb770c4ade4104567e8ca72719dd9d0091951d3c9@hoyo-cn-calendar",
+      "eventId": "genshin:website:168340:wind-song",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168340:wind-song",
+        "category": "event",
+        "title": "「风之歌与花之名」活动",
+        "start": "2026-12-31T10:00:00+08:00",
+        "end": "2027-01-18T03:59:00+08:00",
+        "notes": "官网168340活动速递第2张原图明确：活动时间为2026/12/31 10:00至2027/01/18 03:59。仅拆出该速递中尚未被独立公告覆盖的明确日程。",
+        "displayNotes": "参与活动，可获得活动奖励。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168340",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-31T10:00:00+08:00",
+        "end": "2027-01-18T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "d201a7befb50497cf7fab24201c7522c468e02c0fb43efef45df6ac5701ee4f5@hoyo-cn-calendar",
+      "eventId": "genshin:website:168340:abyssal-war",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168340:abyssal-war",
+        "category": "event",
+        "title": "活动·幽境危战",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-26T03:59:00+08:00",
+        "notes": "官网168340活动速递第3张原图明确：整体活动时间为2026/12/23 10:00至2027/01/26 03:59；紊乱爆发期有不同截止，单独提醒。",
+        "displayNotes": "幽境危战整体活动截止；紊乱爆发期于2027年01月02日03:59先行截止。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168340",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-23T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "fccb5be41778d87ab054559732b45b1baa8f0ad11a5c4e9275a3e5502fc18a44@hoyo-cn-calendar",
+      "eventId": "genshin:website:168340:abyssal-war",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168340:abyssal-war",
+        "category": "event",
+        "title": "活动·幽境危战",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-26T03:59:00+08:00",
+        "notes": "官网168340活动速递第3张原图明确：整体活动时间为2026/12/23 10:00至2027/01/26 03:59；紊乱爆发期有不同截止，单独提醒。",
+        "displayNotes": "幽境危战整体活动截止；紊乱爆发期于2027年01月02日03:59先行截止。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168340",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-26T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "935e8a1eb2342e7c2eb93180c760f06cdbb528adeafabe4653f45c8f2c9cc39d@hoyo-cn-calendar",
+      "eventId": "genshin:website:168340:abyssal-war",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168340:abyssal-war",
+        "category": "event",
+        "title": "活动·幽境危战",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-26T03:59:00+08:00",
+        "notes": "官网168340活动速递第3张原图明确：整体活动时间为2026/12/23 10:00至2027/01/26 03:59；紊乱爆发期有不同截止，单独提醒。",
+        "displayNotes": "幽境危战整体活动截止；紊乱爆发期于2027年01月02日03:59先行截止。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168340",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-26T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "93e19b86955ba6186d2337014dbad4c21107f929090564ba49643f56aa4e6479@hoyo-cn-calendar",
+      "eventId": "genshin:website:168340:abyssal-war-outburst",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168340:abyssal-war-outburst",
+        "category": "event",
+        "title": "幽境危战：紊乱爆发期",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-02T03:59:00+08:00",
+        "notes": "官网168340活动速递第3张原图明确：紊乱爆发期为2026/12/23 10:00至2027/01/02 03:59；不以该阶段截止覆盖整体活动截止。",
+        "displayNotes": "紊乱爆发期截止；幽境危战整体继续至2027年01月26日03:59。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168340",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-23T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "58b4481e1a5ac8fae0b9f1bca939d9e4694f66e8f063d8c097051b488b05c81c@hoyo-cn-calendar",
+      "eventId": "genshin:website:168340:abyssal-war-outburst",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168340:abyssal-war-outburst",
+        "category": "event",
+        "title": "幽境危战：紊乱爆发期",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-02T03:59:00+08:00",
+        "notes": "官网168340活动速递第3张原图明确：紊乱爆发期为2026/12/23 10:00至2027/01/02 03:59；不以该阶段截止覆盖整体活动截止。",
+        "displayNotes": "紊乱爆发期截止；幽境危战整体继续至2027年01月26日03:59。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168340",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-02T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
+    },
+    {
+      "uid": "f53fe4c462f89e4738704dec011601746d544e4363d4dafab688ba3bad20d3fd@hoyo-cn-calendar",
+      "eventId": "genshin:website:168340:abyssal-war-outburst",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168340:abyssal-war-outburst",
+        "category": "event",
+        "title": "幽境危战：紊乱爆发期",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-02T03:59:00+08:00",
+        "notes": "官网168340活动速递第3张原图明确：紊乱爆发期为2026/12/23 10:00至2027/01/02 03:59；不以该阶段截止覆盖整体活动截止。",
+        "displayNotes": "紊乱爆发期截止；幽境危战整体继续至2027年01月26日03:59。",
+        "game": "genshin",
+        "url": "https://ys.mihoyo.com/main/news/detail/168340",
+        "modified": "2026-12-18T05:37:34.281Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-02T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-18T05:37:34.281Z",
+      "publishedAt": "2026-12-18T05:42:13.847Z",
+      "state": "active"
     }
   ]
 }
