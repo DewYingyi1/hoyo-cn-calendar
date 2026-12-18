@@ -36,13 +36,44 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - name: 保存采集记录
+        timeout-minutes: 20
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data
           if ! git diff --cached --quiet; then
             git commit -m 'chore: refresh official calendar data [skip ci]'
-            git push
+            push_succeeded=false
+            for attempt in 1 2 3; do
+              echo "git push attempt ${attempt}/3"
+              set +e
+              push_output="$(git push 2>&1)"
+              push_status=$?
+              set -e
+              printf '%s\n' "$push_output"
+
+              if [ "$push_status" -eq 0 ]; then
+                push_succeeded=true
+                break
+              fi
+
+              if grep -Eiq 'timed out|timeout|could not resolve host|failed to connect|connection reset|connection refused|network is unreachable|remote end hung up|early eof|HTTP/2.*stream|curl (6|7|18|22|28|52|56)([^0-9]|$)|returned error: (429|500|501|502|503|504)|service unavailable|bad gateway|gateway timeout' <<< "$push_output"; then
+                if [ "$attempt" -lt 3 ]; then
+                  delay=$((attempt * 20))
+                  echo "Transient git push failure; retrying in ${delay}s."
+                  sleep "$delay"
+                  continue
+                fi
+              fi
+
+              echo 'git push failed with a non-retryable error or after all retries.' >&2
+              exit "$push_status"
+            done
+
+            if [ "$push_succeeded" != true ]; then
+              echo 'git push did not complete successfully.' >&2
+              exit 1
+            fi
           fi
       - name: 保存本轮健康状态
         uses: actions/upload-artifact@v4
