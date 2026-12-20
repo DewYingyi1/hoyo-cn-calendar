@@ -2433,5 +2433,27 @@
       "https://fastcdn.mihoyo.com/content-v2/hk4e/168365/277286e4015a4fc1b18ed2c9e0c88e0a_198027990410008410.png",
       "https://fastcdn.mihoyo.com/content-v2/hk4e/168365/a4cc97ec58749a0af92ac826c6d2c2de_8474786757675919718.png"
     ]
+  },
+  {
+    "game": "starrail",
+    "source": "website",
+    "postId": "168423",
+    "digest": "35973b109069e73f57c70a20a38591636abf6f34ddfcd2722a600ee2733a38ef",
+    "decision": "confirmed-image-split-reward-and-purchase-deadlines",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "starrail:website:168423:rewards",
+      "starrail:website:168423:purchase"
+    ],
+    "checkedAt": "2026-12-20T00:01:42.087Z",
+    "notes": "已人工核对当前官网完整正文及唯一原图。题图为更新说明、没有额外时间；日期依正文：2026/12/23 4.8版本更新后至2027/02/01 03:59，付费计划购买在同日02:59提前关闭。拆分任务与奖励截止、付费计划购买截止两条；前者开始保留版本更新后原文，后者只有绝对购买截止。当前没有自动父事件，无需replaceParentIds；不添加永久抑制或alias。保留正文digest、完整图片URL列表hash及逐图SHA256，未来任一变化仍需重新审核。",
+    "imagesHash": "7eaff293daca69cb081702eff42bb62191f642ed7f8176a61b64db36b03b10f7",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168423/e35671c2b10e7332d940466cd1cdfcbf_565496337952000656.jpg": "f63717ae64c22430ef77691ac11d45f6895d87d606d55025dce0bab2d04f892e"
+    },
+    "evidenceUrls": [
+      "https://sr.mihoyo.com/news/168423",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168423/e35671c2b10e7332d940466cd1cdfcbf_565496337952000656.jpg"
+    ]
   }
 ]

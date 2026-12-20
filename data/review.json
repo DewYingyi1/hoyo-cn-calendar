@@ -46,18 +46,5 @@
     "firstSeenAt": "2026-10-03T01:54:39.161Z",
     "resolved": true,
     "changedConfirmation": false
-  },
-  {
-    "game": "starrail",
-    "postId": "168423",
-    "title": "4.8版本「无名勋礼」更新",
-    "url": "https://sr.mihoyo.com/news/168423",
-    "reason": "活动截止与购买截止不同，需要拆分审核",
-    "digest": "35973b109069e73f57c70a20a38591636abf6f34ddfcd2722a600ee2733a38ef",
-    "source": "website",
-    "firstSeenAt": "2026-12-19T05:27:36.929Z",
-    "lastSeenAt": "2026-12-19T21:29:06.790Z",
-    "resolved": false,
-    "changedConfirmation": false
   }
 ]

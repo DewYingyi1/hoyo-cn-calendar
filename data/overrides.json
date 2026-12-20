@@ -1960,6 +1960,35 @@
       "url": "https://ys.mihoyo.com/main/news/detail/168340",
       "modified": "2026-12-18T05:37:34.281Z",
       "sequence": 0
+    },
+    {
+      "id": "starrail:website:168423:rewards",
+      "title": "4.8版本无名勋礼：任务与奖励截止",
+      "startText": "2026/12/23 4.8版本更新后",
+      "end": "2027-02-01T03:59:00+08:00",
+      "endText": "2027/02/01 03:59",
+      "notes": "官网168423完整正文及唯一官方题图人工核对：开启时间为2026/12/23 4.8版本更新后至2027/02/01 03:59。此节点表示完成勋礼任务与领取奖励的截止；开始只保留官方原文，不推算开服。购买于同日02:59先关闭，不代表活动提前结束。",
+      "displayNotes": "任务与奖励开放至2027年2月1日03:59；付费计划购买提前一小时关闭。",
+      "game": "starrail",
+      "category": "event",
+      "start": null,
+      "url": "https://sr.mihoyo.com/news/168423",
+      "modified": "2026-12-20T00:01:42.087Z",
+      "sequence": 0
+    },
+    {
+      "id": "starrail:website:168423:purchase",
+      "title": "4.8版本无名勋礼：付费计划购买截止",
+      "end": "2027-02-01T02:59:00+08:00",
+      "endText": "2027/02/01 02:59",
+      "notes": "官网168423注意事项明确：2027/02/01 02:59关闭无名客的荣勋、无名客的奖章及荣勋授章购买；购买关闭后仍可完成任务并领取奖励至同日03:59。只发布绝对购买截止，不额外标购买开启或推测版本开服。",
+      "displayNotes": "只提醒付费计划停止购买；任务与奖励仍开放至同日03:59。",
+      "game": "starrail",
+      "category": "event",
+      "start": null,
+      "url": "https://sr.mihoyo.com/news/168423",
+      "modified": "2026-12-20T00:01:42.087Z",
+      "sequence": 0
     }
   ],
   "replaceParentIds": [
