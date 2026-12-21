@@ -15298,6 +15298,243 @@
       "modified": "2026-12-20T00:01:42.087Z",
       "publishedAt": "2026-12-20T00:04:14.840Z",
       "state": "active"
+    },
+    {
+      "uid": "b96d6c77effe0a91eaa941154df95d64ef4662563138a2e688babbed8c7cc018@hoyo-cn-calendar",
+      "eventId": "zzz:website:168434",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168434",
+        "game": "zzz",
+        "category": "event",
+        "title": "「『嗯呢』从天降」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168434",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-21T05:54:04.492Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-23T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-21T05:54:04.492Z",
+      "publishedAt": "2026-12-21T05:55:40.894Z",
+      "state": "active"
+    },
+    {
+      "uid": "1c5a79133a5a592fb26e0e44e2f133ed97eb92d4c91dce920364d1a90ee30609@hoyo-cn-calendar",
+      "eventId": "zzz:website:168434",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168434",
+        "game": "zzz",
+        "category": "event",
+        "title": "「『嗯呢』从天降」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168434",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-21T05:54:04.492Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-21T05:54:04.492Z",
+      "publishedAt": "2026-12-21T05:55:40.894Z",
+      "state": "active"
+    },
+    {
+      "uid": "c99e24ea44a5dbde132c95e70e908e3f9cc5fef115f0b0341925320f8046ad53@hoyo-cn-calendar",
+      "eventId": "zzz:website:168434",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168434",
+        "game": "zzz",
+        "category": "event",
+        "title": "「『嗯呢』从天降」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168434",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-21T05:54:04.492Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-21T05:54:04.492Z",
+      "publishedAt": "2026-12-21T05:55:40.894Z",
+      "state": "active"
+    },
+    {
+      "uid": "f02292503d5ba09e1acf2b294839387025bd8d7b61ba4688e5f29d92a4694363@hoyo-cn-calendar",
+      "eventId": "zzz:website:168436",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168436",
+        "game": "zzz",
+        "category": "event",
+        "title": "「星途赴约」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168436",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-21T05:54:04.492Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-23T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-21T05:54:04.492Z",
+      "publishedAt": "2026-12-21T05:55:40.894Z",
+      "state": "active"
+    },
+    {
+      "uid": "3e8b3d4b3507a18ac4102483e9622e7ea0ae1fc6aa88c76b305661067ed02747@hoyo-cn-calendar",
+      "eventId": "zzz:website:168436",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168436",
+        "game": "zzz",
+        "category": "event",
+        "title": "「星途赴约」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168436",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-21T05:54:04.492Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-21T05:54:04.492Z",
+      "publishedAt": "2026-12-21T05:55:40.894Z",
+      "state": "active"
+    },
+    {
+      "uid": "c70dcb2eda7f7a33d617e20ecc7e62c00ee81da54fd5b41b5b5dbd15777f8b70@hoyo-cn-calendar",
+      "eventId": "zzz:website:168436",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168436",
+        "game": "zzz",
+        "category": "event",
+        "title": "「星途赴约」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168436",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-21T05:54:04.492Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-21T05:54:04.492Z",
+      "publishedAt": "2026-12-21T05:55:40.894Z",
+      "state": "active"
+    },
+    {
+      "uid": "197fb09dd156589633c954fd7ed77977b9094465bc24b5d597020c0950a9fdf8@hoyo-cn-calendar",
+      "eventId": "zzz:website:168437",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168437",
+        "game": "zzz",
+        "category": "event",
+        "title": "「满格音浪大作战」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168437",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-21T05:54:04.492Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-23T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-21T05:54:04.492Z",
+      "publishedAt": "2026-12-21T05:55:40.894Z",
+      "state": "active"
+    },
+    {
+      "uid": "2760e74e18bc0c9a1a76d8b78ae8caaa107f7a9bec703bd47e4c76bba68cafb1@hoyo-cn-calendar",
+      "eventId": "zzz:website:168437",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168437",
+        "game": "zzz",
+        "category": "event",
+        "title": "「满格音浪大作战」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168437",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-21T05:54:04.492Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-21T05:54:04.492Z",
+      "publishedAt": "2026-12-21T05:55:40.894Z",
+      "state": "active"
+    },
+    {
+      "uid": "b57bd48aaa27143513cd72c3d26c1461fcecaf6aef5782030029b643f1f525c0@hoyo-cn-calendar",
+      "eventId": "zzz:website:168437",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168437",
+        "game": "zzz",
+        "category": "event",
+        "title": "「满格音浪大作战」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168437",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-21T05:54:04.492Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-21T05:54:04.492Z",
+      "publishedAt": "2026-12-21T05:55:40.894Z",
+      "state": "active"
     }
   ]
 }

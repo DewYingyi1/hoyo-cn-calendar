@@ -46,5 +46,18 @@
     "firstSeenAt": "2026-10-03T01:54:39.161Z",
     "resolved": true,
     "changedConfirmation": false
+  },
+  {
+    "game": "genshin",
+    "postId": "168433",
+    "title": "「幽境危战」活动：紊乱地脉挑战",
+    "url": "https://ys.mihoyo.com/main/news/detail/168433",
+    "reason": "未取得唯一带标签的明确时间段",
+    "digest": "ea5ca124dc290ab730097ff226dc7e509837b1ed3b5584c06a7c2a6a9766a28e",
+    "source": "website",
+    "firstSeenAt": "2026-12-21T05:54:04.492Z",
+    "lastSeenAt": "2026-12-21T05:54:04.492Z",
+    "resolved": false,
+    "changedConfirmation": false
   }
 ]
