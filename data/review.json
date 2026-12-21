@@ -56,7 +56,20 @@
     "digest": "ea5ca124dc290ab730097ff226dc7e509837b1ed3b5584c06a7c2a6a9766a28e",
     "source": "website",
     "firstSeenAt": "2026-12-21T05:54:04.492Z",
-    "lastSeenAt": "2026-12-21T05:54:04.492Z",
+    "lastSeenAt": "2026-12-21T15:47:21.888Z",
+    "resolved": false,
+    "changedConfirmation": false
+  },
+  {
+    "game": "starrail",
+    "postId": "168446",
+    "title": "4.8版本更新维护预告",
+    "url": "https://sr.mihoyo.com/news/168446",
+    "reason": "维护开始与预计时长未唯一确定",
+    "digest": "65a805c5fadd76caea9f97bdfe368a557b53484afb9dbeabf0e55992bbc80865",
+    "source": "website",
+    "firstSeenAt": "2026-12-21T15:47:21.888Z",
+    "lastSeenAt": "2026-12-21T15:47:21.888Z",
     "resolved": false,
     "changedConfirmation": false
   }

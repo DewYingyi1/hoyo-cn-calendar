@@ -1,7 +1,7 @@
 {
   "games": {
     "genshin": {
-      "lastSuccessAt": "2026-12-21T05:54:04.492Z",
+      "lastSuccessAt": "2026-12-21T15:47:21.888Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 100,
@@ -17,12 +17,12 @@
       "partial": false
     },
     "starrail": {
-      "lastSuccessAt": "2026-12-21T05:54:04.492Z",
+      "lastSuccessAt": "2026-12-21T15:47:21.888Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
       "eligiblePosts": 39,
-      "earliestPublishedAt": "2026-07-09T04:00:00.000Z",
+      "earliestPublishedAt": "2026-07-11T05:00:00.000Z",
       "coverage": "官网综合栏目前100条（含置顶）；非完整历史",
       "error": null,
       "primarySource": "website",
@@ -33,7 +33,7 @@
       "partial": false
     },
     "zzz": {
-      "lastSuccessAt": "2026-12-21T05:54:04.492Z",
+      "lastSuccessAt": "2026-12-21T15:47:21.888Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
@@ -49,9 +49,9 @@
       "partial": false
     }
   },
-  "lastAttemptAt": "2026-12-21T05:54:04.492Z",
+  "lastAttemptAt": "2026-12-21T15:47:21.888Z",
   "issues": [],
-  "reviewCount": 1,
+  "reviewCount": 2,
   "successfulSources": 3,
   "partialSources": 0,
   "completeSources": 3
