@@ -1,7 +1,7 @@
 {
   "games": {
     "genshin": {
-      "lastSuccessAt": "2026-12-22T14:21:06.691Z",
+      "lastSuccessAt": "2026-12-22T23:18:38.301Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 100,
@@ -17,7 +17,7 @@
       "partial": false
     },
     "starrail": {
-      "lastSuccessAt": "2026-12-22T14:21:06.691Z",
+      "lastSuccessAt": "2026-12-22T23:18:38.301Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
@@ -33,7 +33,7 @@
       "partial": false
     },
     "zzz": {
-      "lastSuccessAt": "2026-12-22T14:21:06.691Z",
+      "lastSuccessAt": "2026-12-22T23:18:38.301Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
@@ -49,7 +49,7 @@
       "partial": false
     }
   },
-  "lastAttemptAt": "2026-12-22T14:21:06.691Z",
+  "lastAttemptAt": "2026-12-22T23:18:38.301Z",
   "issues": [],
   "reviewCount": 3,
   "successfulSources": 3,
