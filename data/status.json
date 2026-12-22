@@ -1,28 +1,28 @@
 {
   "games": {
     "genshin": {
-      "lastSuccessAt": "2026-12-22T00:53:04.626Z",
+      "lastSuccessAt": "2026-12-22T14:21:06.691Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 100,
-      "eligiblePosts": 34,
-      "earliestPublishedAt": "2026-11-01T04:00:00.000Z",
+      "eligiblePosts": 32,
+      "earliestPublishedAt": "2026-11-02T04:00:00.000Z",
       "coverage": "官网综合栏目前100条（含置顶）；非完整历史",
       "error": null,
       "primarySource": "website",
-      "endpoint": "https://api-takumi-static.mihoyo.com",
+      "endpoint": "https://act-api-takumi-static.mihoyo.com",
       "filteredPosts": 0,
       "qualityIssues": [],
       "imageEvidenceIssues": [],
       "partial": false
     },
     "starrail": {
-      "lastSuccessAt": "2026-12-22T00:53:04.626Z",
+      "lastSuccessAt": "2026-12-22T14:21:06.691Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
-      "eligiblePosts": 39,
-      "earliestPublishedAt": "2026-07-11T05:00:00.000Z",
+      "eligiblePosts": 41,
+      "earliestPublishedAt": "2026-07-12T05:00:00.000Z",
       "coverage": "官网综合栏目前100条（含置顶）；非完整历史",
       "error": null,
       "primarySource": "website",
@@ -33,7 +33,7 @@
       "partial": false
     },
     "zzz": {
-      "lastSuccessAt": "2026-12-22T00:53:04.626Z",
+      "lastSuccessAt": "2026-12-22T14:21:06.691Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
@@ -49,9 +49,9 @@
       "partial": false
     }
   },
-  "lastAttemptAt": "2026-12-22T00:53:04.626Z",
+  "lastAttemptAt": "2026-12-22T14:21:06.691Z",
   "issues": [],
-  "reviewCount": 2,
+  "reviewCount": 3,
   "successfulSources": 3,
   "partialSources": 0,
   "completeSources": 3

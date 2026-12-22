@@ -56,7 +56,7 @@
     "digest": "ea5ca124dc290ab730097ff226dc7e509837b1ed3b5584c06a7c2a6a9766a28e",
     "source": "website",
     "firstSeenAt": "2026-12-21T05:54:04.492Z",
-    "lastSeenAt": "2026-12-22T00:53:04.626Z",
+    "lastSeenAt": "2026-12-22T14:21:06.691Z",
     "resolved": false,
     "changedConfirmation": false
   },
@@ -69,7 +69,20 @@
     "digest": "65a805c5fadd76caea9f97bdfe368a557b53484afb9dbeabf0e55992bbc80865",
     "source": "website",
     "firstSeenAt": "2026-12-21T15:47:21.888Z",
-    "lastSeenAt": "2026-12-22T00:53:04.626Z",
+    "lastSeenAt": "2026-12-22T14:21:06.691Z",
+    "resolved": false,
+    "changedConfirmation": false
+  },
+  {
+    "game": "starrail",
+    "postId": "168449",
+    "title": "4.8版本活动跃迁（其一）",
+    "url": "https://sr.mihoyo.com/news/168449",
+    "reason": "汇总或存在多个截止语义，需要拆分审核",
+    "digest": "2e531e967e21e0baf48c2f83c3e873094c869c4f7336385b45d3888ded854adf",
+    "source": "website",
+    "firstSeenAt": "2026-12-22T14:21:06.691Z",
+    "lastSeenAt": "2026-12-22T14:21:06.691Z",
     "resolved": false,
     "changedConfirmation": false
   }

@@ -699,6 +699,19 @@
     "sequence": 0
   },
   {
+    "id": "starrail:website:168450",
+    "game": "starrail",
+    "category": "event",
+    "title": "「二相乐园游梦记」活动说明",
+    "start": null,
+    "end": "2027-02-01T03:59:00+08:00",
+    "startText": "2026/12/23 4.8版本更新后",
+    "url": "https://sr.mihoyo.com/news/168450",
+    "notes": "截止仅指限时活动奖励期；常驻玩法可能继续开放。",
+    "modified": "2026-12-22T14:21:06.691Z",
+    "sequence": 0
+  },
+  {
     "id": "zzz:miyoushe:76998963",
     "game": "zzz",
     "category": "event",
