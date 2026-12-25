@@ -15589,6 +15589,60 @@
       "modified": "2026-12-22T14:21:06.691Z",
       "publishedAt": "2026-12-22T14:21:55.238Z",
       "state": "active"
+    },
+    {
+      "uid": "a7da779512a7dbb00cdd61c8fe1893aebaa150c060070e1e5f01eb672a3d69ab@hoyo-cn-calendar",
+      "eventId": "zzz:website:168488",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168488",
+        "game": "zzz",
+        "category": "livestream",
+        "title": "《绝区零》3.5版本「在我们的时代里」前瞻特别节目预告",
+        "start": "2026-12-30T19:30:00+08:00",
+        "end": null,
+        "url": "https://zzz.mihoyo.com/news/168488",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T06:26:35.290Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "前瞻开始",
+        "start": "2026-12-30T19:30:00+08:00",
+        "end": null
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T06:26:35.290Z",
+      "publishedAt": "2026-12-25T06:29:44.816Z",
+      "state": "active"
+    },
+    {
+      "uid": "44dccc0621c30ee6cee2c9537fd5ca02d2d0ec98a9bbe8091c09cbf180714948@hoyo-cn-calendar",
+      "eventId": "zzz:website:168488",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168488",
+        "game": "zzz",
+        "category": "livestream",
+        "title": "《绝区零》3.5版本「在我们的时代里」前瞻特别节目预告",
+        "start": "2026-12-30T19:30:00+08:00",
+        "end": null,
+        "url": "https://zzz.mihoyo.com/news/168488",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T06:26:35.290Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "前瞻开始",
+        "start": "2026-12-30T19:30:00+08:00",
+        "end": null
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T06:26:35.290Z",
+      "publishedAt": "2026-12-25T06:29:44.816Z",
+      "state": "active"
     }
   ]
 }
