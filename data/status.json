@@ -1,13 +1,13 @@
 {
   "games": {
     "genshin": {
-      "lastSuccessAt": "2026-12-25T23:20:26.418Z",
+      "lastSuccessAt": "2026-12-25T23:48:29.487Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 100,
       "eligiblePosts": 31,
       "earliestPublishedAt": "2026-11-02T04:00:00.000Z",
-      "coverage": "官网综合栏目前100条（含置顶）；非完整历史",
+      "coverage": "官网综合栏目本轮读取100条（含置顶），非完整历史",
       "error": null,
       "primarySource": "website",
       "endpoint": "https://act-api-takumi-static.mihoyo.com",
@@ -17,13 +17,13 @@
       "partial": false
     },
     "starrail": {
-      "lastSuccessAt": "2026-12-25T23:20:26.418Z",
+      "lastSuccessAt": "2026-12-25T23:48:29.487Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
       "eligiblePosts": 42,
       "earliestPublishedAt": "2026-07-13T06:00:00.000Z",
-      "coverage": "官网综合栏目前100条（含置顶）；非完整历史",
+      "coverage": "官网综合栏目本轮读取100条（含置顶），非完整历史",
       "error": null,
       "primarySource": "website",
       "endpoint": "https://act-api-takumi-static.mihoyo.com",
@@ -33,13 +33,13 @@
       "partial": false
     },
     "zzz": {
-      "lastSuccessAt": "2026-12-25T23:20:26.418Z",
+      "lastSuccessAt": "2026-12-25T23:48:29.487Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
       "eligiblePosts": 26,
       "earliestPublishedAt": "2026-10-21T03:00:00.000Z",
-      "coverage": "官网综合栏目前100条（含置顶）；非完整历史",
+      "coverage": "官网综合栏目本轮读取100条（含置顶），非完整历史",
       "error": null,
       "primarySource": "website",
       "endpoint": "https://act-api-takumi-static.mihoyo.com",
@@ -47,12 +47,44 @@
       "qualityIssues": [],
       "imageEvidenceIssues": [],
       "partial": false
+    },
+    "bh3": {
+      "lastSuccessAt": "2026-12-25T23:48:29.487Z",
+      "source": "website",
+      "primarySource": "website",
+      "endpoint": "https://act-api-takumi-static.mihoyo.com",
+      "scanned": 100,
+      "officialPosts": 100,
+      "filteredPosts": 0,
+      "eligiblePosts": 79,
+      "earliestPublishedAt": "2024-01-10T12:00:00.000Z",
+      "coverage": "官网综合栏目本轮读取100条（含置顶），非完整历史",
+      "qualityIssues": [],
+      "imageEvidenceIssues": [],
+      "partial": false,
+      "error": null
+    },
+    "planet": {
+      "lastSuccessAt": "2026-12-25T23:48:29.487Z",
+      "source": "website",
+      "primarySource": "website",
+      "endpoint": "https://act-api-takumi-static.mihoyo.com",
+      "scanned": 69,
+      "officialPosts": 68,
+      "filteredPosts": 1,
+      "eligiblePosts": 8,
+      "earliestPublishedAt": "2025-09-25T02:00:00.000Z",
+      "coverage": "官网综合栏目本轮读取69条（含置顶），非完整历史",
+      "qualityIssues": [],
+      "imageEvidenceIssues": [],
+      "partial": false,
+      "error": null
     }
   },
-  "lastAttemptAt": "2026-12-25T23:20:26.418Z",
+  "lastAttemptAt": "2026-12-25T23:48:29.487Z",
   "issues": [],
-  "reviewCount": 0,
-  "successfulSources": 3,
+  "reviewCount": 52,
+  "successfulSources": 5,
   "partialSources": 0,
-  "completeSources": 3
+  "completeSources": 5
 }

@@ -5,7 +5,7 @@ import path from 'node:path';
 import os from 'node:os';
 import { execFile, spawn } from 'node:child_process';
 import { promisify } from 'node:util';
-import { mergeEvents, nodeUid, renderCalendar } from '../lib/calendar.mjs';
+import { GAMES, mergeEvents, nodeUid, renderCalendar } from '../lib/calendar.mjs';
 import { initializeNodeLedger, reconcileNodeLedger, nodeKey } from '../lib/node-ledger.mjs';
 
 const now = '2026-10-03T06:00:00Z';
@@ -355,7 +355,7 @@ test('隔离build集成：持久化账本、抑制/拆分墓碑、退休不显�
     assert.equal((split.match(/STATUS:CANCELLED/g) ?? []).length, 2);
 
     const targets = ['data/published-nodes.json', 'site/data/events.json', 'site/data/status.json', 'site/data/review.json', 'site/.nojekyll',
-      ...['genshin', 'starrail', 'zzz', 'all'].flatMap(game => [`site/ics/${game}.ics`, `site/ics/${game}-timeline.ics`])];
+      ...[...Object.keys(GAMES), 'all'].flatMap(game => [`site/ics/${game}.ics`, `site/ics/${game}-timeline.ics`])];
     const bytesBeforeFailure = new Map(await Promise.all(targets.map(async file => [file, await fs.readFile(path.join(root, file))])));
     await fs.writeFile(path.join(root, 'fail-build.mjs'), `import { build } from './scripts/build.mjs'; const [kind, point] = process.argv.slice(2); await build({ [kind]: Number(point) });`);
     for (const kind of ['failStageAt', 'failCommitAt']) for (let point = 0; point < targets.length; point++) {

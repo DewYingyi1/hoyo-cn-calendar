@@ -2,11 +2,15 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import vm from 'node:vm';
+import { GAMES } from '../lib/calendar.mjs';
 
 async function context() {
   const html = await fs.readFile(new URL('../site/index.html', import.meta.url), 'utf8');
   const source = html.slice(html.indexOf('    function groupEvents('), html.indexOf('    function renderEvents('));
-  const ctx = { games: { genshin: '原神', starrail: '崩坏：星穹铁道', zzz: '绝区零' }, dateValue: value => value ? new Date(value) : null };
+  const games = vm.runInNewContext('(' + html.match(/const games = (\{[^\n]+\});/)[1] + ')');
+  assert.deepEqual(Object.keys(games), Object.keys(GAMES));
+  assert.deepEqual([...html.matchAll(/data-calendar="([^"]+)"/g)].map(match => match[1]), [...Object.keys(GAMES), 'all']);
+  const ctx = { games, dateValue: value => value ? new Date(value) : null };
   vm.createContext(ctx);
   vm.runInContext(source, ctx);
   return { html, ctx };
@@ -17,14 +21,14 @@ test('活动按游戏唯一分组、保留全部记录，新游戏自动独立�
   const events = JSON.parse(await fs.readFile(new URL('../data/events.json', import.meta.url), 'utf8'));
   const originalOrder = events.map(e => e.id);
   const groups = ctx.groupEvents(events);
-  assert.equal(groups.length, 3);
+  assert.equal(groups.length, Object.keys(GAMES).length);
   const grouped = groups.flatMap(g => g.items);
   assert.equal(grouped.length, events.length);
   assert.deepEqual(new Set(grouped.map(e => e.id)), new Set(originalOrder));
   assert.ok(groups.every(g => g.items.every(e => e.game === g.key)));
   assert.deepEqual(events.map(e => e.id), originalOrder, 'Grouping must not mutate the published list');
   const expanded = ctx.groupEvents([...events, { game: 'future-game', title: '新游戏测试' }, { title: '未分类测试' }]);
-  assert.equal(expanded.length, 5);
+  assert.equal(expanded.length, Object.keys(GAMES).length + 2);
   assert.equal(expanded.find(g => g.key === 'future-game').items.length, 1);
   assert.equal(expanded.find(g => g.key === 'other').title, '其他游戏');
 });
@@ -32,9 +36,9 @@ test('活动按游戏唯一分组、保留全部记录，新游戏自动独立�
 test('已注册的空游戏保留收纳栏，不混入其他游戏内容', async () => {
   const { ctx } = await context();
   const groups = ctx.groupEvents([{ game: 'genshin', title: '唯一活动' }]);
-  assert.equal(groups.length, 3);
-  assert.equal(groups[1].items.length, 0);
-  assert.equal(groups[2].items.length, 0);
+  assert.equal(groups.length, Object.keys(GAMES).length);
+  assert.equal(groups.find(group => group.key === 'genshin').items.length, 1);
+  assert.ok(groups.filter(group => group.key !== 'genshin').every(group => group.items.length === 0));
 });
 
 test('游戏和卡片原生折叠、默认收起、按需建卡，无全部游戏筛选', async () => {

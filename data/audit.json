@@ -2568,5 +2568,237 @@
       "https://sr.mihoyo.com/news/168480",
       "https://fastcdn.mihoyo.com/content-v2/hkrpg/168480/31a1f07d107f5254e09c85a936b70e77_3170295380532630483.jpg"
     ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "168468",
+    "digest": "2e22310c30085f135a6d9e01270c89f471688149707d0ee8b244a6ea4ba8e7de",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "bh3:website:168468"
+    ],
+    "notes": "服装补给开放窗口按原文录入，次日的补给卡回收属于后续处理。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/168468"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167603",
+    "digest": "2b4a1192d9466186afb0da866cb4da117c27d08579de5087574adeba5f364172",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "bh3:website:167603"
+    ],
+    "notes": "开放窗于12月25日12:00结束，12月26日04:00为钥卡回收。时间与9.2维护公告长图一致。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167603"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167468",
+    "digest": "39c9599461ea637d38b8ee068de6b9ec1bc9aa8b0d4a8fa9a9f2dc986bc7bc0d",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "notes": "更新内容说明没有独立的精确维护或活动窗口。已另核对维护、版本活动长图和有时刻的专帖。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167468"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167436",
+    "digest": "79c3f5cb5feeb2689a4dafdcf8b872dfa746310e7ae81ca541498d3bbb5af34f",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "bh3:website:167436:supply",
+      "bh3:website:167436:trial",
+      "bh3:website:167436:training"
+    ],
+    "notes": "协同补给、体验关卡及养成活动是三个同起止的事项。版本更新后开始，1月8日12:00截止。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167436"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167433",
+    "digest": "58bcc06fb6ff0b2f91e0cd0cdf2453175d93b7a93b49fec7bfff799d4d276bc9",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "bh3:website:167433:reward",
+      "bh3:website:167433:tracking"
+    ],
+    "notes": "游羽欣临有独立截止。循迹追猎作为任务关联活动明确于1月11日10:00开放，暂仅记开启时刻。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167433"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167432",
+    "digest": "a6b44121383247c30d50fcb3c6d5eb822c8aabbfdb025963bb82b180f276a838",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "bh3:website:167432",
+      "bh3:website:167432:show",
+      "bh3:website:167432:rank-up",
+      "bh3:website:167432:character",
+      "bh3:website:167432:equipment"
+    ],
+    "notes": "正文给出预计维护窗口。长图给出四项独有的明确区间，其余游戏内活动与卡池由各自专帖覆盖。预下载和商城礼包见原文。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "005f8d160b2fab664d1ae96a602cc8dbc24b7ecb077b298d102f1850234dfed6",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167432/08f2a31832ac007a5cd8900341c10f35_4771208873519112468.png": "e91252b6264fb75479bf72df49c27caa62b0c06a9bbbe4db79092dc2c9979086",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167432/b1c6be25df4dfcb25f4b3457efc5276a_6655461242591791609.png": "fc9eb50ae56caf853fc00e27b9e6171d2065c69a9f88816b2cf9ba1bef0b5741"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167432",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167432/08f2a31832ac007a5cd8900341c10f35_4771208873519112468.png",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167432/b1c6be25df4dfcb25f4b3457efc5276a_6655461242591791609.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167425",
+    "digest": "1bdc702b9c2a267c8adc47d0d6bc8ea31bcbee6950de8d3cd086fc89b8fb343d",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "notes": "正文为累计充值、礼包上架及折扣促销。按既有收录范围归档。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167425"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167423",
+    "digest": "5c49cc5d6f9cf69dced27d9cb1c3933434d9ddd3ea8ecf0a39bb597589e33101",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "bh3:website:167423:supply",
+      "bh3:website:167423:training",
+      "bh3:website:167423:enhancement"
+    ],
+    "notes": "原图确认补给期限。正文另给出养成任务和强化增益的相同期限，分开录入。教学关卡只说明版本更新后开放。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "d93721109e44030627fdee30179f0fe97250e93fb9e4d956c8d51752b23f2419",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167423/00bdf3faeecad231e79494c5e2a1c521_4669876530876532526.png": "2fa080d5c1c69937a14a032e8211a120b3c99301497c9e68d75056a76a20fbd2"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167423",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167423/00bdf3faeecad231e79494c5e2a1c521_4669876530876532526.png"
+    ]
+  },
+  {
+    "game": "planet",
+    "source": "website",
+    "postId": "168254",
+    "digest": "01fb404f765890a7310a3590fad85b09b79e5651eddb00e02088beb43cf01910",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "planet:website:168254:purchase",
+      "planet:website:168254:benefits"
+    ],
+    "notes": "正文分别给出季卡购买与生效时间，精确到秒。配图为季卡介绍。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "a833fa61092a6bb1b92c81c9cf403ce91e356101e620eafd6372b75582518b65",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_5520899573110446414.jpg": "0b3bd533fc829112ecf03fd664ee97f38e34ad880aff0341917e733d69d1627f"
+    },
+    "evidenceUrls": [
+      "https://planet.mihoyo.com/news?tab=0&detail=168254",
+      "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_5520899573110446414.jpg"
+    ]
+  },
+  {
+    "game": "planet",
+    "source": "website",
+    "postId": "167631",
+    "digest": "435e73b828c42d4d09625bd2fdcdf57e57f3afec1d26b82a0f4598b20419c9d7",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "planet:website:167631"
+    ],
+    "notes": "活动中心领取期限到1月3日05:59:59。正文另说明逾期仍可从飞件箱领取，未给出飞件期限。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "daad6eb966529e426a69e1a153a86a5b4630706f7b06d5290ffd8a74d763bb68",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_6675949504231905792.jpg": "4d8edea0732df0f3bd2ed106b7cdeba95916a29e775b9c2cf9df964445c1bcda"
+    },
+    "evidenceUrls": [
+      "https://planet.mihoyo.com/news?tab=0&detail=167631",
+      "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_6675949504231905792.jpg"
+    ]
+  },
+  {
+    "game": "planet",
+    "source": "website",
+    "postId": "167605",
+    "digest": "ebf5854e2c7f95be52669c0f50862530ca50375117c49bbf623e3d8e5ee83006",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "notes": "签到活动永久开放，结束以个人领取进度为准。已核对正文及封面。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "5077aa5e947094465f4c8a082d784176facd9d1edf75c4d1dc15c5233c07ff43",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_9066311695480322435.png": "3e47aa6626ba40158efa48499e286874ddd5e07d861fd8600dda5fd5f47960eb"
+    },
+    "evidenceUrls": [
+      "https://planet.mihoyo.com/news?tab=0&detail=167605",
+      "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_9066311695480322435.png"
+    ]
+  },
+  {
+    "game": "planet",
+    "source": "website",
+    "postId": "167604",
+    "digest": "7bc060797998868b414c636c0828d34097109b7249a7e730f09cbcb2b778b129",
+    "decision": "reviewed-official-announcement",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "notes": "成长活动永久开放，结束以个人领取进度为准。已核对正文及封面。",
+    "checkedAt": "2026-12-25T23:48:24.787Z",
+    "imagesHash": "8b114d2fc5e8d3a4d1d60df4c26233a42061c2dd0523b0ea4ac3b0c4fce5a692",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_5313055672509106372.png": "a898709426d921e59b325f92de9930454c50a0edf4040ad2464c5788fb30b82e"
+    },
+    "evidenceUrls": [
+      "https://planet.mihoyo.com/news?tab=0&detail=167604",
+      "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_5313055672509106372.png"
+    ]
   }
 ]

@@ -1,11 +1,12 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { approveImageEvidence } from '../lib/image-evidence.mjs';
+import { GAMES } from '../lib/calendar.mjs';
 import { readJson, writeJson, withRepositoryLock } from './build.mjs';
 
 export async function approve(key) {
   return withRepositoryLock(async () => {
-  if (!/^(genshin|starrail|zzz):website:\d+$/.test(key ?? '')) throw new Error('须提供官网公告键，例如 genshin:website:166263');
+  if (!/^[a-z0-9]+:website:\d+$/.test(key ?? '') || !Object.hasOwn(GAMES, key.split(':')[0])) throw new Error('须提供官网公告键，例如 genshin:website:166263');
   const posts = await readJson('data/posts.json', {});
   const confirmations = await readJson('data/confirmations.json', {});
   if (!posts[key]) throw new Error(`没有公告记录：${key}`);

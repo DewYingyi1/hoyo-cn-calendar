@@ -10,9 +10,11 @@
 
 | 游戏 | 默认节点版 |
 | --- | --- |
+| 崩坏3 | https://dewyingyi1.github.io/hoyo-cn-calendar/ics/bh3.ics |
 | 原神 | https://dewyingyi1.github.io/hoyo-cn-calendar/ics/genshin.ics |
-| 星铁 | https://dewyingyi1.github.io/hoyo-cn-calendar/ics/starrail.ics |
+| 星穹铁道 | https://dewyingyi1.github.io/hoyo-cn-calendar/ics/starrail.ics |
 | 绝区零 | https://dewyingyi1.github.io/hoyo-cn-calendar/ics/zzz.ics |
+| 星布谷地 | https://dewyingyi1.github.io/hoyo-cn-calendar/ics/planet.ics |
 | 全部订阅 | https://dewyingyi1.github.io/hoyo-cn-calendar/ics/all.ics |
 
 时间轴版在文件名增加 `-timeline`，例如 `genshin-timeline.ics`。「全部订阅」包含所有已接入游戏，链接为 `all.ics`，时间轴版为 `all-timeline.ics`；以后正式接入新游戏，继续使用同一链接。不要同时添加「全部订阅」与单款游戏订阅，否则相同游戏的日程会重复显示。

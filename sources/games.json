@@ -1,8 +1,12 @@
 {
+  "bh3": {
+    "website": { "base": "https://act-api-takumi-static.mihoyo.com", "fallbackBases": ["https://api-takumi-static.mihoyo.com"], "app": "b9d5f96cd69047eb", "channel": 693, "urlBase": "https://bh3.mihoyo.com/news/693/" } },
   "genshin": {
     "website": { "base": "https://act-api-takumi-static.mihoyo.com", "fallbackBases": ["https://api-takumi-static.mihoyo.com"], "app": "16471662a82d418a", "channel": 720, "urlBase": "https://ys.mihoyo.com/main/news/detail/" } },
   "starrail": {
     "website": { "base": "https://act-api-takumi-static.mihoyo.com", "fallbackBases": ["https://api-takumi-static.mihoyo.com"], "app": "1963de8dc19e461c", "channel": 255, "urlBase": "https://sr.mihoyo.com/news/" } },
   "zzz": {
-    "website": { "base": "https://act-api-takumi-static.mihoyo.com", "fallbackBases": ["https://api-takumi-static.mihoyo.com"], "app": "706fd13a87294881", "channel": 273, "urlBase": "https://zzz.mihoyo.com/news/" } }
+    "website": { "base": "https://act-api-takumi-static.mihoyo.com", "fallbackBases": ["https://api-takumi-static.mihoyo.com"], "app": "706fd13a87294881", "channel": 273, "urlBase": "https://zzz.mihoyo.com/news/" } },
+  "planet": {
+    "website": { "base": "https://act-api-takumi-static.mihoyo.com", "fallbackBases": ["https://api-takumi-static.mihoyo.com"], "app": "26702175a73c4f67", "channel": 1262, "urlBase": "https://planet.mihoyo.com/news?tab=0&detail=" } }
 }

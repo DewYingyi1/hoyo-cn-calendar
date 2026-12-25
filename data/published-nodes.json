@@ -16091,6 +16091,1460 @@
       "modified": "2026-12-25T23:16:48.465Z",
       "publishedAt": "2026-12-25T23:19:10.986Z",
       "state": "active"
+    },
+    {
+      "uid": "aeca2ae53e7f3d24dbcfa1c88e03bad58810964fe8b889b4dbbb717e2c0f4394@hoyo-cn-calendar",
+      "eventId": "bh3:website:167420",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167420",
+        "game": "bh3",
+        "category": "event",
+        "title": "旧日来客丨七日登录领圣痕自选箱、水晶等奖励",
+        "start": null,
+        "end": "2027-01-28T04:00:00+08:00",
+        "startText": "9.2版本更新后",
+        "url": "https://bh3.mihoyo.com/news/693/167420",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "7837db72d98a03d7947b65ccac0c1bbfba052219bdbab19375c475b180e1dd3f@hoyo-cn-calendar",
+      "eventId": "bh3:website:167420",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167420",
+        "game": "bh3",
+        "category": "event",
+        "title": "旧日来客丨七日登录领圣痕自选箱、水晶等奖励",
+        "start": null,
+        "end": "2027-01-28T04:00:00+08:00",
+        "startText": "9.2版本更新后",
+        "url": "https://bh3.mihoyo.com/news/693/167420",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "d4aada5ad7aac9b308179da891b69e314e3648fee0047df4e725ed361bb2addf@hoyo-cn-calendar",
+      "eventId": "bh3:website:167461",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167461",
+        "game": "bh3",
+        "category": "event",
+        "title": "V9.2作战凭证开启",
+        "start": null,
+        "end": "2027-01-28T06:00:00+08:00",
+        "startText": "9.2版本更新后",
+        "url": "https://bh3.mihoyo.com/news/693/167461",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T06:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "76783d7e5b802e7ba17036e2ced1f291563014669a7f7cde9c270607c68a570d@hoyo-cn-calendar",
+      "eventId": "bh3:website:167461",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167461",
+        "game": "bh3",
+        "category": "event",
+        "title": "V9.2作战凭证开启",
+        "start": null,
+        "end": "2027-01-28T06:00:00+08:00",
+        "startText": "9.2版本更新后",
+        "url": "https://bh3.mihoyo.com/news/693/167461",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T06:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "1f2dc945f8b2e11744d3b8dd9927fe8ec95e367cc11d849e909c351d804f224d@hoyo-cn-calendar",
+      "eventId": "bh3:website:167572",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167572",
+        "game": "bh3",
+        "category": "event",
+        "title": "白丝绒小姐丨服装限时返场",
+        "start": "2026-12-04T12:00:00+08:00",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167572",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-04T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "7fa1db9bc4860f217f9621551b0cc32484c302a2f6407c809c86df69c2b39a70@hoyo-cn-calendar",
+      "eventId": "bh3:website:167572",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167572",
+        "game": "bh3",
+        "category": "event",
+        "title": "白丝绒小姐丨服装限时返场",
+        "start": "2026-12-04T12:00:00+08:00",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167572",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "90f53cf044a04cd5aa1601f29d8cfba23d4df686eceac14fdcb7666c591b9adc@hoyo-cn-calendar",
+      "eventId": "bh3:website:167572",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167572",
+        "game": "bh3",
+        "category": "event",
+        "title": "白丝绒小姐丨服装限时返场",
+        "start": "2026-12-04T12:00:00+08:00",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167572",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-04T12:00:00+08:00",
+        "end": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "60a525f0bf125c222074f2700e9072d4b407b176bd12fd2940411ab5159c11ab@hoyo-cn-calendar",
+      "eventId": "bh3:website:168364",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:168364",
+        "game": "bh3",
+        "category": "event",
+        "title": "一槌定暴富！丨参与活动获取水晶、根源棱镜等奖励！",
+        "start": "2026-12-17T10:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168364",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-17T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "b73676ff672732e729dfb4119a46a2496eb959632361e1550c1f3f6c8fe652b1@hoyo-cn-calendar",
+      "eventId": "bh3:website:168364",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:168364",
+        "game": "bh3",
+        "category": "event",
+        "title": "一槌定暴富！丨参与活动获取水晶、根源棱镜等奖励！",
+        "start": "2026-12-17T10:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168364",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "23e08414ede535eb3ee0d994ee1c158494928b2c55477939b59d81eff09f163b@hoyo-cn-calendar",
+      "eventId": "bh3:website:168364",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:168364",
+        "game": "bh3",
+        "category": "event",
+        "title": "一槌定暴富！丨参与活动获取水晶、根源棱镜等奖励！",
+        "start": "2026-12-17T10:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168364",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-17T10:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "75e03a11344f900d390931e14f87a41bebea5cf94a8cd0f6e4441d9bd98ac484@hoyo-cn-calendar",
+      "eventId": "planet:website:167607",
+      "mode": "nodes",
+      "event": {
+        "id": "planet:website:167607",
+        "game": "planet",
+        "category": "banner",
+        "title": "「星海唤舟」限时上新：「露芽星」主题家具限时上新！",
+        "start": null,
+        "end": "2027-01-05T05:59:59+08:00",
+        "startText": "2026年12月4日公测开服后",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=167607",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T05:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "38092ef5db70b44f8dbae6f2fd8bb8bd445a6aeca34a4a7e01c12e72b04ae2ae@hoyo-cn-calendar",
+      "eventId": "planet:website:167607",
+      "mode": "timeline",
+      "event": {
+        "id": "planet:website:167607",
+        "game": "planet",
+        "category": "banner",
+        "title": "「星海唤舟」限时上新：「露芽星」主题家具限时上新！",
+        "start": null,
+        "end": "2027-01-05T05:59:59+08:00",
+        "startText": "2026年12月4日公测开服后",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=167607",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T05:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "2ed534b3066a2651e9a9979279f2db5388ada3de91c4d2acd80143b560eb8967@hoyo-cn-calendar",
+      "eventId": "planet:website:167608",
+      "mode": "nodes",
+      "event": {
+        "id": "planet:website:167608",
+        "game": "planet",
+        "category": "banner",
+        "title": "「星海唤舟」限时上新：「云摇晴空」「乌有雨」服饰套装限时上新！",
+        "start": null,
+        "end": "2027-01-05T05:59:59+08:00",
+        "startText": "2026年12月4日公测开服后",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=167608",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T05:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "e37e9361f176232a6705fad6a8849810c36eaa4ab1e328c3c04b0f01d98f6dfb@hoyo-cn-calendar",
+      "eventId": "planet:website:167608",
+      "mode": "timeline",
+      "event": {
+        "id": "planet:website:167608",
+        "game": "planet",
+        "category": "banner",
+        "title": "「星海唤舟」限时上新：「云摇晴空」「乌有雨」服饰套装限时上新！",
+        "start": null,
+        "end": "2027-01-05T05:59:59+08:00",
+        "startText": "2026年12月4日公测开服后",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=167608",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-05T05:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "63697bd218bd19493e7727148f890825e57f55e87999833b764c3a6ba5aea1f3@hoyo-cn-calendar",
+      "eventId": "planet:website:167609",
+      "mode": "nodes",
+      "event": {
+        "id": "planet:website:167609",
+        "game": "planet",
+        "category": "banner",
+        "title": "「星海唤舟」限时上新：「花野栖居」主题家具限时上新！",
+        "start": null,
+        "end": "2027-02-24T05:29:59+08:00",
+        "startText": "2026年12月4日公测开服后",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=167609",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-24T05:29:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "8f0e5c6d743c0f139f01e248344c9517c8ca74b16bc08b6d1516ff4d4386b554@hoyo-cn-calendar",
+      "eventId": "planet:website:167609",
+      "mode": "timeline",
+      "event": {
+        "id": "planet:website:167609",
+        "game": "planet",
+        "category": "banner",
+        "title": "「星海唤舟」限时上新：「花野栖居」主题家具限时上新！",
+        "start": null,
+        "end": "2027-02-24T05:29:59+08:00",
+        "startText": "2026年12月4日公测开服后",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=167609",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-24T05:29:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "adff9a42593fdd4a41928717bcd8aebad812ed3161e5caba42c8eda04b16acac@hoyo-cn-calendar",
+      "eventId": "planet:website:167610",
+      "mode": "nodes",
+      "event": {
+        "id": "planet:website:167610",
+        "game": "planet",
+        "category": "banner",
+        "title": "「星海唤舟」限时上新：「寻梦星辰」「寻梦星河」服饰套装限时上新！",
+        "start": null,
+        "end": "2027-01-13T05:59:59+08:00",
+        "startText": "2026年12月4日公测开服后",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=167610",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "cb3f9ab77779f2ccd0ee2407f76a5abcc308a57ca4fe9fa464ece7e9965552d6@hoyo-cn-calendar",
+      "eventId": "planet:website:167610",
+      "mode": "timeline",
+      "event": {
+        "id": "planet:website:167610",
+        "game": "planet",
+        "category": "banner",
+        "title": "「星海唤舟」限时上新：「寻梦星辰」「寻梦星河」服饰套装限时上新！",
+        "start": null,
+        "end": "2027-01-13T05:59:59+08:00",
+        "startText": "2026年12月4日公测开服后",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=167610",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-25T23:36:30.464Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-13T05:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:36:30.464Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "1ebe340143d6c1232c08a9126d26f9e0206e7d9b0838af0307dc5f4b5e5911c5@hoyo-cn-calendar",
+      "eventId": "planet:website:167631",
+      "mode": "nodes",
+      "event": {
+        "id": "planet:website:167631",
+        "game": "planet",
+        "category": "event",
+        "title": "致种星人的一封信",
+        "start": null,
+        "startText": "2026年12月4日 公测开服后",
+        "end": "2027-01-03T05:59:59+08:00",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=167631",
+        "notes": "活动中心领取期限到1月3日05:59:59。正文另说明逾期仍可从飞件箱领取，未给出飞件期限。",
+        "displayNotes": "活动中心领取预约奖励，活动结束后未领取的奖励可在飞件箱查收。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 1
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-03T05:59:59+08:00"
+      },
+      "sequence": 1,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "7e8ab3b472ced61d5276477855ace1f564da979ccffdc9a6394bf7c27485801b@hoyo-cn-calendar",
+      "eventId": "planet:website:167631",
+      "mode": "timeline",
+      "event": {
+        "id": "planet:website:167631",
+        "game": "planet",
+        "category": "event",
+        "title": "致种星人的一封信",
+        "start": null,
+        "startText": "2026年12月4日 公测开服后",
+        "end": "2027-01-03T05:59:59+08:00",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=167631",
+        "notes": "活动中心领取期限到1月3日05:59:59。正文另说明逾期仍可从飞件箱领取，未给出飞件期限。",
+        "displayNotes": "活动中心领取预约奖励，活动结束后未领取的奖励可在飞件箱查收。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 1
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-03T05:59:59+08:00"
+      },
+      "sequence": 1,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "33e4b936bca01d3c890e1601296be4f532fb95f063610f81a59b6904fd13b899@hoyo-cn-calendar",
+      "eventId": "bh3:website:168468",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:168468",
+        "game": "bh3",
+        "category": "banner",
+        "title": "「时光追忆」服装补给",
+        "start": "2026-12-25T12:00:00+08:00",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168468",
+        "notes": "服装补给开放窗口按原文录入，次日的补给卡回收属于后续处理。",
+        "displayNotes": "限时返场「时砾逐光」「春好桃夭」「星穹圣诗」。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-25T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "705c186f97980a7c084ab2c82e02fed901fa4a9a90a347d35ad0ca248900ad2b@hoyo-cn-calendar",
+      "eventId": "bh3:website:168468",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:168468",
+        "game": "bh3",
+        "category": "banner",
+        "title": "「时光追忆」服装补给",
+        "start": "2026-12-25T12:00:00+08:00",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168468",
+        "notes": "服装补给开放窗口按原文录入，次日的补给卡回收属于后续处理。",
+        "displayNotes": "限时返场「时砾逐光」「春好桃夭」「星穹圣诗」。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "f54877fb4d36425d358728e98cc6af4c68ea4f8927d3ceb878a95772d09fb3d5@hoyo-cn-calendar",
+      "eventId": "bh3:website:168468",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:168468",
+        "game": "bh3",
+        "category": "banner",
+        "title": "「时光追忆」服装补给",
+        "start": "2026-12-25T12:00:00+08:00",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168468",
+        "notes": "服装补给开放窗口按原文录入，次日的补给卡回收属于后续处理。",
+        "displayNotes": "限时返场「时砾逐光」「春好桃夭」「星穹圣诗」。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-25T12:00:00+08:00",
+        "end": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "5a5f31511af5d91c706f35afeb7540e388c02a5e6631b0f20d427eaa394f9e01@hoyo-cn-calendar",
+      "eventId": "bh3:website:167436:supply",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167436:supply",
+        "game": "bh3",
+        "category": "banner",
+        "title": "协同补给 · 薇塔",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167436",
+        "notes": "协同补给、体验关卡及养成活动是三个同起止的事项。版本更新后开始，1月8日12:00截止。",
+        "displayNotes": "限时获取S级协同者「薇塔」。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "3d7c658ffffadbb373963be34b37fff8f76b71f459528a18edd2d5420abce38e@hoyo-cn-calendar",
+      "eventId": "bh3:website:167436:supply",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167436:supply",
+        "game": "bh3",
+        "category": "banner",
+        "title": "协同补给 · 薇塔",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167436",
+        "notes": "协同补给、体验关卡及养成活动是三个同起止的事项。版本更新后开始，1月8日12:00截止。",
+        "displayNotes": "限时获取S级协同者「薇塔」。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "884061cda37a82ab8574562722c7ceb6e680d635dfab13c54ac43bad6dd1c7b7@hoyo-cn-calendar",
+      "eventId": "bh3:website:167436:trial",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167436:trial",
+        "game": "bh3",
+        "category": "event",
+        "title": "薇塔体验 · 向导的第一课",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167436",
+        "notes": "协同补给、体验关卡及养成活动是三个同起止的事项。版本更新后开始，1月8日12:00截止。",
+        "displayNotes": "完成体验关可领取首通奖励。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "3047b55e2a267ef7463ae548e215b1cbfc9353dcddf885338338c2bd5100c958@hoyo-cn-calendar",
+      "eventId": "bh3:website:167436:trial",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167436:trial",
+        "game": "bh3",
+        "category": "event",
+        "title": "薇塔体验 · 向导的第一课",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167436",
+        "notes": "协同补给、体验关卡及养成活动是三个同起止的事项。版本更新后开始，1月8日12:00截止。",
+        "displayNotes": "完成体验关可领取首通奖励。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "1a1debbfb0cc5eb40e2242f60585626dc66e69a7fc944a977b0ee86435986d3a@hoyo-cn-calendar",
+      "eventId": "bh3:website:167436:training",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167436:training",
+        "game": "bh3",
+        "category": "event",
+        "title": "贴心向导的培育手册",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167436",
+        "notes": "协同补给、体验关卡及养成活动是三个同起止的事项。版本更新后开始，1月8日12:00截止。",
+        "displayNotes": "参与薇塔养成任务领取奖励。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "016059cd7e644b4ee8ca56c20f909ba1d77dafe01f575e85715a6b4fc55302b8@hoyo-cn-calendar",
+      "eventId": "bh3:website:167436:training",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167436:training",
+        "game": "bh3",
+        "category": "event",
+        "title": "贴心向导的培育手册",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167436",
+        "notes": "协同补给、体验关卡及养成活动是三个同起止的事项。版本更新后开始，1月8日12:00截止。",
+        "displayNotes": "参与薇塔养成任务领取奖励。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "a36cb0920aee698ee1689c0aa522edd2bc5398553e2fe5308a21af5aac8513c9@hoyo-cn-calendar",
+      "eventId": "bh3:website:167433:reward",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167433:reward",
+        "game": "bh3",
+        "category": "event",
+        "title": "游羽欣临",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167433",
+        "notes": "游羽欣临有独立截止。循迹追猎作为任务关联活动明确于1月11日10:00开放，暂仅记开启时刻。",
+        "displayNotes": "完成四个面板任务可领取「孑遗千星」角色卡。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "12f6c7d31413b0cd9b6001866ddce42d6a4ea7c0bf6ac98cf8d14c2db101bc21@hoyo-cn-calendar",
+      "eventId": "bh3:website:167433:reward",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167433:reward",
+        "game": "bh3",
+        "category": "event",
+        "title": "游羽欣临",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167433",
+        "notes": "游羽欣临有独立截止。循迹追猎作为任务关联活动明确于1月11日10:00开放，暂仅记开启时刻。",
+        "displayNotes": "完成四个面板任务可领取「孑遗千星」角色卡。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "03c4e27bb68993f3440ed9effa5ef64f206b0119e0ee44cdcb93f64ffc70eb66@hoyo-cn-calendar",
+      "eventId": "bh3:website:167433:tracking",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167433:tracking",
+        "game": "bh3",
+        "category": "event",
+        "title": "循迹追猎",
+        "start": "2027-01-11T10:00:00+08:00",
+        "end": null,
+        "url": "https://bh3.mihoyo.com/news/693/167433",
+        "notes": "游羽欣临有独立截止。循迹追猎作为任务关联活动明确于1月11日10:00开放，暂仅记开启时刻。",
+        "displayNotes": "达到50级后可参与。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-11T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "00eb31d49d9a44bf9f02cdfbb19e52bc88e5ed8e96c439e1a1d675b9c3a50163@hoyo-cn-calendar",
+      "eventId": "bh3:website:167433:tracking",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167433:tracking",
+        "game": "bh3",
+        "category": "event",
+        "title": "循迹追猎",
+        "start": "2027-01-11T10:00:00+08:00",
+        "end": null,
+        "url": "https://bh3.mihoyo.com/news/693/167433",
+        "notes": "游羽欣临有独立截止。循迹追猎作为任务关联活动明确于1月11日10:00开放，暂仅记开启时刻。",
+        "displayNotes": "达到50级后可参与。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-11T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "77f2185f254f7e2f9cb9286bd23651f43c2fd37a443a611f609e41e137fc0aa9@hoyo-cn-calendar",
+      "eventId": "bh3:website:167432:show",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167432:show",
+        "game": "bh3",
+        "category": "event",
+        "title": "特别演出大作战",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167432",
+        "notes": "正文给出预计维护窗口。长图给出四项独有的明确区间，其余游戏内活动与卡池由各自专帖覆盖。预下载和商城礼包见原文。",
+        "displayNotes": "参与主题活动可获得「玄羽凌空」服装等奖励。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "5bd33ba651c8ca97ca02a78545662d72cd8020f55e09264c6a1a33427d3b74e0@hoyo-cn-calendar",
+      "eventId": "bh3:website:167432:show",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167432:show",
+        "game": "bh3",
+        "category": "event",
+        "title": "特别演出大作战",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167432",
+        "notes": "正文给出预计维护窗口。长图给出四项独有的明确区间，其余游戏内活动与卡池由各自专帖覆盖。预下载和商城礼包见原文。",
+        "displayNotes": "参与主题活动可获得「玄羽凌空」服装等奖励。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "163749dae438edab26d6bc263e5bc89a7f50b423c4ca6d8ce07f74a6803f7808@hoyo-cn-calendar",
+      "eventId": "bh3:website:167432:rank-up",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167432:rank-up",
+        "game": "bh3",
+        "category": "banner",
+        "title": "孑遗千星 · 跃升补给",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167432",
+        "notes": "正文给出预计维护窗口。长图给出四项独有的明确区间，其余游戏内活动与卡池由各自专帖覆盖。预下载和商城礼包见原文。",
+        "displayNotes": "本期跃升补给以「孑遗千星」为目标。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "e143a576a9a78e1ce94e9493a99adc02904868e193544261653c3bfd19ab9fbd@hoyo-cn-calendar",
+      "eventId": "bh3:website:167432:rank-up",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167432:rank-up",
+        "game": "bh3",
+        "category": "banner",
+        "title": "孑遗千星 · 跃升补给",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167432",
+        "notes": "正文给出预计维护窗口。长图给出四项独有的明确区间，其余游戏内活动与卡池由各自专帖覆盖。预下载和商城礼包见原文。",
+        "displayNotes": "本期跃升补给以「孑遗千星」为目标。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "5f5f3dce5b3d66451b7a788ddccb3d74c835255c6711242d8c1ba4b6758af8e3@hoyo-cn-calendar",
+      "eventId": "bh3:website:167432:character",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167432:character",
+        "game": "bh3",
+        "category": "banner",
+        "title": "逆命魔龙·降临！ · 角色补给",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167432",
+        "notes": "正文给出预计维护窗口。长图给出四项独有的明确区间，其余游戏内活动与卡池由各自专帖覆盖。预下载和商城礼包见原文。",
+        "displayNotes": "限时角色主题补给。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "2fddd92273b0d17bde512eb4aad2da529175da9e5d709756617b3f6068d33f7f@hoyo-cn-calendar",
+      "eventId": "bh3:website:167432:character",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167432:character",
+        "game": "bh3",
+        "category": "banner",
+        "title": "逆命魔龙·降临！ · 角色补给",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167432",
+        "notes": "正文给出预计维护窗口。长图给出四项独有的明确区间，其余游戏内活动与卡池由各自专帖覆盖。预下载和商城礼包见原文。",
+        "displayNotes": "限时角色主题补给。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "1f9b6d095896b6f301752452202bd0fd457ab4f4797cbca90a1f24743d8a7a6d@hoyo-cn-calendar",
+      "eventId": "bh3:website:167432:equipment",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167432:equipment",
+        "game": "bh3",
+        "category": "banner",
+        "title": "龙威燎天烈与游戏人生 · 装备补给",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167432",
+        "notes": "正文给出预计维护窗口。长图给出四项独有的明确区间，其余游戏内活动与卡池由各自专帖覆盖。预下载和商城礼包见原文。",
+        "displayNotes": "限时装备主题补给。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "a12af2c55ec36191e1f0247fe22cb9fda1feeeea7a9e7d45b9c8551677fd0f8b@hoyo-cn-calendar",
+      "eventId": "bh3:website:167432:equipment",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167432:equipment",
+        "game": "bh3",
+        "category": "banner",
+        "title": "龙威燎天烈与游戏人生 · 装备补给",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167432",
+        "notes": "正文给出预计维护窗口。长图给出四项独有的明确区间，其余游戏内活动与卡池由各自专帖覆盖。预下载和商城礼包见原文。",
+        "displayNotes": "限时装备主题补给。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "2b44763022a564c91d8c6f91a4158c01f36a62498dd22d243959d08a26f79015@hoyo-cn-calendar",
+      "eventId": "bh3:website:167423:supply",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167423:supply",
+        "game": "bh3",
+        "category": "banner",
+        "title": "度星终端迭代 · 覆羽终端",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167423",
+        "notes": "原图确认补给期限。正文另给出养成任务和强化增益的相同期限，分开录入。教学关卡只说明版本更新后开放。",
+        "displayNotes": "神之键「覆羽终端」及推荐圣痕补给。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "68b410f490dcf94a1d0288d4e93b6b7de496d17ba620078f2427c6e86beaaaf6@hoyo-cn-calendar",
+      "eventId": "bh3:website:167423:supply",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167423:supply",
+        "game": "bh3",
+        "category": "banner",
+        "title": "度星终端迭代 · 覆羽终端",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167423",
+        "notes": "原图确认补给期限。正文另给出养成任务和强化增益的相同期限，分开录入。教学关卡只说明版本更新后开放。",
+        "displayNotes": "神之键「覆羽终端」及推荐圣痕补给。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "46770286a0c06f4949df507a17873419ee0dd02330220d398027a488e5c21b98@hoyo-cn-calendar",
+      "eventId": "bh3:website:167423:training",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167423:training",
+        "game": "bh3",
+        "category": "event",
+        "title": "终端验收测试",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167423",
+        "notes": "原图确认补给期限。正文另给出养成任务和强化增益的相同期限，分开录入。教学关卡只说明版本更新后开放。",
+        "displayNotes": "完成指定装备养成任务领取奖励。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "47fc74c5c54affb0a645138e418932568154a9cadbc8eda436b448c305800426@hoyo-cn-calendar",
+      "eventId": "bh3:website:167423:training",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167423:training",
+        "game": "bh3",
+        "category": "event",
+        "title": "终端验收测试",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167423",
+        "notes": "原图确认补给期限。正文另给出养成任务和强化增益的相同期限，分开录入。教学关卡只说明版本更新后开放。",
+        "displayNotes": "完成指定装备养成任务领取奖励。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "a0eb862ad69bf4a1927161a49245bf99c01dbbe101feb4849138aeaa281d3044@hoyo-cn-calendar",
+      "eventId": "bh3:website:167423:enhancement",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:167423:enhancement",
+        "game": "bh3",
+        "category": "event",
+        "title": "装备强化大成功率提升",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167423",
+        "notes": "原图确认补给期限。正文另给出养成任务和强化增益的相同期限，分开录入。教学关卡只说明版本更新后开放。",
+        "displayNotes": "活动期间提高武器与圣痕强化的大成功和超大成功概率。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "e41933461260ed7e6ba7a5c67537a49ad5b866ccea8adabd84562f5debadb973@hoyo-cn-calendar",
+      "eventId": "bh3:website:167423:enhancement",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:167423:enhancement",
+        "game": "bh3",
+        "category": "event",
+        "title": "装备强化大成功率提升",
+        "start": null,
+        "startText": "9.2版本更新后",
+        "end": "2027-01-08T12:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/167423",
+        "notes": "原图确认补给期限。正文另给出养成任务和强化增益的相同期限，分开录入。教学关卡只说明版本更新后开放。",
+        "displayNotes": "活动期间提高武器与圣痕强化的大成功和超大成功概率。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-08T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "b1fed9cc460842fc17729fddd483a450e1b91f4a4659465b8a74100a19cea97b@hoyo-cn-calendar",
+      "eventId": "planet:website:168254:purchase",
+      "mode": "nodes",
+      "event": {
+        "id": "planet:website:168254:purchase",
+        "game": "planet",
+        "category": "event",
+        "title": "沐雪季 · 旅行季卡购买",
+        "start": "2026-12-11T06:00:00+08:00",
+        "end": "2027-02-22T02:59:59+08:00",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=168254",
+        "notes": "正文分别给出季卡购买与生效时间，精确到秒。配图为季卡介绍。",
+        "displayNotes": "购买与升级的时间窗口。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-11T06:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "7ef7706364da725515d4d51be456f8a37240b3e2164411896100910f633a83c5@hoyo-cn-calendar",
+      "eventId": "planet:website:168254:purchase",
+      "mode": "nodes",
+      "event": {
+        "id": "planet:website:168254:purchase",
+        "game": "planet",
+        "category": "event",
+        "title": "沐雪季 · 旅行季卡购买",
+        "start": "2026-12-11T06:00:00+08:00",
+        "end": "2027-02-22T02:59:59+08:00",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=168254",
+        "notes": "正文分别给出季卡购买与生效时间，精确到秒。配图为季卡介绍。",
+        "displayNotes": "购买与升级的时间窗口。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-22T02:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "c20a7767923b78b7e4349ac0e585e4b392494cea70d1f2f510fe465489864e23@hoyo-cn-calendar",
+      "eventId": "planet:website:168254:purchase",
+      "mode": "timeline",
+      "event": {
+        "id": "planet:website:168254:purchase",
+        "game": "planet",
+        "category": "event",
+        "title": "沐雪季 · 旅行季卡购买",
+        "start": "2026-12-11T06:00:00+08:00",
+        "end": "2027-02-22T02:59:59+08:00",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=168254",
+        "notes": "正文分别给出季卡购买与生效时间，精确到秒。配图为季卡介绍。",
+        "displayNotes": "购买与升级的时间窗口。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-11T06:00:00+08:00",
+        "end": "2027-02-22T02:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "6ecfb4ae4e25e6e31fcdedcb38e810ea931b7007f2ae90faa68a38e2343246ba@hoyo-cn-calendar",
+      "eventId": "planet:website:168254:benefits",
+      "mode": "nodes",
+      "event": {
+        "id": "planet:website:168254:benefits",
+        "game": "planet",
+        "category": "event",
+        "title": "沐雪季 · 旅行季卡权益",
+        "start": "2026-12-11T06:00:00+08:00",
+        "end": "2027-02-22T05:59:59+08:00",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=168254",
+        "notes": "正文分别给出季卡购买与生效时间，精确到秒。配图为季卡介绍。",
+        "displayNotes": "本季季卡权益的有效期限。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-11T06:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "ba3fefb25d08095ffe6b512efbd0c099c1fc8d45deb16c537bb3829364314ac5@hoyo-cn-calendar",
+      "eventId": "planet:website:168254:benefits",
+      "mode": "nodes",
+      "event": {
+        "id": "planet:website:168254:benefits",
+        "game": "planet",
+        "category": "event",
+        "title": "沐雪季 · 旅行季卡权益",
+        "start": "2026-12-11T06:00:00+08:00",
+        "end": "2027-02-22T05:59:59+08:00",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=168254",
+        "notes": "正文分别给出季卡购买与生效时间，精确到秒。配图为季卡介绍。",
+        "displayNotes": "本季季卡权益的有效期限。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-22T05:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
+    },
+    {
+      "uid": "39d48aad13d6cc41d8c7028dfae5e7e18f796ffe99bcbc191cc36290ee9a7a3c@hoyo-cn-calendar",
+      "eventId": "planet:website:168254:benefits",
+      "mode": "timeline",
+      "event": {
+        "id": "planet:website:168254:benefits",
+        "game": "planet",
+        "category": "event",
+        "title": "沐雪季 · 旅行季卡权益",
+        "start": "2026-12-11T06:00:00+08:00",
+        "end": "2027-02-22T05:59:59+08:00",
+        "url": "https://planet.mihoyo.com/news?tab=0&detail=168254",
+        "notes": "正文分别给出季卡购买与生效时间，精确到秒。配图为季卡介绍。",
+        "displayNotes": "本季季卡权益的有效期限。",
+        "modified": "2026-12-25T23:48:24.787Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-11T06:00:00+08:00",
+        "end": "2027-02-22T05:59:59+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-25T23:48:24.787Z",
+      "publishedAt": "2026-12-25T23:49:19.937Z",
+      "state": "active"
     }
   ]
 }
