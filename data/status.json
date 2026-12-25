@@ -1,7 +1,7 @@
 {
   "games": {
     "genshin": {
-      "lastSuccessAt": "2026-12-25T23:48:29.487Z",
+      "lastSuccessAt": "2026-12-25T23:51:15.524Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 100,
@@ -17,7 +17,7 @@
       "partial": false
     },
     "starrail": {
-      "lastSuccessAt": "2026-12-25T23:48:29.487Z",
+      "lastSuccessAt": "2026-12-25T23:51:15.524Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
@@ -33,7 +33,7 @@
       "partial": false
     },
     "zzz": {
-      "lastSuccessAt": "2026-12-25T23:48:29.487Z",
+      "lastSuccessAt": "2026-12-25T23:51:15.524Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
@@ -49,7 +49,7 @@
       "partial": false
     },
     "bh3": {
-      "lastSuccessAt": "2026-12-25T23:48:29.487Z",
+      "lastSuccessAt": "2026-12-25T23:51:15.524Z",
       "source": "website",
       "primarySource": "website",
       "endpoint": "https://act-api-takumi-static.mihoyo.com",
@@ -65,7 +65,7 @@
       "error": null
     },
     "planet": {
-      "lastSuccessAt": "2026-12-25T23:48:29.487Z",
+      "lastSuccessAt": "2026-12-25T23:51:15.524Z",
       "source": "website",
       "primarySource": "website",
       "endpoint": "https://act-api-takumi-static.mihoyo.com",
@@ -81,7 +81,7 @@
       "error": null
     }
   },
-  "lastAttemptAt": "2026-12-25T23:48:29.487Z",
+  "lastAttemptAt": "2026-12-25T23:51:15.524Z",
   "issues": [],
   "reviewCount": 52,
   "successfulSources": 5,
