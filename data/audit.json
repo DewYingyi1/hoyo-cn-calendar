@@ -2455,5 +2455,118 @@
       "https://sr.mihoyo.com/news/168423",
       "https://fastcdn.mihoyo.com/content-v2/hkrpg/168423/e35671c2b10e7332d940466cd1cdfcbf_565496337952000656.jpg"
     ]
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168433",
+    "digest": "ea5ca124dc290ab730097ff226dc7e509837b1ed3b5584c06a7c2a6a9766a28e",
+    "decision": "confirmed-existing-schedules",
+    "scheduleDecision": "retain-existing-schedules",
+    "calendarEventIds": [
+      "genshin:website:168340:abyssal-war",
+      "genshin:website:168340:abyssal-war-outburst"
+    ],
+    "notes": "官网专帖正文明确两段都从2026/12/23 10:00开始，整体至2027/01/26 03:59，紊乱爆发期至2027/01/02 03:59。题图印证整体时间，另一张为奖励图。两段与168340已发布日程一致，沿用原条目及订阅UID。",
+    "checkedAt": "2026-12-25T23:16:48.465Z",
+    "imagesHash": "5f96b8dd65ac660f52e3469d9b82903cbb3da3f967da345ec73d54e04f8d7dc3",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168433/d1f90704a129580932649791d1dfa48f_7167776017879064225.jpg": "02a33a901e613bd6378d284df997166410c83b01bd0cb48a29ffd1440142e93c",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168433/6b640be90e400c22b422a83522341b6d_4333746830382324319.png": "a723bbd745afb17abaac8269486b5028cc7a4ed74543ef0b50c883b975033fb6"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168433",
+      "https://ys.mihoyo.com/main/news/detail/168340",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168433/d1f90704a129580932649791d1dfa48f_7167776017879064225.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168433/6b640be90e400c22b422a83522341b6d_4333746830382324319.png"
+    ]
+  },
+  {
+    "game": "starrail",
+    "source": "website",
+    "postId": "168446",
+    "digest": "65a805c5fadd76caea9f97bdfe368a557b53484afb9dbeabf0e55992bbc80865",
+    "decision": "confirmed-maintenance-schedule",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "starrail:website:168446"
+    ],
+    "notes": "官网时间段明确2026/12/23 06:00停服更新，预计耗时5小时，11:00为预计结束。唯一题图仅提示预下载与维护。沿用同类公告的收录范围，2026/12/21 14:00预下载只记核对依据。补偿领取仅说明截至4.8版本结束前，未给出明确时刻。",
+    "checkedAt": "2026-12-25T23:16:48.465Z",
+    "imagesHash": "ae6d451553496e74edbdd5c1873cc0066a882fe1d601c530084b60c51a648db7",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168446/2874a21535b0512a43a40d8de87497e5_3385036410069793848.jpg": "999bc84e19b8378e45d14d4a8d241b02fd7fec8751495efc12d1b52a5d4357ad"
+    },
+    "evidenceUrls": [
+      "https://sr.mihoyo.com/news/168446",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168446/2874a21535b0512a43a40d8de87497e5_3385036410069793848.jpg"
+    ]
+  },
+  {
+    "game": "starrail",
+    "source": "website",
+    "postId": "168449",
+    "digest": "2e531e967e21e0baf48c2f83c3e873094c869c4f7336385b45d3888ded854adf",
+    "decision": "confirmed-image-split-banner-and-trial-deadlines",
+    "scheduleDecision": "explicit-calendar-events",
+    "calendarEventIds": [
+      "starrail:website:168449:ellen",
+      "starrail:website:168449:ellen-lightcone",
+      "starrail:website:168449:astra",
+      "starrail:website:168449:astra-lightcone",
+      "starrail:website:168449:robin",
+      "starrail:website:168449:robin-lightcone",
+      "starrail:website:168449:trial-collaboration",
+      "starrail:website:168449:trial-robin"
+    ],
+    "notes": "官网正文与6张时间表一致，艾莲、耀嘉音及各自光锥截至2027/02/01 03:59，知更鸟·晴歌及对应光锥截至2027/01/13 11:59。按正文将锋芒崭露拆成两期试用，四星试用归入2月1日截止组。开始沿用版本更新后，无精确时刻。其余5图为配图与星缘相邀名单，未提供独立日程。",
+    "checkedAt": "2026-12-25T23:16:48.465Z",
+    "imagesHash": "bc7c3e9c47db002bb3c5d314ac2120ca5fa08b0227e3137cec22fc8fe649899b",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/2f11863f871aa3fd67d67f08e1353c9d_3586607191011632214.jpg": "5f625138b74d83d71fefb8d1254f8b5e59fdd9defcd70d99d18953feb8f45d84",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/ce00458ceb0df1ae7cf94eee776b8d2f_1046201297621309563.jpg": "019693f925a3bcdc604794397f68487e076c0279a9a2725939515cc4733135f5",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/93eba8b001d758e370e6a023c27406e7_4221094063508976382.png": "57c120921c2be53971bc97223eb8ea975bf989bd36aa0c0b3fda28b530a799a3",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/74aa760e130ef3cf5d88c3deb9c63820_2020337822878944381.png": "ec4e8aa741e41fa09fe7e39e6c0dd3d7775bfe2076230574ae23325b173e65e5",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/2054dc6cf4ca676c918c8541724a1c0e_7211183854872947661.jpg": "5249bcb8cb72d712fd2a06c59b222abac015a9ad4890db1572942145b18291ec",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/8bdbfa27bcc6d1085185fae0f994c887_7930553734701494967.png": "4c4550d43d0cf553fad171beb6ffe57e16fa01f4efef9d91b8b43a0f79936c4f",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/59f7c5c4cd3d406f95660fc3e23f6f27_4230454474175550515.png": "2312db7d74cae213b0912c0d51a2cbede38e26da8a99ec5cfaa301d93cae41fe",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/de79e52cafc739516e688a5a354982e2_9137064241385681541.jpg": "205dbafc45ebbd38f3ca66de2854113b8cdbe78d41878db299d89f2549d4beee",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/ce7af2eeadfc1589a43eb104a12c300f_6058545345181608326.png": "ee8784d2c925037241dcbde79870545be7e3e3275aca16a0dd820b50157d222e",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/4cae83f28b33093a5726a5ec069dd1e6_249454730794232184.png": "37ce6cf225ee88efc76f7f23d27e3317678ea643abe52afe117377bdb521a5cb",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/7865e44c0f2b29f251832ab81cfde864_1899395456890344697.jpeg": "d4857ff43cd004ee5b5939e36ab903d81b333cbc325d231207effc49dc7da0e6"
+    },
+    "evidenceUrls": [
+      "https://sr.mihoyo.com/news/168449",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/2f11863f871aa3fd67d67f08e1353c9d_3586607191011632214.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/ce00458ceb0df1ae7cf94eee776b8d2f_1046201297621309563.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/93eba8b001d758e370e6a023c27406e7_4221094063508976382.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/74aa760e130ef3cf5d88c3deb9c63820_2020337822878944381.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/2054dc6cf4ca676c918c8541724a1c0e_7211183854872947661.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/8bdbfa27bcc6d1085185fae0f994c887_7930553734701494967.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/59f7c5c4cd3d406f95660fc3e23f6f27_4230454474175550515.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/de79e52cafc739516e688a5a354982e2_9137064241385681541.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/ce7af2eeadfc1589a43eb104a12c300f_6058545345181608326.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/4cae83f28b33093a5726a5ec069dd1e6_249454730794232184.png",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/7865e44c0f2b29f251832ab81cfde864_1899395456890344697.jpeg"
+    ]
+  },
+  {
+    "game": "starrail",
+    "source": "website",
+    "postId": "168480",
+    "digest": "63199fd5f4d4f865ddd1749c8a40177479174ebe30c5e6e6a184aac52207b8da",
+    "decision": "confirmed-non-calendar-announcement",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "notes": "官网正文及唯一海报均为原声专辑上线消息，正文链接指向外部音乐平台，未公布游戏内限时活动或收听截止。记录当前正文与图片证据，后续内容变更仍须复核。",
+    "checkedAt": "2026-12-25T23:16:48.465Z",
+    "imagesHash": "6921f32027d648676016bcff3c16aad7491b24a2d6672ab5d7c1128aeea84ad7",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168480/31a1f07d107f5254e09c85a936b70e77_3170295380532630483.jpg": "6960e2f23533f0c9b57baa8dd4e4ce950ad6239969e9c48448325f8c35e7099c"
+    },
+    "evidenceUrls": [
+      "https://sr.mihoyo.com/news/168480",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168480/31a1f07d107f5254e09c85a936b70e77_3170295380532630483.jpg"
+    ]
   }
 ]
