@@ -2800,5 +2800,898 @@
       "https://planet.mihoyo.com/news?tab=0&detail=167604",
       "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_5313055672509106372.png"
     ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167307",
+    "digest": "8f0d883c5a4e3b138f3ffb07988432749d49d576f876fa2a8503d14ed0290ee6",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-26T04:00:00+08:00。活动、兑换和活动道具回收同日结束。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167307"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167237",
+    "digest": "70a70afefc71004169d44d40fb257fe0dbb31a478e3e4154cfca321b94e0cb9a",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-26T04:00:00+08:00。补给表及正文礼包上架窗口同日结束。",
+    "imagesHash": "edf664a65a4daf9e014e03e820c59592725faf66d7d65ba25bb65acf55587813",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167237/694b9653f77300f37c86662cb40df708_870933609517009989.png": "44ed90175b025a8780cb72ad64764d4cca071fbbe0f56928f88bb0a663eff13e"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167237",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167237/694b9653f77300f37c86662cb40df708_870933609517009989.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167236",
+    "digest": "2cb0a031c0c27fae5dc01827e803b7baa38fef6f3fe4f69f129039c59f87634a",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-26T04:00:00+08:00。补给表给出截止时刻。",
+    "imagesHash": "d9fead6b4849ed6b74269e2c97e6cc4a27e7c220deab82285633ef324ca70f26",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167236/3b42a5aca0c68b8bbd5d2b02a405c98a_9211222445807570736.png": "eec19148b58fc927c0caa2130e7e3a48799ba56e1a3ba6a78e3e841edcf52235"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167236",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167236/3b42a5aca0c68b8bbd5d2b02a405c98a_9211222445807570736.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167193",
+    "digest": "ac2daef98f46456313dcfcac33bedfaa3d73f2919c6e502d7a6fd3d11ea52a60",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-26T04:00:00+08:00。正文的跃升武装和相关上架窗口同日结束。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167193"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167192",
+    "digest": "01c4dab357c3e2b9a86a4d3a7c87fcefd3e8c9b790d8e305ba03b12a217bd6dc",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-26T04:00:00+08:00。补给原图及正文上架窗口同日结束。",
+    "imagesHash": "0420b5ab0af2709cd6688343a23fe230d2a8058103e0be32151840c93e86f116",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167192/24c6dd8a3571be90a564405ba70eade2_7470245236530461813.png": "ff6e5fb2f3589558b760d4a0d6013e6e332e219fe9d7269683ca1dd74163a98f"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167192",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/167192/24c6dd8a3571be90a564405ba70eade2_7470245236530461813.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167182",
+    "digest": "882b3c858c0c251be8a7863ea256c0be440a6a767aa35cde37afb4951c056a99",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-26T04:00:00+08:00。各区域分批开放，活动共用一个截止时刻。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167182"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "167066",
+    "digest": "ca2dd6e94cf8a9167be0db0c7ead7a88675fdae6543341d95fef4d4466d885d4",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-14T04:00:00+08:00。服装补给11月13日12:00关闭。此处记录次日补给卡回收的更晚时刻。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/167066"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166960",
+    "digest": "ccb90a01501db0b2deb6a1b842b107caa73a92ff45f7ed20a77b2da64ab049a6",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-06T12:00:00+08:00。补给表给出截止时刻。",
+    "imagesHash": "9b7b31cb77957f4ddf1703c1d216ba30a10c0d90409d60ae337f18656af7556c",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166960/e30a6b21e8d05cde697e1e41abf1c81d_4058344919684492036.png": "3b3da767573e12a5c1b186010e8c6b9f3816aee76713c42e3cd3cd4870891cd7"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166960",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166960/e30a6b21e8d05cde697e1e41abf1c81d_4058344919684492036.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166972",
+    "digest": "d03783599a138e117d36b659694d09e02c008e30d144a2b45813c7b341b273c7",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-12-03T04:00:00+08:00。竞速11月26日04:00结束，兑换处延至12月3日04:00。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166972"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166885",
+    "digest": "bc8995ee21a816d5b2c0389e85c1badaffc8643a3c2c9e41eeaefc5cfa2dfc1b",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-10-31T04:00:00+08:00。服装补给10月30日12:00关闭。此处记录次日道具回收的更晚时刻。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166885"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166658",
+    "digest": "d3aea5cabc97caf8000819ffffb1c8f14dd9eba4421c924c9c3f6fb17c9d9d70",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-26T04:00:00+08:00。三章分批开放，活动共用一个截止时刻。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166658"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166551",
+    "digest": "4e282fedfda60ac0806c0c37c83a2b95aff6856305a1b5c3f57df766b0fad9f2",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-10-23T12:00:00+08:00。补给表给出截止时刻。",
+    "imagesHash": "a9c5e395212921d150f4efe5cfa1e0fdedf6edca4a0a284316a7eed1a5f0590f",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166551/20650130102a2bd906ec330ef00c3a8c_9142981588593670580.png": "cfe19b089cc5bfcfb3e9a1ed82bc2572f4701604bd993c651a591d0e998a403d"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166551",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166551/20650130102a2bd906ec330ef00c3a8c_9142981588593670580.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166550",
+    "digest": "bf1a1debb5a1b08497bdc95b668ea06e7c646ca9b8d4ab56ad922ab93ef94e71",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-10-23T12:00:00+08:00。补给表给出截止时刻。",
+    "imagesHash": "69c28fdc0e1270904f84633514f42f85cf7a59841ce21451fb39c47f0c9dcb72",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166550/84228824afbe3fd776626700eda342c4_2643277815812041119.png": "6080ba9cd70ce58fc592f209a14a43e00d6987c4d8914e0beb4e9d7cf23de4c7"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166550",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166550/84228824afbe3fd776626700eda342c4_2643277815812041119.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166534",
+    "digest": "9d01a46fd10c94053d222e3c809ffc80a5881a184911dfd4036d61ecd7c8f80c",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-10-22T12:00:00+08:00。两张轮替表及正文的总窗口截止一致。",
+    "imagesHash": "21a06e6a195cd2e8f457fa1ff5a675649ca85e85f0b83b44bcb52f796f24021a",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166534/dde0c1fbc0324ed1deae1d770a125a5e_2869847788810264076.png": "b90802946d895c63a493ffba56a1d148de583b353a4dbebb04c14cfcc158297d",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166534/5c45e47b2dfd472a21a39bdbe8998781_160081013997363511.png": "12b4b2113eb23f6157ee761b80bef75b78b58b65ab4874c87fec502b3fb7ddde"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166534",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166534/dde0c1fbc0324ed1deae1d770a125a5e_2869847788810264076.png",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166534/5c45e47b2dfd472a21a39bdbe8998781_160081013997363511.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166533",
+    "digest": "bdafe554fe1453545de793cedac307f0dd5d7d0a4ead2b763e5656a5483e1786",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-10-23T04:00:00+08:00。两张轮替表的末期均至10月22日12:00。9.1版补给券次日回收，正文附带的8.7版段落也已过期。",
+    "imagesHash": "03a750514d5014cc535502071f4799b258cae18fa5cfb86fbcb6ce4e29bab639",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166533/85f586461c3958a6e2fe42847ee8fdfe_2745090468665740313.png": "402d1509328d1e64cc7a91877a797a2b00b86c74759dcb740b656445f3cad60b",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166533/697675ecaa9a938300eb64455526d6bd_4822180876816418421.png": "3eca2f360520f5d4a53e28d88668686799e275ec3df25c6001b09064e710f0d6"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166533",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166533/85f586461c3958a6e2fe42847ee8fdfe_2745090468665740313.png",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166533/697675ecaa9a938300eb64455526d6bd_4822180876816418421.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166494",
+    "digest": "5529d910b5ab9eb702a30e82b41f601d2b1d5bc06ade066ca0a1a4bc317ddea7",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-26T04:00:00+08:00。活动时间和历史数据统计区间分开，按活动窗口核对。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166494"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166469",
+    "digest": "185ed012389974fa7e99797845608b2767216d2423b6ef547afb76b5131a2963",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-12-14T04:00:00+08:00。9.1更新说明与维护长图及活动专帖交叉核对。甜趣沙集兑换及银海拾忆邮寄地址填写亦已结束。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166469",
+      "https://bh3.mihoyo.com/news/693/166324",
+      "https://bh3.mihoyo.com/news/693/166375",
+      "https://bh3.mihoyo.com/news/693/166377"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166464",
+    "digest": "f67546254dca8d6456025c0fe36a15d1edd5740766ab931b593e0d5d938fe739",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-14T04:00:00+08:00。累消11月6日12:00结束，兑换11月13日12:00结束。此处记录星币回收的更晚时刻。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166464"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166377",
+    "digest": "9bd5e5d858fd4a9486cf711aeb11e1c8214869add82a3bbf3090fcd8facb0050",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-12-14T04:00:00+08:00。11月26日04:00结束领奖，实物奖品地址填写至12月14日04:00。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166377"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166376",
+    "digest": "90a4462f151bc1486c24ed1305bf96a7e738c2403be6e08b2f95a5f59ae6ea0e",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-10-17T04:00:00+08:00。服装补给及同期试玩10月16日12:00结束。此处记录次日道具回收的更晚时刻。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166376"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166375",
+    "digest": "814707811b0192829903554091c417e43a74208c7d595b4dd13f8732a3cb683e",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-12-03T04:00:00+08:00。活动11月26日04:00结束，兑换延至12月3日04:00。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166375"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166330",
+    "digest": "90ef08c2bb1529c0ee80eb1a37c27a0e4fdd843206278d0dec4720568b81b721",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-06T12:00:00+08:00。各轮中的最后一期与周年协同补给总窗口同时结束。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166330"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166324",
+    "digest": "bf8f0c57c1325b04842ccd50b0294940866f2ee9d6a9e50c81131acec2d0d387",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-26T06:00:00+08:00。维护和预下载为9月安排，版本速览长图中最晚的作战凭证已结束。后续领奖与兑换见独立公告。",
+    "imagesHash": "8bd0ed7aab841bace79ab8db170b2827da6feadb3ac5c1a2bec731b8a3df068c",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166324/45460b8404077c859fba078a80ece51e_8465410639965020808.png": "3ec08ca8d430f5ef5a4ad52e5cd92d1a7e164a9cc57a03fd5d38e2309fc3f0c3",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166324/eb218cfcf86d698d3510dc9e7ded52bb_1814744379581458091.png": "a7261956899a1c5f5364685edca53d48582134b1aec45688382f57ada53b1339"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166324",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166324/45460b8404077c859fba078a80ece51e_8465410639965020808.png",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166324/eb218cfcf86d698d3510dc9e7ded52bb_1814744379581458091.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166328",
+    "digest": "191c99ea0af0f3bab628e9869ada6aa0783a9c9cce4ac71a012f91013d2a24cf",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-06T12:00:00+08:00。装备补给图表与养成活动正文同一截止。",
+    "imagesHash": "98532bd32882d23dc1b7d488314f4f790c50d756a12b07d6025b92e03d9dbe31",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166328/ece96f89ecd3bc0ef4da69a9cf28d2cf_7341065773358489511.png": "57d26f5fbd25a80838e601c652fcb554c6e9ef9a6ccff5076720d0869f042586"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166328",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166328/ece96f89ecd3bc0ef4da69a9cf28d2cf_7341065773358489511.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "166327",
+    "digest": "46d29b1a5a3ef95205cf67e0389d9369dce4f884efc43b998f5e81c15065c80c",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-11-06T12:00:00+08:00。角色补给图表与试玩和养成时间一致。",
+    "imagesHash": "7e2fd6561d5af9da75a0bc9413ea915bfaf21920430ce3a12d1e40271df3420b",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166327/0d100c5f9d4b6c4c88ba4aa7c7e21698_4963463529152109409.png": "770d9d60b2dcb34e6d646e645901825acc1bd88403a2e679e8544114ed593005"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/166327",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/166327/0d100c5f9d4b6c4c88ba4aa7c7e21698_4963463529152109409.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165963",
+    "digest": "b6f1ab3f9e7353f170d4a52642fb3c3e259450b20797df96d0279b539db5c6ca",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-09-24T04:00:00+08:00。正文的跃升武装和相关上架窗口同日结束。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165963"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165962",
+    "digest": "6d447ab754ae4a58a48de95d0d896fa01e937cb88163a75108aa3a6b08c88960",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-09-24T04:00:00+08:00。补给原图与正文上架窗口同日结束。",
+    "imagesHash": "2a6eb1a1b6072ba8461d95e945ba0b18031841fc47340d13b26496a38b388c48",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165962/0742e5bb8ae772a4333883a1b3e6bac5_933950784916546997.png": "1b9cbfdfd24c7bc2336e6e4d41402d74d0d53abb3ca724234b6696c34fe55953"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165962",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165962/0742e5bb8ae772a4333883a1b3e6bac5_933950784916546997.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165959",
+    "digest": "b414d29671c0801f5d75af77d74ec83841a9cf89979e6ce6c7dd6d9dd5dcfc91",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-09-24T04:00:00+08:00。补给原图与正文上架窗口同日结束。",
+    "imagesHash": "56d8cef4aea1ea3e214e59acfa7236f298065bf58a6aad3fc7da6427c16b1de0",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165959/b35706840cad62b84e0d76ff4b5aadd5_890360297600102662.png": "71cf4960b32c14199e501ec09bbbf6cb02f835655392a06fae55be36a2c7c0d4"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165959",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165959/b35706840cad62b84e0d76ff4b5aadd5_890360297600102662.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165949",
+    "digest": "46b63c38cccfabf490497fdac269468dd0d89f1abadc9662284e0160035b5b22",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-09-24T04:00:00+08:00。各主题关卡分批开放，活动共用一个截止时刻。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165949"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165687",
+    "digest": "0225e266bf01a2a26ea6166c0956a7da73e751166f388df7ea39f638102a33f6",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-09-04T12:00:00+08:00。正文写8月14日至9月4日，配图写7月11日至7月24日。两种口径都已结束，此处只依据较晚的正文时刻确认过期。",
+    "imagesHash": "25205b2dd442c666c127f6ea3b2692254dcc164672b4a00dbb2daa53bdb100cf",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/157555/88396d1d798a6d972fce44fd8eb14348_267793264500543522.png": "067cbbb17bbdd95515f9279adc9fbf6991f2bd0baf182f03058e1c2789f65b8b"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165687",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/157555/88396d1d798a6d972fce44fd8eb14348_267793264500543522.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165644",
+    "digest": "1238b92030b5afa0930946017673fb36c4b421f429d898a09aef67035750ffc6",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-10-01T04:00:00+08:00。竞赛9月24日04:00结束，商店兑换及道具回收延至10月1日04:00。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165644"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165424",
+    "digest": "a2d29d3a9d0c84b14d08f7a329d460975698e2858c400cdd3e3f6e4752db7639",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-08-15T04:00:00+08:00。服装补给8月14日12:00关闭。此处记录次日道具回收的更晚时刻。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165424"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165337",
+    "digest": "2163284e98db0a2fdd999db212bed6f36020c33ee62f93f70e4b848c5734ead5",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-10-01T04:00:00+08:00。9.0更新说明与版本速览及活动专帖交叉核对。飞向瓯夏商店兑换及道具回收已结束。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165337",
+      "https://bh3.mihoyo.com/news/693/165305",
+      "https://bh3.mihoyo.com/news/693/165644"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165311",
+    "digest": "e756c584f0f5e959593f87af742ae5febbea98aced274e4a2c208944fcb10c1b",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-09-04T12:00:00+08:00。协同补给、体验关卡、养成活动均已结束。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165311"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165305",
+    "digest": "46f6668177df5ac290ac52c6de2033c5951401c1fb61b49bdad6ba98ceacf962",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-09-24T06:00:00+08:00。维护及预下载为7月安排。版本速览长图中最晚的游戏内窗口为作战凭证。尾部仅写版本更新后上架的商城礼包不单列日程。",
+    "imagesHash": "bb8d1daad13637abcb92f5a3f819c27cbaec8bd273b62b988c918a8fbdbcfe60",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165305/368e1cf4d7ecc38106852c51c32a8806_8683574262958770875.png": "5f41dc74b07a2642fad6bd813b8b69c4f5179c57a347d460a87a145d1382c539",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165305/85e5daed89d03052e7cab87fd0a8e790_6827701963023978416.png": "13e71074dca2c395155387100c932155a9f86e0dae603ba0e91fe049d0c7502a"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165305",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165305/368e1cf4d7ecc38106852c51c32a8806_8683574262958770875.png",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165305/85e5daed89d03052e7cab87fd0a8e790_6827701963023978416.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165300",
+    "digest": "cc139d7bea96f86da8723ad62b4d1c751f7db01dacd77fb647feae1f38e760e4",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-09-24T04:00:00+08:00。累充活动到9月24日，限时礼包上架窗口到9月4日。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165300"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165299",
+    "digest": "4dfe76a124a5e4591476935d897cd83b55cc868aea708599d35b73073d3866bd",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-09-04T12:00:00+08:00。主题补给表、养成活动和相关限时窗口均已结束。",
+    "imagesHash": "89110bdc397d1c090f84e7c3cdd5e4a86aa3371a2b804156bf9223cadbb28c66",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165299/ab41f17e1935d5bc47abca2b183747df_5359352490312842614.png": "0f4dc411c60dfb4ac20023c60f69091501157fb75b88085c93d789ef75e752be"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165299",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165299/ab41f17e1935d5bc47abca2b183747df_5359352490312842614.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165181",
+    "digest": "ef50c47b7beaf2a673bcc3312376ccdd7237f0f59bc8ba3162032aee30f14f7d",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-23T04:00:00+08:00。补给原图与正文上架窗口同日结束。",
+    "imagesHash": "d1f6585211e77337c9c5742192cbf7d1f3a3bb31bacc3f239aab7e059c545f17",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165181/cc901250ebc55996fb86fce7638d85cf_232506883833548501.png": "8f5261c923b3a663e0b9618080aaa91450a2c6733358c09776504421820b8b7a"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165181",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165181/cc901250ebc55996fb86fce7638d85cf_232506883833548501.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165170",
+    "digest": "0a8b7480a6a77d9de27d170358d74dec9687b48d70653ae7e1640527e3267eaf",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-23T04:00:00+08:00。正文的跃升武装和相关上架窗口同日结束。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165170"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165169",
+    "digest": "1e846e8c233d4a78ccb1c66b16fb8764be9e013b1adc471e921d2c911295c9ee",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-23T04:00:00+08:00。补给原图及正文上架窗口同日结束。",
+    "imagesHash": "390957ac105a030c25a97b3ec5bf0d236d13a7ff5ba2947b2bfb6c8ae93dc478",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165169/d3c7c08c9fb276c83d26e70a6de9e3b9_2106553694276174838.png": "9b39333ddc53d128296ad0abd3e969c1e470ed11b65447b5249bd0a384d91d41"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165169",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165169/d3c7c08c9fb276c83d26e70a6de9e3b9_2106553694276174838.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165167",
+    "digest": "f2a06eb8966f881652c5b242fd1ec7c738e49bd356b4a1d9a0eb493e9bbfd863",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-23T04:00:00+08:00。拼图关卡分批开启，活动和道具回收同日结束。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165167"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165159",
+    "digest": "476a1982c6d03c7b79f56018c2752452f5be7f30e74dfb1ac7a300a26b79915d",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-23T04:00:00+08:00。补给表给出截止时刻。",
+    "imagesHash": "2b61273565599d2ab0cdb4ecc4ef7b767e0521ffa4f3f6b67dfa076e34130eb8",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165159/473d2f1add577f36571befa8e27dc308_5381743622228573955.png": "6d03b2165a48c51a5fb1273f145e22afd584aa02ce114363d5e669e04a599dc6"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165159",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165159/473d2f1add577f36571befa8e27dc308_5381743622228573955.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165158",
+    "digest": "08b6f94fda32ab9a37b795ea7ace32b2b568983e9e026786ac9d14deeebbe617",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-23T04:00:00+08:00。补给原图及正文上架窗口同日结束。",
+    "imagesHash": "4285dd1029193e400c9cf3165558330f1911c2df17d86243cd2a57051538be84",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165158/8e437f5f11baecc47f9aeb1b8700a164_7853971045319806890.png": "b7b1902843e6278169132e34797a83faca9770325eb83ac7f7f1a16213eba45e"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165158",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/165158/8e437f5f11baecc47f9aeb1b8700a164_7853971045319806890.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "165006",
+    "digest": "fe84efcb6a28f8f1d7adaeb8f7a20fd4753a792746a829827eedef1e1571d1dc",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-23T04:00:00+08:00。本期各区域分批开放，活动共用一个截止。与9.2版的同名活动是不同期。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/165006"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "164971",
+    "digest": "3fedfeea5dbae3b2cbd7b2773ab70fbabf033eeab970b9c825715c3432180fad",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-11T04:00:00+08:00。服装补给及同期试玩7月10日12:00结束。此处记录次日道具回收的更晚时刻。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/164971"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "164934",
+    "digest": "fd5cbac46b421726948af319a98c571bd1fd88cbb2040f5326dcf2089d1ac810",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-10T12:00:00+08:00。补给表给出截止时刻。",
+    "imagesHash": "0dd0684c6e615da0b52fc68f7f30fe1468a91db3c09cd889ae96315433ce4cc8",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/164934/99f2cde4a97e832382e8e41654f524be_6170692371622609691.png": "8e757d4277839d884eedafe36905f1e346db95e2c861d27b86086ee8e3a49b7b"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/164934",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/164934/99f2cde4a97e832382e8e41654f524be_6170692371622609691.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "164933",
+    "digest": "1a6470b6e2eea5130a7859f566098d2259be6e51af51ffef1247537b6e6ab839",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-10T12:00:00+08:00。补给表给出截止时刻。",
+    "imagesHash": "ebfe2eb0a0a38bea7743cceab9a59c240b99af0ebfc6631a9114f1cabf2747f0",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/164933/c50bd26f022ad7282e9dc4e9578df146_3362008774163235220.png": "3a188be0a33b3683fdc639d427e59e67d3b73fb299bd36d2da649e9715b19e92"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/164933",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/164933/c50bd26f022ad7282e9dc4e9578df146_3362008774163235220.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "164754",
+    "digest": "48606e44663832f4efb4d1b4cff9785c8eb06a96d8959c7c08cfe2c9e405ac0d",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-30T04:00:00+08:00。竞赛7月23日04:00结束，商店兑换与道具回收延至7月30日04:00。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/164754"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "164699",
+    "digest": "e2c8187a2516395781628bc7799563915ca62c528b919d2ba928b00d14381375",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-06-26T12:00:00+08:00。补给表给出截止时刻。",
+    "imagesHash": "729e35222f8ce6ec58f5797cf97a0277fbdeba627ccf8eea8e23968a3e845200",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/164699/25db6756b89ec85c312351dae8626258_4557496969509059288.png": "0a1d53e4e5845fa70430b792654360fe4a88ff7019eafc1a43db68b2412c625f"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/164699",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/164699/25db6756b89ec85c312351dae8626258_4557496969509059288.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "164678",
+    "digest": "1505e974c6dc183bc012cc4c993b4148d60c7e41028efbae035daf8c2278e762",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-06-26T12:00:00+08:00。补给表给出截止时刻。",
+    "imagesHash": "7bcaa2c7e6070aec44157e98d3c74ac841d0a41987003345c70f58c85ceee293",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/bh3/164678/fffbf8cda6930c1c4695ca1bce79ea7f_4329252996021262273.png": "fe40dd7aa8927c694941198b63f6e7db693d1daf27884197f20bc2069343e754"
+    },
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/164678",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/164678/fffbf8cda6930c1c4695ca1bce79ea7f_4329252996021262273.png"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "164597",
+    "digest": "a91a8072461116dc21fed472f77c13522242d1ac64eba0502752f20073f6b2f2",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-06-26T12:00:00+08:00。本期服装返场及同期试玩均已结束。与9.2版的同名返场是不同期。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/164597"
+    ]
+  },
+  {
+    "game": "bh3",
+    "source": "website",
+    "postId": "164387",
+    "digest": "ec17135988523727577bad287de614c237b011fb39465ec2a4d07802c173b3f4",
+    "decision": "confirmed-expired",
+    "scheduleDecision": "no-calendar-event",
+    "calendarEventIds": [],
+    "checkedAt": "2026-12-25T23:58:26.988Z",
+    "notes": "核对正文及相关时间证据，最后相关时刻为 2026-07-30T04:00:00+08:00。8.9更新说明与维护公告速览核对。夏时风尚7月10日12:00结束，虹辉廊市兑换到7月17日04:00，趣咔竞技赛兑换到7月30日04:00。",
+    "imagesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evidenceUrls": [
+      "https://bh3.mihoyo.com/news/693/164387",
+      "https://bh3.mihoyo.com/news/693/164344",
+      "https://bh3.mihoyo.com/news/693/164355",
+      "https://bh3.mihoyo.com/news/693/164754",
+      "https://fastcdn.mihoyo.com/content-v2/bh3/164344/76404daf3229161340ea7bc417b04061_1547089105469509055.png"
+    ]
   }
 ]
