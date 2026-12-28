@@ -1,7 +1,7 @@
 {
   "games": {
     "genshin": {
-      "lastSuccessAt": "2026-12-28T06:56:24.108Z",
+      "lastSuccessAt": "2026-12-28T22:42:40.720Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 100,
@@ -17,12 +17,12 @@
       "partial": false
     },
     "starrail": {
-      "lastSuccessAt": "2026-12-28T06:56:24.108Z",
+      "lastSuccessAt": "2026-12-28T22:42:40.720Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
       "eligiblePosts": 42,
-      "earliestPublishedAt": "2026-07-13T06:00:00.000Z",
+      "earliestPublishedAt": "2026-07-14T03:00:00.000Z",
       "coverage": "官网综合栏目本轮读取100条（含置顶），非完整历史",
       "error": null,
       "primarySource": "website",
@@ -33,7 +33,7 @@
       "partial": false
     },
     "zzz": {
-      "lastSuccessAt": "2026-12-28T06:56:24.108Z",
+      "lastSuccessAt": "2026-12-28T22:42:40.720Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
@@ -49,14 +49,14 @@
       "partial": false
     },
     "bh3": {
-      "lastSuccessAt": "2026-12-28T06:56:24.108Z",
+      "lastSuccessAt": "2026-12-28T22:42:40.720Z",
       "source": "website",
       "primarySource": "website",
       "endpoint": "https://act-api-takumi-static.mihoyo.com",
       "scanned": 100,
       "officialPosts": 100,
       "filteredPosts": 0,
-      "eligiblePosts": 79,
+      "eligiblePosts": 78,
       "earliestPublishedAt": "2024-01-10T12:00:00.000Z",
       "coverage": "官网综合栏目本轮读取100条（含置顶），非完整历史",
       "qualityIssues": [],
@@ -65,7 +65,7 @@
       "error": null
     },
     "planet": {
-      "lastSuccessAt": "2026-12-28T06:56:24.108Z",
+      "lastSuccessAt": "2026-12-28T22:42:40.720Z",
       "source": "website",
       "primarySource": "website",
       "endpoint": "https://act-api-takumi-static.mihoyo.com",
@@ -81,9 +81,9 @@
       "error": null
     }
   },
-  "lastAttemptAt": "2026-12-28T06:56:24.108Z",
+  "lastAttemptAt": "2026-12-28T22:42:40.720Z",
   "issues": [],
-  "reviewCount": 0,
+  "reviewCount": 1,
   "successfulSources": 5,
   "partialSources": 0,
   "completeSources": 5

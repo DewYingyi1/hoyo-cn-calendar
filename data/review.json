@@ -46,5 +46,18 @@
     "firstSeenAt": "2026-10-03T01:54:39.161Z",
     "resolved": true,
     "changedConfirmation": false
+  },
+  {
+    "game": "starrail",
+    "postId": "168518",
+    "title": "4.8版本「来自胶卷的旅客」版本更新说明",
+    "url": "https://sr.mihoyo.com/news/168518",
+    "reason": "汇总或存在多个截止语义，需要拆分审核",
+    "digest": "124a4e833931ea30a91711054a8b37ef1c9d9f1b7efbb8959d52e5c716faad72",
+    "source": "website",
+    "firstSeenAt": "2026-12-28T22:42:40.720Z",
+    "lastSeenAt": "2026-12-28T22:42:40.720Z",
+    "resolved": false,
+    "changedConfirmation": false
   }
 ]
