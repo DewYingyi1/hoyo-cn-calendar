@@ -18203,6 +18203,85 @@
       "modified": "2026-12-29T02:02:52.129Z",
       "publishedAt": "2026-12-29T02:03:27.628Z",
       "state": "active"
+    },
+    {
+      "uid": "acb4e9423011306714ed2b62863cc6a86a25f7d98c62ecf710cf3899c6083bdc@hoyo-cn-calendar",
+      "eventId": "zzz:website:168552",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168552",
+        "game": "zzz",
+        "category": "event",
+        "title": "「满格音浪大作战」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168552",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-29T20:09:19.690Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-23T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T20:09:19.690Z",
+      "publishedAt": "2026-12-29T20:10:00.390Z",
+      "state": "active"
+    },
+    {
+      "uid": "85ed99edd93314c5b28093e445a69b0f992195f6212f0c29ea13b4ba9332620e@hoyo-cn-calendar",
+      "eventId": "zzz:website:168552",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168552",
+        "game": "zzz",
+        "category": "event",
+        "title": "「满格音浪大作战」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168552",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-29T20:09:19.690Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T20:09:19.690Z",
+      "publishedAt": "2026-12-29T20:10:00.390Z",
+      "state": "active"
+    },
+    {
+      "uid": "c7eefd0cb73580fc4b4bf7340fc5a6112d3c53dba005635c1b807b3a9c32b4a0@hoyo-cn-calendar",
+      "eventId": "zzz:website:168552",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168552",
+        "game": "zzz",
+        "category": "event",
+        "title": "「满格音浪大作战」活动说明",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168552",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-29T20:09:19.690Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T20:09:19.690Z",
+      "publishedAt": "2026-12-29T20:10:00.390Z",
+      "state": "active"
     }
   ]
 }
