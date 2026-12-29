@@ -46,5 +46,18 @@
     "firstSeenAt": "2026-10-03T01:54:39.161Z",
     "resolved": true,
     "changedConfirmation": false
+  },
+  {
+    "game": "genshin",
+    "postId": "168534",
+    "title": "「风之歌与花之名」活动：参与获取活动专属武器「双手剑·炎烈狮牙」",
+    "url": "https://ys.mihoyo.com/main/news/detail/168534",
+    "reason": "未取得唯一带标签的明确时间段",
+    "digest": "e755218d75e5605ad0b4b9640990018a33005d278b06c536b0c09973079541de",
+    "source": "website",
+    "firstSeenAt": "2026-12-29T07:24:21.901Z",
+    "lastSeenAt": "2026-12-29T07:24:21.901Z",
+    "resolved": false,
+    "changedConfirmation": false
   }
 ]
