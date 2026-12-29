@@ -3693,5 +3693,39 @@
       "https://bh3.mihoyo.com/news/693/164754",
       "https://fastcdn.mihoyo.com/content-v2/bh3/164344/76404daf3229161340ea7bc417b04061_1547089105469509055.png"
     ]
+  },
+  {
+    "game": "starrail",
+    "source": "website",
+    "postId": "168518",
+    "digest": "124a4e833931ea30a91711054a8b37ef1c9d9f1b7efbb8959d52e5c716faad72",
+    "decision": "confirmed-official-body-and-all-images",
+    "scheduleDecision": "split-into-calendar-events",
+    "calendarEventIds": [
+      "starrail:website:168518:outfit-discount",
+      "starrail:website:168518:login-rewards",
+      "starrail:website:168518:containment-dice",
+      "starrail:website:168518:preparation",
+      "starrail:website:168518:train-party",
+      "starrail:website:168518:apocalyptic-shadow",
+      "starrail:website:168518:pure-fiction",
+      "starrail:website:168518:memory-of-chaos",
+      "starrail:website:168518:fix-compensation"
+    ],
+    "checkedAt": "2026-12-29T02:02:52.129Z",
+    "imagesHash": "7b7313e534c8c0030b3dd162c6680136b0c123c44198d6db47715d13de7a1576",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168518/1f715488e50a75b95247b6576f9edb9d_8419984295715113755.jpg": "a0bee6419906a17c54ea3fed1e18a545b6eb4083bd3b891f03bbdf0d45e70b82"
+    },
+    "evidenceUrls": [
+      "https://sr.mihoyo.com/news/168518",
+      "https://fastcdn.mihoyo.com/content-v2/hkrpg/168518/1f715488e50a75b95247b6576f9edb9d_8419984295715113755.jpg",
+      "https://sr.mihoyo.com/news/168446",
+      "https://sr.mihoyo.com/news/168450",
+      "https://sr.mihoyo.com/news/168445",
+      "https://sr.mihoyo.com/news/168449",
+      "https://sr.mihoyo.com/news/168423"
+    ],
+    "notes": "核对官网完整正文及唯一题图，题图无另行时间。补入时装特惠、签到、收容、整装待发、列车派对、三期逐光捡金和问题修复补偿收信期限，共9条北京时间日程。维护、限时乐园奖励、跃迁和勋礼由独立公告168446、168450、168449和168423覆盖，沿用原UID。交错的旋律起止为4.8版本更新后至5.0版本结束前，168450同样未给明确时刻。停服补偿仅写4.8版本结束前领取，沿用既有公告审核口径，不视为邮件统一到期。异相仲裁未给独立精确时间，永久剧情和常驻购买不生成有限日程。不以预计维护结束推算开服。"
   }
 ]

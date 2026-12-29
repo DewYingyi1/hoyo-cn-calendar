@@ -17545,6 +17545,664 @@
       "modified": "2026-12-25T23:48:24.787Z",
       "publishedAt": "2026-12-25T23:49:19.937Z",
       "state": "active"
+    },
+    {
+      "uid": "234b08362d6a25815d800a18418074db767865ebecc0072e16a97c3b09524e9c@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:outfit-discount",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:outfit-discount",
+        "game": "starrail",
+        "category": "event",
+        "title": "时若浮光：爻光时装特惠截止",
+        "start": null,
+        "end": "2027-02-01T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。优惠期内售价古老梦华1350，结束后恢复原价1680。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "优惠期内售价古老梦华1350，结束后恢复原价1680。",
+        "startText": "4.8版本更新后"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-01T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "081c47adb95592dd35d3a2cdd594512cea06330b79366e27d6c78d8e11235ad8@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:outfit-discount",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:168518:outfit-discount",
+        "game": "starrail",
+        "category": "event",
+        "title": "时若浮光：爻光时装特惠截止",
+        "start": null,
+        "end": "2027-02-01T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。优惠期内售价古老梦华1350，结束后恢复原价1680。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "优惠期内售价古老梦华1350，结束后恢复原价1680。",
+        "startText": "4.8版本更新后"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-01T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "8789697d353154253a81876f1af9a0ca6710d258b4649795dba9e99cc4f571be@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:login-rewards",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:login-rewards",
+        "game": "starrail",
+        "category": "event",
+        "title": "巡星之礼：签到奖励截止",
+        "start": null,
+        "end": "2027-01-31T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。累计签到7日可领取星轨专票及联动随宠「伊埃斯」。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "累计签到7日可领取星轨专票及联动随宠「伊埃斯」。",
+        "startText": "4.8版本更新后"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-31T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "425d12dd30db9e62874f27642e89c15f8405a6e97ea2c972c941dfe284f84427@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:login-rewards",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:168518:login-rewards",
+        "game": "starrail",
+        "category": "event",
+        "title": "巡星之礼：签到奖励截止",
+        "start": null,
+        "end": "2027-01-31T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。累计签到7日可领取星轨专票及联动随宠「伊埃斯」。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "累计签到7日可领取星轨专票及联动随宠「伊埃斯」。",
+        "startText": "4.8版本更新后"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-31T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "5a4928a2c8cb32473124a68ddf49bc69d872dd8e194dc29d52aff4e1d66e2c0b@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:containment-dice",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:containment-dice",
+        "game": "starrail",
+        "category": "event",
+        "title": "收容，从骰开始",
+        "start": "2027-01-13T12:00:00+08:00",
+        "end": "2027-02-01T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。开拓等级≥21级可参与。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "开拓等级≥21级可参与。"
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-13T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "20280b1636815cc809e252713c5d8d7b0cbd33c17f163f41898f6ac53fc931f1@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:containment-dice",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:containment-dice",
+        "game": "starrail",
+        "category": "event",
+        "title": "收容，从骰开始",
+        "start": "2027-01-13T12:00:00+08:00",
+        "end": "2027-02-01T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。开拓等级≥21级可参与。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "开拓等级≥21级可参与。"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-01T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "b35fe51cc06761bbfbf238f58c01115237a7f59b7ad2e5787107823bbc7c6150@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:containment-dice",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:168518:containment-dice",
+        "game": "starrail",
+        "category": "event",
+        "title": "收容，从骰开始",
+        "start": "2027-01-13T12:00:00+08:00",
+        "end": "2027-02-01T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。开拓等级≥21级可参与。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "开拓等级≥21级可参与。"
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-13T12:00:00+08:00",
+        "end": "2027-02-01T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "b75b37c1372d0b50061e7672bf428d8298a02c469f3927018aa3e98717fe3b96@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:preparation",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:preparation",
+        "game": "starrail",
+        "category": "event",
+        "title": "整装待发",
+        "start": "2027-01-20T20:30:00+08:00",
+        "end": "2027-02-01T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。限时挑战可提前取得5.0版本部分养成材料，每日可额外领取开拓力。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "限时挑战可提前取得5.0版本部分养成材料，每日可额外领取开拓力。"
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-20T20:30:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "12a7f71d829947d77e7024e519837717ac5f59362f5c98a17d30543efdace8dc@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:preparation",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:preparation",
+        "game": "starrail",
+        "category": "event",
+        "title": "整装待发",
+        "start": "2027-01-20T20:30:00+08:00",
+        "end": "2027-02-01T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。限时挑战可提前取得5.0版本部分养成材料，每日可额外领取开拓力。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "限时挑战可提前取得5.0版本部分养成材料，每日可额外领取开拓力。"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-01T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "5cccd71e719171201de5677979cf12e9f0d58b30af14b85dc899485b778b3900@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:preparation",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:168518:preparation",
+        "game": "starrail",
+        "category": "event",
+        "title": "整装待发",
+        "start": "2027-01-20T20:30:00+08:00",
+        "end": "2027-02-01T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。限时挑战可提前取得5.0版本部分养成材料，每日可额外领取开拓力。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "限时挑战可提前取得5.0版本部分养成材料，每日可额外领取开拓力。"
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-20T20:30:00+08:00",
+        "end": "2027-02-01T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "0902de4c1a714338aa7bb35e18be7d51661bc6872a42f72fa1106e9a03fa2f79@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:train-party",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:train-party",
+        "game": "starrail",
+        "category": "event",
+        "title": "列车贪吃派对（测试版）",
+        "start": "2026-12-28T12:00:00+08:00",
+        "end": "2027-02-01T05:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。本条为测试版活动期。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "本条为测试版活动期。"
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-28T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "c6558205cfb014b45c15b563df5b5f7136a9fcd46ff91a5fa2bb23fe1ed31a66@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:train-party",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:train-party",
+        "game": "starrail",
+        "category": "event",
+        "title": "列车贪吃派对（测试版）",
+        "start": "2026-12-28T12:00:00+08:00",
+        "end": "2027-02-01T05:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。本条为测试版活动期。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "本条为测试版活动期。"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-01T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "034d4f4c9da944a823c99f872bb20b9c891c83a7b02e7763d13fc3b05d1f1f17@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:train-party",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:168518:train-party",
+        "game": "starrail",
+        "category": "event",
+        "title": "列车贪吃派对（测试版）",
+        "start": "2026-12-28T12:00:00+08:00",
+        "end": "2027-02-01T05:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。本条为测试版活动期。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "本条为测试版活动期。"
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-28T12:00:00+08:00",
+        "end": "2027-02-01T05:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "4a162fc46834c39c1c2bf8b862c9357a25aadfc05ec58f740645a0add6d6d8dd@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:apocalyptic-shadow",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:apocalyptic-shadow",
+        "game": "starrail",
+        "category": "event",
+        "title": "末日幻影·兵锋仙客",
+        "start": "2026-12-28T04:00:00+08:00",
+        "end": "2027-02-08T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。逐光捡金本期挑战窗口。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "逐光捡金本期挑战窗口。"
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "b4e33638dca406df7183ebcc0d504c43fcbb0536a1c2de93b10a328a039bcb02@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:apocalyptic-shadow",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:apocalyptic-shadow",
+        "game": "starrail",
+        "category": "event",
+        "title": "末日幻影·兵锋仙客",
+        "start": "2026-12-28T04:00:00+08:00",
+        "end": "2027-02-08T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。逐光捡金本期挑战窗口。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "逐光捡金本期挑战窗口。"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-08T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "0b7b0694f933ed5d1d83bcc0d9d0ea2c1db9ef8a9327bb09a138377b36daad0e@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:apocalyptic-shadow",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:168518:apocalyptic-shadow",
+        "game": "starrail",
+        "category": "event",
+        "title": "末日幻影·兵锋仙客",
+        "start": "2026-12-28T04:00:00+08:00",
+        "end": "2027-02-08T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。逐光捡金本期挑战窗口。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "逐光捡金本期挑战窗口。"
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-28T04:00:00+08:00",
+        "end": "2027-02-08T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "f743b62940eda511b304bbe11112ca0e4d280ce2c646d42817cd0f8df80fbd3d@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:pure-fiction",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:pure-fiction",
+        "game": "starrail",
+        "category": "event",
+        "title": "虚构叙事·添笔生境",
+        "start": "2027-01-11T04:00:00+08:00",
+        "end": "2027-02-22T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。逐光捡金本期挑战窗口。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "逐光捡金本期挑战窗口。"
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-11T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "65ed68caab9307f57e5117041437fc040c0b22b747a2a174d7ba719ec2f2b8cd@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:pure-fiction",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:pure-fiction",
+        "game": "starrail",
+        "category": "event",
+        "title": "虚构叙事·添笔生境",
+        "start": "2027-01-11T04:00:00+08:00",
+        "end": "2027-02-22T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。逐光捡金本期挑战窗口。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "逐光捡金本期挑战窗口。"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-02-22T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "88184a7412a45923d9097fc7f2e0191baa4e75a707888ca38681c001fbf63283@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:pure-fiction",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:168518:pure-fiction",
+        "game": "starrail",
+        "category": "event",
+        "title": "虚构叙事·添笔生境",
+        "start": "2027-01-11T04:00:00+08:00",
+        "end": "2027-02-22T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。逐光捡金本期挑战窗口。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "逐光捡金本期挑战窗口。"
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-11T04:00:00+08:00",
+        "end": "2027-02-22T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "49f49700655f3cddacba4945330c2f75b2ac0ace425b8dd51a8b37c9c6134d9d@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:memory-of-chaos",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:memory-of-chaos",
+        "game": "starrail",
+        "category": "event",
+        "title": "混沌回忆·往生莲华",
+        "start": "2027-01-25T04:00:00+08:00",
+        "end": "2027-03-08T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。逐光捡金本期挑战窗口。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "逐光捡金本期挑战窗口。"
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-25T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "588db441570b8b0edf0a36089423d1f305a8456e165facb17a87cebdf8e9f62b@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:memory-of-chaos",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:memory-of-chaos",
+        "game": "starrail",
+        "category": "event",
+        "title": "混沌回忆·往生莲华",
+        "start": "2027-01-25T04:00:00+08:00",
+        "end": "2027-03-08T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。逐光捡金本期挑战窗口。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "逐光捡金本期挑战窗口。"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-03-08T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "8546932efb6a2eb571eae0dbe17a33efde5fc923c19537a342bc3727620914db@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:memory-of-chaos",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:168518:memory-of-chaos",
+        "game": "starrail",
+        "category": "event",
+        "title": "混沌回忆·往生莲华",
+        "start": "2027-01-25T04:00:00+08:00",
+        "end": "2027-03-08T03:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。逐光捡金本期挑战窗口。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "逐光捡金本期挑战窗口。"
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-25T04:00:00+08:00",
+        "end": "2027-03-08T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "e4792bfef2e0a40e2a91a360fdccd1545b19efe8b2618293a523338f34176fc1@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:fix-compensation",
+      "mode": "nodes",
+      "event": {
+        "id": "starrail:website:168518:fix-compensation",
+        "game": "starrail",
+        "category": "event",
+        "title": "4.8问题修复补偿：上线收取邮件截止",
+        "start": null,
+        "end": "2027-01-22T23:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。须在截止前上线收取星琼补偿邮件，适用于2026/12/23 06:00前开拓等级≥4级的开拓者。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "须在截止前上线收取星琼补偿邮件，适用于2026/12/23 06:00前开拓等级≥4级的开拓者。"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-22T23:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
+    },
+    {
+      "uid": "6b694f65e32f59eee5a8bd9a01f9930b3284d64b3c16a7b7a05e410ba6e6b30d@hoyo-cn-calendar",
+      "eventId": "starrail:website:168518:fix-compensation",
+      "mode": "timeline",
+      "event": {
+        "id": "starrail:website:168518:fix-compensation",
+        "game": "starrail",
+        "category": "event",
+        "title": "4.8问题修复补偿：上线收取邮件截止",
+        "start": null,
+        "end": "2027-01-22T23:59:00+08:00",
+        "url": "https://sr.mihoyo.com/news/168518",
+        "notes": "官网168518正文确认本条时段或截止语义。须在截止前上线收取星琼补偿邮件，适用于2026/12/23 06:00前开拓等级≥4级的开拓者。",
+        "modified": "2026-12-29T02:02:52.129Z",
+        "sequence": 0,
+        "displayNotes": "须在截止前上线收取星琼补偿邮件，适用于2026/12/23 06:00前开拓等级≥4级的开拓者。"
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-22T23:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-29T02:02:52.129Z",
+      "publishedAt": "2026-12-29T02:03:27.628Z",
+      "state": "active"
     }
   ]
 }
