@@ -18390,6 +18390,164 @@
       "modified": "2026-12-30T02:28:54.946Z",
       "publishedAt": "2026-12-30T02:34:19.696Z",
       "state": "active"
+    },
+    {
+      "uid": "2bcad339248c9a3817493186b1acc47b10005e9f7ecd4297707c9ebfcd5c6236@hoyo-cn-calendar",
+      "eventId": "zzz:website:168554",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168554",
+        "game": "zzz",
+        "category": "event",
+        "title": "「惊喜派送中」活动说明",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168554",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-30T06:49:27.904Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-01T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-30T06:49:27.904Z",
+      "publishedAt": "2026-12-30T06:52:18.567Z",
+      "state": "active"
+    },
+    {
+      "uid": "afc981ffebc26ab36eface2205ba7fcb7d59f475e51cf24e55b23eaad059d318@hoyo-cn-calendar",
+      "eventId": "zzz:website:168554",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168554",
+        "game": "zzz",
+        "category": "event",
+        "title": "「惊喜派送中」活动说明",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168554",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-30T06:49:27.904Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-30T06:49:27.904Z",
+      "publishedAt": "2026-12-30T06:52:18.567Z",
+      "state": "active"
+    },
+    {
+      "uid": "199e5c53f552c2181294e42a9517cc5d4448240d4db115e053106665244ac981@hoyo-cn-calendar",
+      "eventId": "zzz:website:168554",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168554",
+        "game": "zzz",
+        "category": "event",
+        "title": "「惊喜派送中」活动说明",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168554",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-30T06:49:27.904Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-30T06:49:27.904Z",
+      "publishedAt": "2026-12-30T06:52:18.567Z",
+      "state": "active"
+    },
+    {
+      "uid": "f0adf2c05c889d9d15786589b708e330b97cf03ea617a20b5f5531b0c244d0d3@hoyo-cn-calendar",
+      "eventId": "zzz:website:168555",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168555",
+        "game": "zzz",
+        "category": "event",
+        "title": "「咔嚓！热点追踪！」活动说明",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168555",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-30T06:49:27.904Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-01T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-30T06:49:27.904Z",
+      "publishedAt": "2026-12-30T06:52:18.567Z",
+      "state": "active"
+    },
+    {
+      "uid": "7a0a77e1d97ada811b6e573aad469a29c29b0dd60c4cfa49af6d8eb5cae5ec38@hoyo-cn-calendar",
+      "eventId": "zzz:website:168555",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168555",
+        "game": "zzz",
+        "category": "event",
+        "title": "「咔嚓！热点追踪！」活动说明",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168555",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-30T06:49:27.904Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-30T06:49:27.904Z",
+      "publishedAt": "2026-12-30T06:52:18.567Z",
+      "state": "active"
+    },
+    {
+      "uid": "7d993d2f6ef8760793c875729cd30f100c255778fb3c3afb0dd9f0f14740a57f@hoyo-cn-calendar",
+      "eventId": "zzz:website:168555",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168555",
+        "game": "zzz",
+        "category": "event",
+        "title": "「咔嚓！热点追踪！」活动说明",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168555",
+        "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+        "modified": "2026-12-30T06:49:27.904Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-01T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-30T06:49:27.904Z",
+      "publishedAt": "2026-12-30T06:52:18.567Z",
+      "state": "active"
     }
   ]
 }

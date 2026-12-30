@@ -46,5 +46,18 @@
     "firstSeenAt": "2026-10-03T01:54:39.161Z",
     "resolved": true,
     "changedConfirmation": false
+  },
+  {
+    "game": "zzz",
+    "postId": "168553",
+    "title": "3.4版本限时频段（下期）",
+    "url": "https://zzz.mihoyo.com/news/168553",
+    "reason": "未取得唯一带标签的明确时间段",
+    "digest": "5e27055fb5ad58a822e2e962a1b2c607f4c67430ad2ed0d98c8b1860028d486c",
+    "source": "website",
+    "firstSeenAt": "2026-12-30T06:49:27.904Z",
+    "lastSeenAt": "2026-12-30T06:49:27.904Z",
+    "resolved": false,
+    "changedConfirmation": false
   }
 ]
