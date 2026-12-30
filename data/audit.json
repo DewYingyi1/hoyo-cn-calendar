@@ -3727,5 +3727,33 @@
       "https://sr.mihoyo.com/news/168423"
     ],
     "notes": "核对官网完整正文及唯一题图，题图无另行时间。补入时装特惠、签到、收容、整装待发、列车派对、三期逐光捡金和问题修复补偿收信期限，共9条北京时间日程。维护、限时乐园奖励、跃迁和勋礼由独立公告168446、168450、168449和168423覆盖，沿用原UID。交错的旋律起止为4.8版本更新后至5.0版本结束前，168450同样未给明确时刻。停服补偿仅写4.8版本结束前领取，沿用既有公告审核口径，不视为邮件统一到期。异相仲裁未给独立精确时间，永久剧情和常驻购买不生成有限日程。不以预计维护结束推算开服。"
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168534",
+    "digest": "e755218d75e5605ad0b4b9640990018a33005d278b06c536b0c09973079541de",
+    "decision": "confirmed-official-body-and-all-images",
+    "scheduleDecision": "add-stage-openings",
+    "calendarEventIds": [
+      "genshin:website:168340:wind-song",
+      "genshin:website:168534:phase-2",
+      "genshin:website:168534:phase-3"
+    ],
+    "checkedAt": "2026-12-30T02:28:54.946Z",
+    "imagesHash": "1dd0f116d6b85000773262b20f2f3a392beacf188bab4a98d6585047f032cc38",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168534/b92a919074fe2c3f1fb75d3af118fb35_4327925645120629180.jpg": "604e6043756e60383d90b4b57adbdb6fe9fe8837d183d1fca48f588a27346a61",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168534/a6ccf4c7aedac68b35affcd7e39ef9ce_6998981313760003209.png": "4be4f365a1b3cb04db54fa478126afd217ff53d55609e0a2e1b7ffe33f052bd0",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168534/08600d1ca90d98a3b27956f78ba6cfb5_6800721483223226667.png": "db923cc32099c1fb7eca4c194499f96967926a2fcea2f9c23a4bfa61cd973c62"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168534",
+      "https://ys.mihoyo.com/main/news/detail/168340",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168534/b92a919074fe2c3f1fb75d3af118fb35_4327925645120629180.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168534/a6ccf4c7aedac68b35affcd7e39ef9ce_6998981313760003209.png",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168534/08600d1ca90d98a3b27956f78ba6cfb5_6800721483223226667.png"
+    ],
+    "notes": "已核对官网正文及全部3张原图。第3图明确北京时间第一阶段2026/12/31 10:00，第二阶段2027/01/02 04:00，第三阶段2027/01/04 04:00，活动玩法统一于2027/01/18 03:59结束。第一阶段起点和统一结束与168340已发布的活动一致，沿用原记录及订阅UID。仅补第二、第三阶段开启。第1图为题图、第2图为奖励总览，公告未另列领奖或购买截止。"
   }
 ]

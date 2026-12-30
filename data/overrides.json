@@ -2479,6 +2479,32 @@
       "modified": "2026-12-29T02:02:52.129Z",
       "sequence": 0,
       "displayNotes": "须在截止前上线收取星琼补偿邮件，适用于2026/12/23 06:00前开拓等级≥4级的开拓者。"
+    },
+    {
+      "id": "genshin:website:168534:phase-2",
+      "game": "genshin",
+      "category": "event",
+      "title": "「风之歌与花之名」第二阶段",
+      "start": "2027-01-02T04:00:00+08:00",
+      "end": null,
+      "url": "https://ys.mihoyo.com/main/news/detail/168534",
+      "notes": "官网168534第三张原图列出第二阶段开启时刻。活动统一结束时间沿用已发布的168340:wind-song活动日程。",
+      "displayNotes": "本条提醒玩法阶段开启。活动玩法统一于2027年1月18日03:59结束。",
+      "modified": "2026-12-30T02:28:54.946Z",
+      "sequence": 0
+    },
+    {
+      "id": "genshin:website:168534:phase-3",
+      "game": "genshin",
+      "category": "event",
+      "title": "「风之歌与花之名」第三阶段",
+      "start": "2027-01-04T04:00:00+08:00",
+      "end": null,
+      "url": "https://ys.mihoyo.com/main/news/detail/168534",
+      "notes": "官网168534第三张原图列出第三阶段开启时刻。活动统一结束时间沿用已发布的168340:wind-song活动日程。",
+      "displayNotes": "本条提醒玩法阶段开启。活动玩法统一于2027年1月18日03:59结束。",
+      "modified": "2026-12-30T02:28:54.946Z",
+      "sequence": 0
     }
   ],
   "replaceParentIds": [

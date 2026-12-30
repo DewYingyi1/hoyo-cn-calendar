@@ -18282,6 +18282,114 @@
       "modified": "2026-12-29T20:09:19.690Z",
       "publishedAt": "2026-12-29T20:10:00.390Z",
       "state": "active"
+    },
+    {
+      "uid": "a13ed06efc9e321fa08e8372c7ece7a4b6583ad62c1dbf4e9903d6a8569bc311@hoyo-cn-calendar",
+      "eventId": "genshin:website:168534:phase-2",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168534:phase-2",
+        "game": "genshin",
+        "category": "event",
+        "title": "「风之歌与花之名」第二阶段",
+        "start": "2027-01-02T04:00:00+08:00",
+        "end": null,
+        "url": "https://ys.mihoyo.com/main/news/detail/168534",
+        "notes": "官网168534第三张原图列出第二阶段开启时刻。活动统一结束时间沿用已发布的168340:wind-song活动日程。",
+        "displayNotes": "本条提醒玩法阶段开启。活动玩法统一于2027年1月18日03:59结束。",
+        "modified": "2026-12-30T02:28:54.946Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-02T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-30T02:28:54.946Z",
+      "publishedAt": "2026-12-30T02:34:19.696Z",
+      "state": "active"
+    },
+    {
+      "uid": "7c553b37fe7ddad18e1052fa6ed206e66d9c944b69cba2727c508e5abf695448@hoyo-cn-calendar",
+      "eventId": "genshin:website:168534:phase-2",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168534:phase-2",
+        "game": "genshin",
+        "category": "event",
+        "title": "「风之歌与花之名」第二阶段",
+        "start": "2027-01-02T04:00:00+08:00",
+        "end": null,
+        "url": "https://ys.mihoyo.com/main/news/detail/168534",
+        "notes": "官网168534第三张原图列出第二阶段开启时刻。活动统一结束时间沿用已发布的168340:wind-song活动日程。",
+        "displayNotes": "本条提醒玩法阶段开启。活动玩法统一于2027年1月18日03:59结束。",
+        "modified": "2026-12-30T02:28:54.946Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-02T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-30T02:28:54.946Z",
+      "publishedAt": "2026-12-30T02:34:19.696Z",
+      "state": "active"
+    },
+    {
+      "uid": "58bb9fbf1f1836f644e6ba9e538c2169b5eebf7757dffb2ee185af4c66f8ef21@hoyo-cn-calendar",
+      "eventId": "genshin:website:168534:phase-3",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168534:phase-3",
+        "game": "genshin",
+        "category": "event",
+        "title": "「风之歌与花之名」第三阶段",
+        "start": "2027-01-04T04:00:00+08:00",
+        "end": null,
+        "url": "https://ys.mihoyo.com/main/news/detail/168534",
+        "notes": "官网168534第三张原图列出第三阶段开启时刻。活动统一结束时间沿用已发布的168340:wind-song活动日程。",
+        "displayNotes": "本条提醒玩法阶段开启。活动玩法统一于2027年1月18日03:59结束。",
+        "modified": "2026-12-30T02:28:54.946Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-04T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-30T02:28:54.946Z",
+      "publishedAt": "2026-12-30T02:34:19.696Z",
+      "state": "active"
+    },
+    {
+      "uid": "18b63aa64c76f14bb0beb203824819b7ba0a6a0a624072acd7e8bd68954cf66b@hoyo-cn-calendar",
+      "eventId": "genshin:website:168534:phase-3",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168534:phase-3",
+        "game": "genshin",
+        "category": "event",
+        "title": "「风之歌与花之名」第三阶段",
+        "start": "2027-01-04T04:00:00+08:00",
+        "end": null,
+        "url": "https://ys.mihoyo.com/main/news/detail/168534",
+        "notes": "官网168534第三张原图列出第三阶段开启时刻。活动统一结束时间沿用已发布的168340:wind-song活动日程。",
+        "displayNotes": "本条提醒玩法阶段开启。活动玩法统一于2027年1月18日03:59结束。",
+        "modified": "2026-12-30T02:28:54.946Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-04T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-30T02:28:54.946Z",
+      "publishedAt": "2026-12-30T02:34:19.696Z",
+      "state": "active"
     }
   ]
 }
