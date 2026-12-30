@@ -236,6 +236,18 @@
     "sequence": 0
   },
   {
+    "id": "bh3:website:168543",
+    "game": "bh3",
+    "category": "event",
+    "title": "纯白如雪丨七日登录领瑞吼迎祥勋章、水晶等奖励",
+    "start": "2027-01-01T04:00:00+08:00",
+    "end": "2027-01-28T04:00:00+08:00",
+    "url": "https://bh3.mihoyo.com/news/693/168543",
+    "notes": "自动解析官方公告；缺少明确开始时刻时仅发布截止节点。",
+    "modified": "2026-12-30T23:44:31.975Z",
+    "sequence": 0
+  },
+  {
     "id": "genshin:miyoushe:77989087",
     "game": "genshin",
     "category": "event",
