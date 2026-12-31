@@ -1,12 +1,12 @@
 {
   "games": {
     "genshin": {
-      "lastSuccessAt": "2026-12-31T02:35:37.205Z",
+      "lastSuccessAt": "2026-12-31T06:49:46.103Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 100,
-      "eligiblePosts": 27,
-      "earliestPublishedAt": "2026-11-04T01:50:00.000Z",
+      "eligiblePosts": 26,
+      "earliestPublishedAt": "2026-11-04T04:00:00.000Z",
       "coverage": "官网综合栏目本轮读取100条（含置顶），非完整历史",
       "error": null,
       "primarySource": "website",
@@ -17,7 +17,7 @@
       "partial": false
     },
     "starrail": {
-      "lastSuccessAt": "2026-12-31T02:35:37.205Z",
+      "lastSuccessAt": "2026-12-31T06:49:46.103Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
@@ -33,12 +33,12 @@
       "partial": false
     },
     "zzz": {
-      "lastSuccessAt": "2026-12-31T02:35:37.205Z",
+      "lastSuccessAt": "2026-12-31T06:49:46.103Z",
       "source": "website",
       "scanned": 100,
       "officialPosts": 99,
-      "eligiblePosts": 28,
-      "earliestPublishedAt": "2026-11-01T04:00:00.000Z",
+      "eligiblePosts": 27,
+      "earliestPublishedAt": "2026-11-03T04:00:00.000Z",
       "coverage": "官网综合栏目本轮读取100条（含置顶），非完整历史",
       "error": null,
       "primarySource": "website",
@@ -49,10 +49,10 @@
       "partial": false
     },
     "bh3": {
-      "lastSuccessAt": "2026-12-31T02:35:37.205Z",
+      "lastSuccessAt": "2026-12-31T06:49:46.103Z",
       "source": "website",
       "primarySource": "website",
-      "endpoint": "https://api-takumi-static.mihoyo.com",
+      "endpoint": "https://act-api-takumi-static.mihoyo.com",
       "scanned": 100,
       "officialPosts": 100,
       "filteredPosts": 0,
@@ -65,7 +65,7 @@
       "error": null
     },
     "planet": {
-      "lastSuccessAt": "2026-12-31T02:35:37.205Z",
+      "lastSuccessAt": "2026-12-31T06:49:46.103Z",
       "source": "website",
       "primarySource": "website",
       "endpoint": "https://act-api-takumi-static.mihoyo.com",
@@ -81,7 +81,7 @@
       "error": null
     }
   },
-  "lastAttemptAt": "2026-12-31T02:35:37.205Z",
+  "lastAttemptAt": "2026-12-31T06:49:46.103Z",
   "issues": [],
   "reviewCount": 0,
   "successfulSources": 5,
