@@ -18627,6 +18627,498 @@
       "modified": "2026-12-30T23:44:31.975Z",
       "publishedAt": "2026-12-30T23:45:17.974Z",
       "state": "active"
+    },
+    {
+      "uid": "651892e02af23c630ed10141afbeffc2012e47960bfb02ba23adc28fcaef07d2@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:kafka",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168553:kafka",
+        "game": "zzz",
+        "category": "banner",
+        "title": "卡芙卡：代理人限时调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-21T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级代理人卡芙卡获取概率提升。",
+        "displayNotes": "限定S级代理人卡芙卡获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-01T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "6f62871279abdec98cdbd71a1cba8b6aa7888148d63a050fd5d456f1f6ed25e1@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:kafka",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168553:kafka",
+        "game": "zzz",
+        "category": "banner",
+        "title": "卡芙卡：代理人限时调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-21T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级代理人卡芙卡获取概率提升。",
+        "displayNotes": "限定S级代理人卡芙卡获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-21T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "b4ea401a86a5539a7cc3cdda2fbe9e854458789bc1f6c47fd4d3f5327673e6e8@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:kafka",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168553:kafka",
+        "game": "zzz",
+        "category": "banner",
+        "title": "卡芙卡：代理人限时调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-21T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级代理人卡芙卡获取概率提升。",
+        "displayNotes": "限定S级代理人卡芙卡获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-21T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "a43dab887fda247af3e8874c2fd330a15aabee3ed7d16bbc99b838ac004d5897@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:kafka-engine",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168553:kafka-engine",
+        "game": "zzz",
+        "category": "banner",
+        "title": "蛛蜕遗歌：音擎限时调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-21T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级音擎蛛蜕遗歌获取概率提升。",
+        "displayNotes": "限定S级音擎蛛蜕遗歌获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-01T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "2dac4fb5b9688249e67a37dd1aefa0ebf3935b65568b965935a897702ebe9469@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:kafka-engine",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168553:kafka-engine",
+        "game": "zzz",
+        "category": "banner",
+        "title": "蛛蜕遗歌：音擎限时调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-21T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级音擎蛛蜕遗歌获取概率提升。",
+        "displayNotes": "限定S级音擎蛛蜕遗歌获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-21T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "e38346a87cef414910790c205bc4c27209e497f641f6ff955d1f85e71b5617cd@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:kafka-engine",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168553:kafka-engine",
+        "game": "zzz",
+        "category": "banner",
+        "title": "蛛蜕遗歌：音擎限时调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-21T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级音擎蛛蜕遗歌获取概率提升。",
+        "displayNotes": "限定S级音擎蛛蜕遗歌获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-21T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "3251d910a2c8f269335acaf049005751d4bc10313bf3100618a8e24429310ddd@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:alice",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168553:alice",
+        "game": "zzz",
+        "category": "banner",
+        "title": "爱丽丝：代理人返场调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-12T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级代理人爱丽丝返场，获取概率提升。",
+        "displayNotes": "限定S级代理人爱丽丝返场，获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-01T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "5d9848d8af3655c1e4fe4649d1d3300800b82f5fdf70420cc61dd5e2b38b8d5e@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:alice",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168553:alice",
+        "game": "zzz",
+        "category": "banner",
+        "title": "爱丽丝：代理人返场调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-12T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级代理人爱丽丝返场，获取概率提升。",
+        "displayNotes": "限定S级代理人爱丽丝返场，获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "eb03f9779bca181eeca405959bccb3ff719e184f4011b6b5ce865b48053fd7ee@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:alice",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168553:alice",
+        "game": "zzz",
+        "category": "banner",
+        "title": "爱丽丝：代理人返场调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-12T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级代理人爱丽丝返场，获取概率提升。",
+        "displayNotes": "限定S级代理人爱丽丝返场，获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-12T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "e37145210f3813fb2c45c180e923d6fe3f513c26bfbdf43e2db37a466d03a4ed@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:alice-engine",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168553:alice-engine",
+        "game": "zzz",
+        "category": "banner",
+        "title": "十方锻星：音擎返场调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-12T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级音擎十方锻星返场，获取概率提升。",
+        "displayNotes": "限定S级音擎十方锻星返场，获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-01T12:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "8043e6da0f10f549ade3351a65bc54ec516fd8e2521e7db9d543b90c81328ffc@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:alice-engine",
+      "mode": "nodes",
+      "event": {
+        "id": "zzz:website:168553:alice-engine",
+        "game": "zzz",
+        "category": "banner",
+        "title": "十方锻星：音擎返场调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-12T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级音擎十方锻星返场，获取概率提升。",
+        "displayNotes": "限定S级音擎十方锻星返场，获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-12T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "2c432eb22e864b656e7095398dab092eeb78b8a5341e6c8d4cef99cb6de93f97@hoyo-cn-calendar",
+      "eventId": "zzz:website:168553:alice-engine",
+      "mode": "timeline",
+      "event": {
+        "id": "zzz:website:168553:alice-engine",
+        "game": "zzz",
+        "category": "banner",
+        "title": "十方锻星：音擎返场调频",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-12T14:59:00+08:00",
+        "url": "https://zzz.mihoyo.com/news/168553",
+        "notes": "国服官网168553正文及原图已核对。限定S级音擎十方锻星返场，获取概率提升。",
+        "displayNotes": "限定S级音擎十方锻星返场，获取概率提升。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-01T12:00:00+08:00",
+        "end": "2027-01-12T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "778cf79d6698a7b49611e5ac9ce34f2190d30135ccd725bacace66fbd38411fd@hoyo-cn-calendar",
+      "eventId": "bh3:website:168556:event",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:168556:event",
+        "game": "bh3",
+        "category": "event",
+        "title": "「布洛妮娅直播中」活动",
+        "start": "2026-12-31T10:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168556",
+        "notes": "国服官网168556正文已核对。参与直播互动及活动面板任务可领水晶、活动勋章等奖励。铛铛金币于活动结束时回收，无返还。",
+        "displayNotes": "参与直播互动及活动面板任务可领水晶、活动勋章等奖励。铛铛金币于活动结束时回收，无返还。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2026-12-31T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "60fc8f95b8cfb93d1e6f7f1408a7adc8dae2494bee4e94ad7b8d8fce0f5dd5ee@hoyo-cn-calendar",
+      "eventId": "bh3:website:168556:event",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:168556:event",
+        "game": "bh3",
+        "category": "event",
+        "title": "「布洛妮娅直播中」活动",
+        "start": "2026-12-31T10:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168556",
+        "notes": "国服官网168556正文已核对。参与直播互动及活动面板任务可领水晶、活动勋章等奖励。铛铛金币于活动结束时回收，无返还。",
+        "displayNotes": "参与直播互动及活动面板任务可领水晶、活动勋章等奖励。铛铛金币于活动结束时回收，无返还。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "84eebb46ddfb5bf5dde6055f9ca28551cae9ca07183cc497468a1aff3fc7773b@hoyo-cn-calendar",
+      "eventId": "bh3:website:168556:event",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:168556:event",
+        "game": "bh3",
+        "category": "event",
+        "title": "「布洛妮娅直播中」活动",
+        "start": "2026-12-31T10:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168556",
+        "notes": "国服官网168556正文已核对。参与直播互动及活动面板任务可领水晶、活动勋章等奖励。铛铛金币于活动结束时回收，无返还。",
+        "displayNotes": "参与直播互动及活动面板任务可领水晶、活动勋章等奖励。铛铛金币于活动结束时回收，无返还。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2026-12-31T10:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "70b42352fb6f8244be70111cefa950574ecd2fbeba8d920878d6ae7a79b29634@hoyo-cn-calendar",
+      "eventId": "bh3:website:168556:coin-purchase",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:168556:coin-purchase",
+        "game": "bh3",
+        "category": "event",
+        "title": "「布洛妮娅直播中」铛铛金币购买",
+        "start": "2027-01-21T04:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168556",
+        "notes": "国服官网168556正文已核对。本时段可用水晶购买铛铛金币。铛铛金币于购买截止时回收，无返还。",
+        "displayNotes": "本时段可用水晶购买铛铛金币。铛铛金币于购买截止时回收，无返还。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-21T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "01a221ff256dd46b777e8a6212954e143f4bc9a5e79a6f773835717b2077b4eb@hoyo-cn-calendar",
+      "eventId": "bh3:website:168556:coin-purchase",
+      "mode": "nodes",
+      "event": {
+        "id": "bh3:website:168556:coin-purchase",
+        "game": "bh3",
+        "category": "event",
+        "title": "「布洛妮娅直播中」铛铛金币购买",
+        "start": "2027-01-21T04:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168556",
+        "notes": "国服官网168556正文已核对。本时段可用水晶购买铛铛金币。铛铛金币于购买截止时回收，无返还。",
+        "displayNotes": "本时段可用水晶购买铛铛金币。铛铛金币于购买截止时回收，无返还。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
+    },
+    {
+      "uid": "f5e6b6b8b992061e2ca8226337a0b0872e3a3211b8fbf25fed637d32b9a9a934@hoyo-cn-calendar",
+      "eventId": "bh3:website:168556:coin-purchase",
+      "mode": "timeline",
+      "event": {
+        "id": "bh3:website:168556:coin-purchase",
+        "game": "bh3",
+        "category": "event",
+        "title": "「布洛妮娅直播中」铛铛金币购买",
+        "start": "2027-01-21T04:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00",
+        "url": "https://bh3.mihoyo.com/news/693/168556",
+        "notes": "国服官网168556正文已核对。本时段可用水晶购买铛铛金币。铛铛金币于购买截止时回收，无返还。",
+        "displayNotes": "本时段可用水晶购买铛铛金币。铛铛金币于购买截止时回收，无返还。",
+        "modified": "2026-12-31T02:28:07.924Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-21T04:00:00+08:00",
+        "end": "2027-01-28T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2026-12-31T02:28:07.924Z",
+      "publishedAt": "2026-12-31T02:34:23.194Z",
+      "state": "active"
     }
   ]
 }
