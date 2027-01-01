@@ -3832,5 +3832,123 @@
       "https://fastcdn.mihoyo.com/content-v2/hk4e/168564/f4cfffb2e75f1fbd562e23493a1fd1ab_7325002472802258820.jpg"
     ],
     "notes": "官网正文、3张静态原图及2张玩法动图已核对。活动总时段为2026/12/31 10:00至2027/01/18 03:59，与168340现有发布一致。活动介绍图列出剧情分阶段开启日期12/31、01/02及01/04，精确玩法开启已由168534原图核实并收录。动图及战斗示例未给独立日程，未见额外领奖或购买截止。保留全部现有订阅UID。"
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168604",
+    "digest": "5dd98acc49d9e6e4db761c2bd4e3eb1db336d500e8d21b3944406f2f8e36f113",
+    "decision": "confirmed-official-body-and-all-images",
+    "calendarEventIds": [
+      "genshin:website:168604:tactical-drills",
+      "genshin:website:168604:artifact-overflow"
+    ],
+    "coveredByEventIds": [
+      "genshin:website:168340:wind-song",
+      "genshin:website:168534:phase-2",
+      "genshin:website:168534:phase-3",
+      "genshin:website:168334",
+      "genshin:website:167173:exploration-reward",
+      "genshin:website:168596",
+      "genshin:website:168601",
+      "genshin:website:168602",
+      "genshin:website:168596:trial"
+    ],
+    "checkedAt": "2027-01-01T02:36:25.363Z",
+    "imagesHash": "1386d480debd33c4666cec968f9bb403f535e7b3e293ac04ea29dd886efeb947",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168604/02d1ba942f2526a3427d86842df98a6a_4031669881548487999.jpg": "5db3c93b60c2feb9d8716f11dcfa5f1ee623e873dea1421bfc683d7a0dc69d07",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168604/04d5ba848ef1b2a684229aee76115e72_1845384290559877655.jpg": "e7ea497f8c1c53e34e20728c3fe3602745f7d44d938c9178b94d6a5a0e766e7c",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168604/1df2a6519bc3a1000216275a7a926918_6716792631770682602.jpg": "63e18188a5367df11fc6da0e903c5fc4ca7c0cca0abd00f31873944361d1d864"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168604",
+      "https://ys.mihoyo.com/main/news/detail/168596",
+      "https://ys.mihoyo.com/main/news/detail/168601",
+      "https://ys.mihoyo.com/main/news/detail/168602",
+      "https://ys.mihoyo.com/main/news/detail/168340",
+      "https://ys.mihoyo.com/main/news/detail/168534",
+      "https://ys.mihoyo.com/main/news/detail/168334",
+      "https://ys.mihoyo.com/main/news/detail/167173",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168604/02d1ba942f2526a3427d86842df98a6a_4031669881548487999.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168604/04d5ba848ef1b2a684229aee76115e72_1845384290559877655.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168604/1df2a6519bc3a1000216275a7a926918_6716792631770682602.jpg"
+    ],
+    "notes": "核对正文及全部3张原图。补入战策承总·悬识攻研和本期祝圣移涌。三项祈愿及且试身手由对应独立公告核实，沿用风之歌与花之名活动与阶段、魔神任务及区域探索限时奖励的既有日程。幻想真境剧诗仅列01/01，未给时刻，不入日历。未发现独立购买或领奖时段。"
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168602",
+    "digest": "71563abc8dd45cb3a75abbb7821cbcfc54bf8b0498fe6ab351671287a580b98c",
+    "decision": "confirmed-official-body-and-all-images",
+    "calendarEventIds": [
+      "genshin:website:168602"
+    ],
+    "checkedAt": "2027-01-01T02:36:25.363Z",
+    "imagesHash": "dd68bfed9a8273bc461de92046ac966ce04081ddb90893eb6b7cbcfc5778ab48",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168602/c4fdf60709c517912df037bbbbb0ec84_6300532084895231234.jpg": "463f2d7d04a7d42097a305ff8e41deb5773e40a75dff10d093004b264e9667df",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168602/089b825852df300888bf4e06ec5066a9_2897241378920183260.png": "4e2163fe1fdc8e14b44c6af9821be81f4e3faf5acbc137f79272f647d1310cdd"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168602",
+      "https://ys.mihoyo.com/main/news/detail/168604",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168602/c4fdf60709c517912df037bbbbb0ec84_6300532084895231234.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168602/089b825852df300888bf4e06ec5066a9_2897241378920183260.png"
+    ],
+    "notes": "核对正文及2张原图。尘光七谕和狼的武功歌属于同一个武器祈愿，时间为北京时间2027/01/05 18:00至01/26 14:59，无独立购买或领奖截止。"
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168601",
+    "digest": "3cbf74812f07d9f6ea3a5721dbb171a03aadd083aa6ddb0b8cc3ded2e4965ede",
+    "decision": "confirmed-official-body-and-all-images",
+    "calendarEventIds": [
+      "genshin:website:168601"
+    ],
+    "coveredByEventIds": [
+      "genshin:website:168596:trial"
+    ],
+    "checkedAt": "2027-01-01T02:36:25.363Z",
+    "imagesHash": "3b8c0dee81718e0a78e7992ab838be38114067c1e5ff7a4b2c7e029d6cbf4753",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168601/73b68bb43ff33d57a18c6675f01657bf_1953877516064911660.jpg": "8014fb3740b4f53b14c96f75e250eaf4d76c0c62ecad4ff65390849aef4086fe",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168601/5b487074678a1dfa28624b863bea341b_8168973339026212006.png": "910f011f7c5c6c84c6c3c132252d3adcc6cdddb576a559477fcee91c1934597e"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168601",
+      "https://ys.mihoyo.com/main/news/detail/168604",
+      "https://ys.mihoyo.com/main/news/detail/168596",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168601/73b68bb43ff33d57a18c6675f01657bf_1953877516064911660.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168601/5b487074678a1dfa28624b863bea341b_8168973339026212006.png"
+    ],
+    "notes": "核对正文及2张原图。法尔伽为独立的角色活动祈愿-2，与尼可同为北京时间2027/01/05 18:00至01/26 14:59。且试身手由168596:trial统一收录。"
+  },
+  {
+    "game": "genshin",
+    "source": "website",
+    "postId": "168596",
+    "digest": "30a002bf160aac0adacd1e656d46384ec489599ae209166c5f84b68207140c64",
+    "decision": "confirmed-official-body-and-all-images",
+    "calendarEventIds": [
+      "genshin:website:168596",
+      "genshin:website:168596:trial"
+    ],
+    "checkedAt": "2027-01-01T02:36:25.363Z",
+    "imagesHash": "038ebf9fe790c74bf99ce8439b24683c72083f2e6b071074ff6e0590b52d3301",
+    "imageBytes": {
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168596/df6e68cc5689b3438896345f7428b1f0_2800297478694380099.jpg": "fc7b5c19499118f0812e647c2229e5cc3acd1272b53a3cb3bb304140dbb36350",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168596/9be1ecb9a5f06f59e2c8d656589a56fc_8273663611770339145.png": "6b625e1a2ffa059448f486380f3d2e4313d7a5734743e9d46e461f4c4f18ae49"
+    },
+    "evidenceUrls": [
+      "https://ys.mihoyo.com/main/news/detail/168596",
+      "https://ys.mihoyo.com/main/news/detail/168604",
+      "https://ys.mihoyo.com/main/news/detail/168601",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168596/df6e68cc5689b3438896345f7428b1f0_2800297478694380099.jpg",
+      "https://fastcdn.mihoyo.com/content-v2/hk4e/168596/9be1ecb9a5f06f59e2c8d656589a56fc_8273663611770339145.png"
+    ],
+    "notes": "核对正文及2张原图。尼可为角色活动祈愿，时间为北京时间2027/01/05 18:00至01/26 14:59。与法尔伽同期角色试用合并为一条且试身手，挑战奖励未列独立截止。"
   }
 ]

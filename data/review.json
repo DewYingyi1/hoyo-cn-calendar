@@ -46,57 +46,5 @@
     "firstSeenAt": "2026-10-03T01:54:39.161Z",
     "resolved": true,
     "changedConfirmation": false
-  },
-  {
-    "game": "genshin",
-    "postId": "168604",
-    "title": "「她所眷爱的世界」7.3版本活动速递第二期",
-    "url": "https://ys.mihoyo.com/main/news/detail/168604",
-    "reason": "图片公告正文不足以确定日程，需要读图审核",
-    "digest": "5dd98acc49d9e6e4db761c2bd4e3eb1db336d500e8d21b3944406f2f8e36f113",
-    "source": "website",
-    "firstSeenAt": "2026-12-31T19:59:06.216Z",
-    "lastSeenAt": "2026-12-31T20:02:34.400Z",
-    "resolved": false,
-    "changedConfirmation": false
-  },
-  {
-    "game": "genshin",
-    "postId": "168602",
-    "title": "「神铸赋形」祈愿：「法器·尘光七谕」「双手剑·狼的武功歌」概率UP！",
-    "url": "https://ys.mihoyo.com/main/news/detail/168602",
-    "reason": "未取得唯一带标签的明确时间段",
-    "digest": "71563abc8dd45cb3a75abbb7821cbcfc54bf8b0498fe6ab351671287a580b98c",
-    "source": "website",
-    "firstSeenAt": "2026-12-31T19:59:06.216Z",
-    "lastSeenAt": "2026-12-31T20:02:34.400Z",
-    "resolved": false,
-    "changedConfirmation": false
-  },
-  {
-    "game": "genshin",
-    "postId": "168601",
-    "title": "「北风的凯旋歌」祈愿：「北风骑士·法尔伽(风)」概率UP！",
-    "url": "https://ys.mihoyo.com/main/news/detail/168601",
-    "reason": "未取得唯一带标签的明确时间段",
-    "digest": "3cbf74812f07d9f6ea3a5721dbb171a03aadd083aa6ddb0b8cc3ded2e4965ede",
-    "source": "website",
-    "firstSeenAt": "2026-12-31T19:59:06.216Z",
-    "lastSeenAt": "2026-12-31T20:02:34.400Z",
-    "resolved": false,
-    "changedConfirmation": false
-  },
-  {
-    "game": "genshin",
-    "postId": "168596",
-    "title": "「炽天的默想曲」祈愿：「喧寂于心·尼可(火)」概率UP！",
-    "url": "https://ys.mihoyo.com/main/news/detail/168596",
-    "reason": "未取得唯一带标签的明确时间段",
-    "digest": "30a002bf160aac0adacd1e656d46384ec489599ae209166c5f84b68207140c64",
-    "source": "website",
-    "firstSeenAt": "2026-12-31T19:59:06.216Z",
-    "lastSeenAt": "2026-12-31T20:02:34.400Z",
-    "resolved": false,
-    "changedConfirmation": false
   }
 ]

@@ -19198,6 +19198,498 @@
       "modified": "2026-12-31T06:49:46.103Z",
       "publishedAt": "2026-12-31T06:50:43.956Z",
       "state": "active"
+    },
+    {
+      "uid": "e90824a06e34296c45eef2f4935e125605c76c8da04ea8a8df0b5ea5cca2176a@hoyo-cn-calendar",
+      "eventId": "genshin:website:168604:tactical-drills",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168604:tactical-drills",
+        "game": "genshin",
+        "category": "event",
+        "title": "「战策承总·悬识攻研」活动",
+        "start": "2027-01-08T10:00:00+08:00",
+        "end": "2027-01-18T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168604",
+        "notes": "官网168604第三张原图第04节明确北京时间活动起止。",
+        "displayNotes": "完成战术研讨推演可获得原石等奖励。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-08T10:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "37063174cd2812ed611069bcc5a0bd2594843fdb545bd069dca90e7c2339df87@hoyo-cn-calendar",
+      "eventId": "genshin:website:168604:tactical-drills",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168604:tactical-drills",
+        "game": "genshin",
+        "category": "event",
+        "title": "「战策承总·悬识攻研」活动",
+        "start": "2027-01-08T10:00:00+08:00",
+        "end": "2027-01-18T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168604",
+        "notes": "官网168604第三张原图第04节明确北京时间活动起止。",
+        "displayNotes": "完成战术研讨推演可获得原石等奖励。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-18T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "a273190c5dfb76152b10cccf1d9ae21989f95f7813011a60a698c2a5429a7f2c@hoyo-cn-calendar",
+      "eventId": "genshin:website:168604:tactical-drills",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168604:tactical-drills",
+        "game": "genshin",
+        "category": "event",
+        "title": "「战策承总·悬识攻研」活动",
+        "start": "2027-01-08T10:00:00+08:00",
+        "end": "2027-01-18T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168604",
+        "notes": "官网168604第三张原图第04节明确北京时间活动起止。",
+        "displayNotes": "完成战术研讨推演可获得原石等奖励。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-08T10:00:00+08:00",
+        "end": "2027-01-18T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "18f028a1f5a1442b7df70bc9a218d4f80103ca5783c902fb31f9662122ac4222@hoyo-cn-calendar",
+      "eventId": "genshin:website:168604:artifact-overflow",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168604:artifact-overflow",
+        "game": "genshin",
+        "category": "event",
+        "title": "「祝圣移涌」活动：圣遗物双倍掉落",
+        "start": "2027-01-18T04:00:00+08:00",
+        "end": "2027-01-25T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168604",
+        "notes": "官网168604第三张原图第05节明确北京时间活动起止。本期与历史同名活动独立。",
+        "displayNotes": "消耗原粹树脂领取祝圣秘境奖励，每天最多享受3次双倍掉落。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-18T04:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "8b77932c2855bcdeb0c285947a7d10d0bdb5116ff471c051aa888946ee80af74@hoyo-cn-calendar",
+      "eventId": "genshin:website:168604:artifact-overflow",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168604:artifact-overflow",
+        "game": "genshin",
+        "category": "event",
+        "title": "「祝圣移涌」活动：圣遗物双倍掉落",
+        "start": "2027-01-18T04:00:00+08:00",
+        "end": "2027-01-25T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168604",
+        "notes": "官网168604第三张原图第05节明确北京时间活动起止。本期与历史同名活动独立。",
+        "displayNotes": "消耗原粹树脂领取祝圣秘境奖励，每天最多享受3次双倍掉落。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-25T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "4322ba88d2bdf5e774d67af9b9d13306c86256e20a9513eb1a48af7b3b4548f2@hoyo-cn-calendar",
+      "eventId": "genshin:website:168604:artifact-overflow",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168604:artifact-overflow",
+        "game": "genshin",
+        "category": "event",
+        "title": "「祝圣移涌」活动：圣遗物双倍掉落",
+        "start": "2027-01-18T04:00:00+08:00",
+        "end": "2027-01-25T03:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168604",
+        "notes": "官网168604第三张原图第05节明确北京时间活动起止。本期与历史同名活动独立。",
+        "displayNotes": "消耗原粹树脂领取祝圣秘境奖励，每天最多享受3次双倍掉落。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-18T04:00:00+08:00",
+        "end": "2027-01-25T03:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "86896c0ebc0992e76cef9fed730685d133265baa58058115a6d116510b83c3eb@hoyo-cn-calendar",
+      "eventId": "genshin:website:168602",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168602",
+        "game": "genshin",
+        "category": "banner",
+        "title": "「神铸赋形」祈愿：尘光七谕、狼的武功歌概率UP",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168602",
+        "notes": "官网168602第2张原图明确北京时间祈愿起止，官网168604第三张原图相互印证。",
+        "displayNotes": "武器祈愿：法器·尘光七谕、双手剑·狼的武功歌概率提升。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-05T18:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "4900144446bcb4cfdd647feb2231bd12800100e00395dd50a2e06cdb67d73c72@hoyo-cn-calendar",
+      "eventId": "genshin:website:168602",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168602",
+        "game": "genshin",
+        "category": "banner",
+        "title": "「神铸赋形」祈愿：尘光七谕、狼的武功歌概率UP",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168602",
+        "notes": "官网168602第2张原图明确北京时间祈愿起止，官网168604第三张原图相互印证。",
+        "displayNotes": "武器祈愿：法器·尘光七谕、双手剑·狼的武功歌概率提升。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-26T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "568d756cd88271a03864a01a95d96614398c016405827d85872c2d82d9d2ee2b@hoyo-cn-calendar",
+      "eventId": "genshin:website:168602",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168602",
+        "game": "genshin",
+        "category": "banner",
+        "title": "「神铸赋形」祈愿：尘光七谕、狼的武功歌概率UP",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168602",
+        "notes": "官网168602第2张原图明确北京时间祈愿起止，官网168604第三张原图相互印证。",
+        "displayNotes": "武器祈愿：法器·尘光七谕、双手剑·狼的武功歌概率提升。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "1ff63ca4cc0e5727a8b81cefed817348c4348049f2e34f846f7253a73d52eba5@hoyo-cn-calendar",
+      "eventId": "genshin:website:168601",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168601",
+        "game": "genshin",
+        "category": "banner",
+        "title": "「北风的凯旋歌」祈愿：北风骑士·法尔伽概率UP",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168601",
+        "notes": "官网168601第2张原图明确北京时间祈愿起止，官网168604第三张原图相互印证。",
+        "displayNotes": "角色祈愿-2：北风骑士·法尔伽（风）概率提升。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-05T18:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "eb7f76eee4981ecd7d790c95a7ab589058b2f7576cb886e669fada687ad1b474@hoyo-cn-calendar",
+      "eventId": "genshin:website:168601",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168601",
+        "game": "genshin",
+        "category": "banner",
+        "title": "「北风的凯旋歌」祈愿：北风骑士·法尔伽概率UP",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168601",
+        "notes": "官网168601第2张原图明确北京时间祈愿起止，官网168604第三张原图相互印证。",
+        "displayNotes": "角色祈愿-2：北风骑士·法尔伽（风）概率提升。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-26T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "4ac1dfdc7a1c35555041aea152186dfb5f19d418693c12213d1fae5ad54c2d91@hoyo-cn-calendar",
+      "eventId": "genshin:website:168601",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168601",
+        "game": "genshin",
+        "category": "banner",
+        "title": "「北风的凯旋歌」祈愿：北风骑士·法尔伽概率UP",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168601",
+        "notes": "官网168601第2张原图明确北京时间祈愿起止，官网168604第三张原图相互印证。",
+        "displayNotes": "角色祈愿-2：北风骑士·法尔伽（风）概率提升。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "bee63515b219b9c2fe7133fe8675e86c0c3523cf41727d9a82c194bc3a7ca631@hoyo-cn-calendar",
+      "eventId": "genshin:website:168596",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168596",
+        "game": "genshin",
+        "category": "banner",
+        "title": "「炽天的默想曲」祈愿：喧寂于心·尼可概率UP",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168596",
+        "notes": "官网168596第2张原图明确北京时间祈愿起止，官网168604第三张原图相互印证。",
+        "displayNotes": "角色祈愿：喧寂于心·尼可（火）概率提升。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-05T18:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "c41f435f12e4095eaf7d0a04ebdf5f21e4106c2d6853cdbf0aecda1cc4b3a3ac@hoyo-cn-calendar",
+      "eventId": "genshin:website:168596",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168596",
+        "game": "genshin",
+        "category": "banner",
+        "title": "「炽天的默想曲」祈愿：喧寂于心·尼可概率UP",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168596",
+        "notes": "官网168596第2张原图明确北京时间祈愿起止，官网168604第三张原图相互印证。",
+        "displayNotes": "角色祈愿：喧寂于心·尼可（火）概率提升。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-26T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "efe62247ff353803c46f7575aca96af9cbd00723e00a9c03b47b463e71a9ce0e@hoyo-cn-calendar",
+      "eventId": "genshin:website:168596",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168596",
+        "game": "genshin",
+        "category": "banner",
+        "title": "「炽天的默想曲」祈愿：喧寂于心·尼可概率UP",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168596",
+        "notes": "官网168596第2张原图明确北京时间祈愿起止，官网168604第三张原图相互印证。",
+        "displayNotes": "角色祈愿：喧寂于心·尼可（火）概率提升。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "50c828679db9ded7ac501522fe4e16c3a04cab7cf83626511a976b6f49e0e4f8@hoyo-cn-calendar",
+      "eventId": "genshin:website:168596:trial",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168596:trial",
+        "game": "genshin",
+        "category": "event",
+        "title": "「且试身手」角色试用活动",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168596",
+        "notes": "官网168596及168601正文均明确祈愿开启期间同步开放相应且试身手，两个祈愿的日期及时刻相同，合并为同一期试用。",
+        "displayNotes": "尼可、法尔伽同期角色试用，完成挑战可领取对应奖励。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "start",
+        "label": "开启",
+        "start": "2027-01-05T18:00:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "717828335cd0cc8b89d0022d25772a6e7fbacd3dbe8830c3fe0091b39aaad3fe@hoyo-cn-calendar",
+      "eventId": "genshin:website:168596:trial",
+      "mode": "nodes",
+      "event": {
+        "id": "genshin:website:168596:trial",
+        "game": "genshin",
+        "category": "event",
+        "title": "「且试身手」角色试用活动",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168596",
+        "notes": "官网168596及168601正文均明确祈愿开启期间同步开放相应且试身手，两个祈愿的日期及时刻相同，合并为同一期试用。",
+        "displayNotes": "尼可、法尔伽同期角色试用，完成挑战可领取对应奖励。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "end",
+        "label": "截止",
+        "start": "2027-01-26T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
+    },
+    {
+      "uid": "4518845a3414f949d02f6d919d1a639e7b0b150ebcacdd6671f11d7b824b3d4e@hoyo-cn-calendar",
+      "eventId": "genshin:website:168596:trial",
+      "mode": "timeline",
+      "event": {
+        "id": "genshin:website:168596:trial",
+        "game": "genshin",
+        "category": "event",
+        "title": "「且试身手」角色试用活动",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00",
+        "url": "https://ys.mihoyo.com/main/news/detail/168596",
+        "notes": "官网168596及168601正文均明确祈愿开启期间同步开放相应且试身手，两个祈愿的日期及时刻相同，合并为同一期试用。",
+        "displayNotes": "尼可、法尔伽同期角色试用，完成挑战可领取对应奖励。",
+        "modified": "2027-01-01T02:36:25.363Z",
+        "sequence": 0
+      },
+      "node": {
+        "suffix": "timeline",
+        "label": "",
+        "start": "2027-01-05T18:00:00+08:00",
+        "end": "2027-01-26T14:59:00+08:00"
+      },
+      "sequence": 0,
+      "modified": "2027-01-01T02:36:25.363Z",
+      "publishedAt": "2027-01-01T02:36:54.990Z",
+      "state": "active"
     }
   ]
 }
